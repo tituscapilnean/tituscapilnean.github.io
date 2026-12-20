@@ -34,7 +34,7 @@ Prezentarea Sandei s-a transformat într-un discurs de susținere al cauzei ei, 
 
 Concluzia ei – Facebook i-a schimbat complet viața. În bine
 
-**Christian Ciocan** , purtătorul de cuvânt al Poliției Capitalei, e responsabil pentru conturile de Twitter, Facebook și [Yahoo Messenger](ymsgr:sendIM?dgpmb01) ale poliției din București. Ne povestește despre cum au adunat peste 1000 de prieteni pe Facebook și zeci de comentarii la fiecare buletin informativ. Pe Twitter și Yahoo spune că ar fi interacționat cu peste 1.000.000 de cetățeni(interesant de investigat, pentru că Yahoo are limită de contacte și pe Twitter nu au foarte mulți urmăritori) 🙂
+**Christian Ciocan** , purtătorul de cuvânt al Poliției Capitalei, e responsabil pentru conturile de Twitter, Facebook și Yahoo Messenger ale poliției din București. Ne povestește despre cum au adunat peste 1000 de prieteni pe Facebook și zeci de comentarii la fiecare buletin informativ. Pe Twitter și Yahoo spune că ar fi interacționat cu peste 1.000.000 de cetățeni(interesant de investigat, pentru că Yahoo are limită de contacte și pe Twitter nu au foarte mulți urmăritori) 🙂
 
 **Alina Zara** , actriță ne vorbește despre Agenția de împlinit vise 🙂 Ei preiau dorințe ale oamenilor prin rețelele sociale și le împlinesc. Fac de toate – fundraising, lobby, soluții pentru oameni care nu le au încă. Pare o inițiativă simpatică, însă foarte puțin mediatizată.
 

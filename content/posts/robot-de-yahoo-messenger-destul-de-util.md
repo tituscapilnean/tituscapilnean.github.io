@@ -8,7 +8,7 @@ tags: ["yahoo"]
 author: titus_capilnean
 ---
 
-De ceva săptămâni, un prieten de-al meu a făcut un roboțel foarte mișto pentru Yahoo Messenger, numit [infobotro](ymsgr:addfriend?infobotro)(ăsta e și id-ul de mess, dai click pe el și îi dai add 🙂 ).
+De ceva săptămâni, un prieten de-al meu a făcut un roboțel foarte mișto pentru Yahoo Messenger, numit infobotro(ăsta e și id-ul de mess, dai click pe el și îi dai add 🙂 ).
 
 ![infobot](http://www.infobot.ro/wp-content/themes/excellence/images/robo.png)
 

@@ -13,7 +13,7 @@ In content marketing, a well-structured management system is key. I’ve spent o
 
 Producing content involves many stages and different people, each with different access levels. To keep track, I use a naming system:
 
-**[Person] [Access: Internal/External] [Type of File] – <Title>**
+**[Person] [Access: Internal/External] [Type of File] – \<Title\>**
 
 - The **‘Person’** tag shows who’s working on the document. In big teams, this helps us know who is responsible for a piece of content.
 - The **‘Access’** tag shows if the user is an internal or external team member. This makes it easier to manage document access, avoiding mix-ups and protecting your content.

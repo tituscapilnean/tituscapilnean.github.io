@@ -19,7 +19,7 @@ Așadar, dacă ai lucrat cu cineva bun din online ~~sau lucrezi tu în online~~(
 
 Și pentru că lista nu poate începe de la sine, fac eu câteva nominalizări :
 
-Magda Haluș – The Practice – [Linkedin](ttp://ro.linkedin.com/in/magdahalus)
+Magda Haluș – The Practice – [Linkedin](http://ro.linkedin.com/in/magdahalus)
 
 Cristina Putan – Freelancer – Linkedin
 
