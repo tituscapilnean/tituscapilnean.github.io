@@ -2,7 +2,7 @@
 title: "What's missing from Ebay Argos drop-off in the UK"
 date: 2016-02-26 15:48:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
-categories: ["English", "More"]
+categories: ["English", "Startups"]
 tags: []
 author: titus_capilnean
 ---

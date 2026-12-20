@@ -1,7 +1,7 @@
 ---
 title: "My thoughts on Initiative Q, the non-crypto controversial currency project"
 date: 2018-11-04 16:32:55 +0000
-categories: ["English", "More"]
+categories: ["English", "Finance"]
 tags: []
 author: titus_capilnean
 ---

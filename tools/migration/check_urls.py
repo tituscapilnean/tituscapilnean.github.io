@@ -40,6 +40,7 @@ def target(f):
 
 errors = []
 merged = {category_url(a): category_url(b) for a, b in MERGED.items()}
+merged["/categories/more/"] = "/categories/"
 urls = (here / "production-urls.txt").read_text().split()
 for url in urls + [BASE + p for p in ("/feed.xml", "/sitemap.xml", "/robots.txt", "/sw.min.js", "/CNAME", "/404.html")]:
     f = page(url)

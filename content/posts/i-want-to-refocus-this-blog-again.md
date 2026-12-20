@@ -1,7 +1,7 @@
 ---
 title: "I want to refocus this blog (again)"
 date: 2019-09-26 18:10:16 +0000
-categories: ["English", "More"]
+categories: ["English", "Life"]
 tags: []
 author: titus_capilnean
 ---

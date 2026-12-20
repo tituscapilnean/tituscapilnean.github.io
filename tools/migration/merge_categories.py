@@ -41,6 +41,13 @@ MERGED = {
     "Altele": "Altele de online",
 }
 
+# "More" was a catch-all: each post goes to its own topic, the URL to the map
+MOVED = {
+    "i-want-to-refocus-this-blog-again": {"More": "Life"},
+    "my-thoughts-on-initiative-q-the-non-crypto-controversial-currency-project": {"More": "Finance"},
+    "whats-missing-from-ebay-argos-drop-off-in-the-uk": {"More": "Startups"},
+}
+
 
 def url(name):
     """Category URL, with Jekyll's slug rules."""
@@ -54,7 +61,8 @@ def main():
             continue
         front, body = path.read_text(encoding="utf-8").split("\n---\n", 1)
         old = yaml.safe_load(front[4:])["categories"]
-        new = list(dict.fromkeys(MERGED.get(c, c) for c in old))
+        moves = MERGED | MOVED.get(path.stem, {})
+        new = list(dict.fromkeys(moves.get(c, c) for c in old))
         count.update(new)
         if new != old:
             line = f"categories: {json.dumps(new, ensure_ascii=False)}"
