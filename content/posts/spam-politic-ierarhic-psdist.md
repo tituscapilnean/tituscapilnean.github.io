@@ -1,0 +1,30 @@
+---
+title: "Spam politic ierarhic psdist"
+date: 2009-12-02 21:05:24 +0000
+lastmod: 2026-11-02 22:29:08 -0800
+aliases:
+  - "/2009/12/spam-politic-ierarhic-psdist/"
+categories: ["Altele de online", "Social Media"]
+tags: ["geoana", "mail", "spam"]
+author: titus_capilnean
+---
+
+O ardem din nou politic și vă povestesc despre un **SPAM amuzant** primit astăzi.
+
+> Duminica, 6 Decembrie 2009 este o zi istorica pentru Romania. Este ziua cand partidul nostru, ca parte integranta din coalitia impotriva tiranului, va inlocui regimul Basescu. Va chem sa fiti prezenti la urne, alaturi de intreaga familie, in duminica cea mai importanta.
+> 
+> Ati aflat deja, desigur, de la televiziune si din presa, ca Partidul Social Democrat si-a asigurat sustinerea totala a Partidului National Liberal. Prin negocieri … etc
+
+
+
+Adică nişte **bla bla electoral** trimis de PSD prin Quantum-Marketing, o firmă care nu are un site funcțional.
+
+Are un **buton de dezabonare** care duce către nimic(identic cu nimicul site-ului lor), așa că l-am catalogat imediat ca SPAM și i-am trimis scrisoarea standard către spammeri, de la Ionuț de pe blog.
+
+După câteva minute am primit **un nou mail de la aceeași micuți** , de data asta cu omul din spate schimbat. Surpriză. Mailul era trimis de **Iliescu** însuși, pentru că am îndrăznit să îi scriu lui Geoană că e Spammer 🙂
+
+
+
+Am mers cu o treaptă mai sus și am fost contactat de șeful însuși. I-am trimis și lui scrisoarea standard, dar de data asta n-am mai primit niciun răspuns. Mă așteptam să fie **Năstase sau Vanghelie** în următorul mail, dar deh, poate că la ei durează puțin mai mult până retrimit avalanșa de spamuri cu al 3-lea nume.
+
+Voi ce spamuri electorale ați primit?
