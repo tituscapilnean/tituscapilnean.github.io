@@ -2,7 +2,7 @@
 title: Competitive people, choose your battles
 date: 2020-02-17 10:00:00 +0200
 lastmod: 2026-03-16 22:10:12 -0700
-categories: [English, Life Strategy]
+categories: ["English", "Life"]
 tags: []
 author: titus_capilnean
 ---

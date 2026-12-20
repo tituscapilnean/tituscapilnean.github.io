@@ -1,20 +1,18 @@
 # Groups on /categories/. A category that is not listed here shows up under
 # "Everything else". English and Romanian are the language switch at the top.
 - name: AI and technology
-  categories: [AI, Artificial Intelligence, GenAI, Brain Interfaces, Technology, Infrastructure, Blockchain, Crypto, Cu telefonul, Mobile]
+  categories: [AI, Technology, Blockchain, Cu telefonul]
 - name: Marketing and advertising
-  categories: [Marketing, Social Media, Online Training, Digital Tips, Sondaje și Studii, Publicitate, Istoria reclamelor bune, Advertising, Advertising Strategy, Advertising Business Models, Branding]
+  categories: [Marketing, Social Media, Online Training, Digital Tips, Sondaje și Studii, Publicitate, Istoria reclamelor bune]
 - name: PR and communication
-  categories: [Relatii Publice, PR, PR 3.0, Comunicare, Community]
+  categories: [Relatii Publice, PR 3.0, Comunicare]
 - name: Startups and business
-  categories: [Startups, More Startups, Startups Strategy, Strategy, Business, Business Models, Business & Investitii, Change Management, Mining, Food Delivery]
-- name: Careers and hiring
-  categories: [Career, Hiring, Recruiting]
+  categories: [Startups, Strategy, Business, Business Models, Business & Investitii, Change Management, Mining]
 - name: Money and investing
-  categories: [Finance, Investing, Investitii, Venture Capital, Real Estate]
+  categories: [Finance, Investitii, Venture Capital]
 - name: Politics and Romania
-  categories: [Politics, Politica, Politică, Romania, Uniunea Europeana]
+  categories: [Politics, Politica, Romania]
 - name: Events and podcast
   categories: [Podcast, Evenimente, Digital Events]
 - name: Life and culture
-  categories: [Life, Life Strategy, Turism, Filme Bucuresti, Writing, Meta]
+  categories: [Life, Turism, Filme Bucuresti]

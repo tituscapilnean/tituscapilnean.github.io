@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
+from merge_categories import MERGED, url as category_url
+
 site = Path(sys.argv[1])
 here = Path(__file__).parent
 BASE = "https://tituscapilnean.ro"
@@ -37,6 +39,7 @@ def target(f):
 
 
 errors = []
+merged = {category_url(a): category_url(b) for a, b in MERGED.items()}
 urls = (here / "production-urls.txt").read_text().split()
 for url in urls + [BASE + p for p in ("/feed.xml", "/sitemap.xml", "/robots.txt", "/sw.min.js", "/CNAME", "/404.html")]:
     f = page(url)
@@ -47,6 +50,10 @@ for url in urls + [BASE + p for p in ("/feed.xml", "/sitemap.xml", "/robots.txt"
         to = target(f)
         if to != f"{BASE}/page/{paged[1]}/" or not page(to):
             errors.append(f"bad redirect: {url} -> {to}")
+    elif unquote(urlparse(url).path) in merged:
+        to = target(f)
+        if not to or not page(to) or target(page(to)) or unquote(urlparse(to).path) != merged[unquote(urlparse(url).path)]:
+            errors.append(f"bad category redirect: {url} -> {to}")
     elif f.name == "index.html" and target(f):
         errors.append(f"is now a redirect: {url} -> {target(f)}")
 

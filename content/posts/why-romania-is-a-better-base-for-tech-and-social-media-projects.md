@@ -1,7 +1,7 @@
 ---
 title: "Why Romania is a better base for tech and social media projects"
 date: 2014-05-13 15:27:10 +0000
-categories: ["English", "Infrastructure"]
+categories: ["English", "Technology"]
 tags: []
 author: titus_capilnean
 ---

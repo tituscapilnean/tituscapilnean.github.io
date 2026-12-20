@@ -1,7 +1,7 @@
 ---
 title: "eBook Review: How to get started with Facebook Ads in B2B"
 date: 2020-05-31 00:41:04 +0000
-categories: ["English", "Advertising", "Digital Tips"]
+categories: ["English", "Marketing", "Digital Tips"]
 tags: []
 author: titus_capilnean
 ---

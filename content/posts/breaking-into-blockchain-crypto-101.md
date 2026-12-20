@@ -1,7 +1,7 @@
 ---
 title: Breaking into Blockchain – Crypto 101
 date: 2018-08-07 00:00:00 +0000
-categories: [Crypto, Blockchain, English]
+categories: ["Blockchain", "English"]
 tags: [blockchain]
 author: Titus   
 ---

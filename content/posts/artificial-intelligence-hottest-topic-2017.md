@@ -2,7 +2,7 @@
 title: Artificial Intelligence – the Hottest Topic of 2017
 date: 2017-01-03 00:00:00 +0000
 lastmod: 2026-03-16 21:17:50 -0700
-categories: [Startups Strategy, English]
+categories: ["Startups", "English"]
 tags: [ai, startups]
 author: Titus
 ---

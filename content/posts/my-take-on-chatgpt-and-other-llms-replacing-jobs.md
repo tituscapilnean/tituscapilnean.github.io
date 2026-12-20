@@ -2,7 +2,7 @@
 title: My take on ChatGPT and other LLMs Replacing Jobs
 date: 2023-02-28 10:00:00 +0000
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Artificial Intelligence]
+categories: ["English", "AI"]
 tags: [automation, jobs]
 author: titus_capilnean
 ---

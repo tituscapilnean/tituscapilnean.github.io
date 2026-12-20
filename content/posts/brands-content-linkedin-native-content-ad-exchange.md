@@ -2,7 +2,7 @@
 title: "Brands, Content & the LinkedIn Native Content Ad Exchange"
 date: 2016-06-08 10:12:33 +0000
 lastmod: 2025-05-05 02:13:12 +0000
-categories: [Advertising Business Models, English]
+categories: ["Marketing", "English"]
 tags: [linkedin]
 author: Titus
 ---

@@ -2,7 +2,7 @@
 title: Failed food deliveries – a technology fix
 date: 2020-08-09 10:00:00 +0000
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Blockchain, Food Delivery]
+categories: ["English", "Blockchain"]
 tags: [blockchain, identity]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2016-05-19 09:00:00 +0300
 lastmod: 2026-03-16 21:01:02 -0700
 aliases:
   - "/2016/05/cautam-country-manager-pentru-romania-la-transfergo/"
-categories: [Romanian, Hiring]
+categories: ["Romanian", "Business"]
 tags: [jobs, online, transfergo]
 author: titus_capilnean
 ---

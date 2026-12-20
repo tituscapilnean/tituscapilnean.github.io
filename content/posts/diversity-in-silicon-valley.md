@@ -1,7 +1,7 @@
 ---
 title: "Diversity in Silicon Valley"
 date: 2017-04-11 02:10:22 +0000
-categories: ["English", "Recruiting", "Startups"]
+categories: ["English", "Startups"]
 tags: []
 author: titus_capilnean
 ---

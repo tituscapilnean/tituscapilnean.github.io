@@ -2,7 +2,7 @@
 title: "Manipularea, aurul și fariseii – gânduri după alegerile din 2025 care trebuiau să se termine în 2024"
 date: 2025-05-21 17:00:00 +0300
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [Romanian, Politică]
+categories: ["Romanian", "Politica"]
 tags: [alegeri]
 author: titus_capilnean
 ---

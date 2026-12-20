@@ -1,7 +1,7 @@
 ---
 title: "Three Out of Four: Grading My 2020 Unicorn Calls"
 date: 2026-04-14 12:00:00 +0000
-categories: [English, Investing]
+categories: ["English", "Venture Capital"]
 tags: [investing, "2026"]
 author: titus
 ---

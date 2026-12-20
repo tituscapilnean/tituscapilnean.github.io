@@ -2,7 +2,7 @@
 title: "The road to a fully digital brain v1.0"
 date: 2019-10-03 10:00:00 +0000
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Brain Interfaces]
+categories: ["English", "AI"]
 tags: [ai]
 author: titus_capilnean
 ---

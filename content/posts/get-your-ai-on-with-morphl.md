@@ -2,7 +2,7 @@
 title: Get your AI On with MorphL – Marketing AI Products
 date: 2020-06-10 10:00:00 +0000
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Artificial Intelligence]
+categories: ["English", "AI"]
 tags: [marketing, ai]
 author: titus_capilnean
 ---

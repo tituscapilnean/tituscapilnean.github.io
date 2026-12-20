@@ -1,7 +1,7 @@
 ---
 title: "Land Rover UK underperformed with its #CanAndWill campaign"
 date: 2014-08-18 15:34:32 +0000
-categories: ["English", "Advertising"]
+categories: ["English", "Marketing"]
 tags: []
 author: titus_capilnean
 ---

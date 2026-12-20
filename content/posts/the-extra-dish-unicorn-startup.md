@@ -2,7 +2,7 @@
 title: "The Extra Dish on Wall-Street.ro: Delicious business in the UK: A Unicorn start-up for food lovers"
 date: 2015-02-17 09:00:00 +0000
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, More Startups]
+categories: ["English", "Startups"]
 tags: [startup]
 author: titus_capilnean
 ---

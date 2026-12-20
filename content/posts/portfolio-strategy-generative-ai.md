@@ -2,7 +2,7 @@
 title: Portfolio Strategy – Betting my retirement on Generative AI
 date: 2023-06-16 10:00:00 +0800
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Finance, GenAI]
+categories: ["English", "Finance", "AI"]
 tags: []
 author: titus_capilnean
 ---

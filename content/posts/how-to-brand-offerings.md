@@ -2,7 +2,7 @@
 title: How to brand offerings and leverage the brand – A lesson from Apple
 date: 2014-06-24 09:00:00 +0800
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Branding]
+categories: ["English", "Marketing"]
 tags: [branding, apple, marketing, digital] 
 author: titus_capilnean
 ---

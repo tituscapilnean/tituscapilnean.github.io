@@ -2,7 +2,7 @@
 title: PR 3.0 – Lucrarea mea de licență din 2012
 date: 2020-06-07 10:00:00 +0300
 lastmod: 2026-03-16 22:10:12 -0700
-categories: [Romanian, PR]
+categories: ["Romanian", "PR 3.0"]
 tags: [pr, comunicare, digital, romania, internet]
 author: titus_capilnean
 ---

@@ -2,7 +2,7 @@
 title: "Triple-Ping Your Docs: How I Use Claude, Gemini & o3 to Beat Bland AI Writing"
 date: 2025-05-20 17:00:00 -0400
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Writing]
+categories: ["English", "AI"]
 tags: []
 author: titus_capilnean
 ---

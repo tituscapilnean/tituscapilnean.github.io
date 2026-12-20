@@ -1,7 +1,7 @@
 ---
 title: "Top 10 Pitfalls to Avoid in Your Small Business Acquisition Journey"
 date: 2023-05-26 10:00:00 +0000
-categories: [English, Career]
+categories: ["English", "Strategy"]
 tags: [private market labs, smb, acquisition, search fund]
 author: titus_capilnean
 ---

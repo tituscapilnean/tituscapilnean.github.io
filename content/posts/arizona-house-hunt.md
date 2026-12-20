@@ -2,7 +2,7 @@
 title: I viewed 22 houses in 3 days in Arizona. Here’s what I learned
 date: 2018-12-09 10:00:00 +0000
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [English, Real Estate]
+categories: ["English", "Finance"]
 tags: []
 author: titus_capilnean
 ---
