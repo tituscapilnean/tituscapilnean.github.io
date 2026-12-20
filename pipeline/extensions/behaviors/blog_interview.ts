@@ -38,6 +38,13 @@ const AskArgsSchema = TargetSchema.extend({
   timeoutMinutes: z.number().default(30),
 });
 
+const RecordAnswerArgsSchema = TargetSchema.extend({
+  question: z.string().min(1).describe("The question Titus answered"),
+  answer: z.string().trim().min(1).describe(
+    "His written answer, word for word, typos included",
+  ),
+});
+
 const LintArgsSchema = TargetSchema.extend({
   postPath: z.string().optional().describe(
     "Lint a published post instead of a draft",
@@ -69,6 +76,8 @@ const AnswerSchema = z.object({
   answeredAt: z.string(),
   draftPath: z.string(),
   slug: z.string().optional(),
+  // Answers recorded before written mode existed have no mode: they're voice
+  mode: z.enum(["voice", "written"]).optional(),
 });
 
 const LintSchema = z.object({
@@ -119,6 +128,7 @@ type Submission = {
   skipped: boolean;
   durationSeconds: number;
   audio: Uint8Array | null;
+  mode: "voice" | "written";
 };
 
 // Drafts and published posts share a folder; `draft: true` tells them apart.
@@ -346,6 +356,7 @@ async function waitForAnswer(
           skipped: form.get("skipped") === "true",
           durationSeconds: Number(form.get("durationSeconds") ?? 0),
           audio,
+          mode: "voice",
         });
         return new Response("ok");
       }
@@ -380,8 +391,10 @@ async function appendToDraft(
   const stamp = answeredAt.toISOString().slice(0, 16).replace("T", " ");
   const body = answer.skipped
     ? "_Skipped._"
-    : answer.transcript || "_No transcript captured._";
-  const entry = `### Q: ${question}\n\n_Answered ${stamp} UTC, ${answer.durationSeconds}s spoken_\n\n${body}\n\n`;
+    // A line starting with # would read as a section of the stub
+    : answer.transcript.replace(/^(#+ )/gm, "\\$1") || "_No transcript captured._";
+  const how = answer.mode === "written" ? "in writing" : `${answer.durationSeconds}s spoken`;
+  const entry = `### Q: ${question}\n\n_Answered ${stamp} UTC, ${how}_\n\n${body}\n\n`;
 
   let next: string;
   if (md.includes("\n## Interview\n")) {
@@ -398,6 +411,39 @@ async function appendToDraft(
     next = md.trimEnd() + "\n\n## Interview\n\n" + entry;
   }
   await Deno.writeTextFile(draftPath, next);
+}
+
+// Both interview modes end here: store the answer, then add it to the draft.
+async function saveAnswer(
+  context: Context,
+  target: Target,
+  question: string,
+  answer: Submission,
+  askedAt: Date,
+): Promise<{ dataHandles: { name: string }[] }> {
+  const draftPath = resolveDraft(target, context.globalArgs);
+  const answeredAt = new Date();
+  const id = `qa-${answeredAt.toISOString().replace(/[:.]/g, "-")}`;
+  const handles = [
+    await context.writeResource("answer", id, {
+      question,
+      transcript: answer.transcript,
+      skipped: answer.skipped,
+      durationSeconds: answer.durationSeconds,
+      askedAt: askedAt.toISOString(),
+      answeredAt: answeredAt.toISOString(),
+      draftPath,
+      slug: target.slug ?? slugOf(draftPath),
+      mode: answer.mode,
+    }),
+  ];
+  if (answer.audio && answer.audio.length > 0) {
+    handles.push(
+      await context.createFileWriter("audio", `audio-${id}`).writeAll(answer.audio),
+    );
+  }
+  await appendToDraft(draftPath, question, answer, answeredAt);
+  return { dataHandles: handles };
 }
 
 // ---------- lint ----------
@@ -508,7 +554,7 @@ export const behavior = {
       garbageCollection: 50,
     },
     answer: {
-      description: "One interview question and its transcribed answer",
+      description: "One interview question and its answer, transcribed or written",
       schema: AnswerSchema,
       lifetime: "infinite",
       garbageCollection: 50,
@@ -593,30 +639,29 @@ export const behavior = {
           globalArgs,
           args.timeoutMinutes,
         );
-        const answeredAt = new Date();
-        const id = `qa-${answeredAt.toISOString().replace(/[:.]/g, "-")}`;
+        return await saveAnswer(context, args, args.question, answer, askedAt);
+      },
+    },
 
-        const handles = [
-          await context.writeResource("answer", id, {
-            question: args.question,
-            transcript: answer.transcript,
-            skipped: answer.skipped,
-            durationSeconds: answer.durationSeconds,
-            askedAt: askedAt.toISOString(),
-            answeredAt: answeredAt.toISOString(),
-            draftPath,
-            slug: args.slug ?? slugOf(draftPath),
-          }),
-        ];
-        if (answer.audio && answer.audio.length > 0) {
-          handles.push(
-            await context.createFileWriter("audio", `audio-${id}`).writeAll(
-              answer.audio,
-            ),
-          );
-        }
-        await appendToDraft(draftPath, args.question, answer, answeredAt);
-        return { dataHandles: handles };
+    record_answer: {
+      description:
+        "Written mode: store an answer Titus typed in chat, word for word, and append it to the draft's Interview section. Same data as ask, without the recorder.",
+      arguments: RecordAnswerArgsSchema,
+      execute: async (args: z.infer<typeof RecordAnswerArgsSchema>, context: Context) => {
+        await Deno.stat(resolveDraft(args, context.globalArgs));
+        return await saveAnswer(
+          context,
+          args,
+          args.question,
+          {
+            transcript: args.answer,
+            skipped: false,
+            durationSeconds: 0,
+            audio: null,
+            mode: "written",
+          },
+          new Date(),
+        );
       },
     },
 

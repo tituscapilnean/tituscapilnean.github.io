@@ -27,6 +27,8 @@ globalArguments:
               title: { type: string, minLength: 1 }
               idea: { type: string, minLength: 1 }
               moment: { type: string }
+              # How Titus wants to be interviewed; voice if not set
+              interviewMode: { type: string, enum: [voice, written] }
       transitions:
         - name: stub
           to: stubbing
@@ -87,7 +89,7 @@ globalArguments:
               config: { artifact: outline }
 
     - id: interview
-      description: Voice-interview Titus one question at a time with blog-pipeline ask.
+      description: Interview Titus one question at a time, by voice (blog-pipeline ask) or in writing (blog-pipeline record_answer).
       work:
         mode: interactive
         skills: [titus-blog-voice]
