@@ -1,18 +1,27 @@
-# Groups on /categories/. A category that is not listed here shows up under
-# "Everything else". English and Romanian are the language switch at the top.
-- name: AI and technology
+# Cards on /categories/, in this order, shown once per language. A card only
+# lists categories that have posts in that language. A category missing from
+# this file shows up under "Everything else" / "Altele".
+- en: AI and technology
+  ro: Tehnologie
   categories: [AI, Technology, Blockchain, Cu telefonul]
-- name: Marketing and advertising
+- en: Marketing
+  ro: Marketing și publicitate
   categories: [Marketing, Social Media, Online Training, Digital Tips, Sondaje și Studii, Publicitate, Istoria reclamelor bune]
-- name: PR and communication
+- en: PR and communication
+  ro: PR și comunicare
   categories: [Relatii Publice, PR 3.0, Comunicare]
-- name: Startups and business
-  categories: [Startups, Strategy, Business, Business Models, Business & Investitii, Change Management, Mining]
-- name: Money and investing
-  categories: [Finance, Investitii, Venture Capital]
-- name: Politics and Romania
+- en: Startups and business
+  ro: Business și investiții
+  categories: [Startups, Strategy, Business, Business Models, Business & Investitii, Investitii, Change Management, Mining]
+- en: Money and investing
+  ro: Bani
+  categories: [Finance, Venture Capital]
+- en: Politics
+  ro: Politică și România
   categories: [Politics, Politica, Romania]
-- name: Events and podcast
+- en: Events
+  ro: Evenimente și podcast
   categories: [Podcast, Evenimente, Digital Events]
-- name: Life and culture
+- en: Life
+  ro: Călătorii și filme
   categories: [Life, Turism, Filme Bucuresti]

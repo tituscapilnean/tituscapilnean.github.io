@@ -107,14 +107,110 @@ main article > header img.rounded-full,
   color: #16181c;
 }
 
-/* Categories grouped by theme */
-.category-theme {
-  margin-top: 2.25rem;
+/* Categories page: the map of the archive */
+.count {
+  color: rgb(var(--color-neutral-500));
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
 }
 
-.category-theme-terms {
+.dark .count {
+  color: rgb(var(--color-neutral-400));
+}
+
+.archive-language {
+  margin-top: 3.5rem;
+  scroll-margin-top: 1rem;
+}
+
+.archive-all,
+.back-to-map {
+  color: rgb(var(--color-primary-600));
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.dark .archive-all,
+.dark .back-to-map {
+  color: rgb(var(--color-primary-400));
+}
+
+.archive-all:hover,
+.back-to-map:hover {
+  text-decoration: underline;
+}
+
+.archive-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.archive-card {
+  padding: 1.1rem 1.25rem 0.75rem;
+  border: 1px solid rgb(var(--color-neutral-200));
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.dark .archive-card {
+  border-color: rgb(var(--color-neutral-700));
+  background: #181c21;
+}
+
+.archive-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.archive-card p {
+  margin-bottom: 0.4rem;
+  color: rgb(var(--color-neutral-500));
+  font-size: 0.875rem;
+}
+
+.dark .archive-card p {
+  color: rgb(var(--color-neutral-400));
+}
+
+.archive-card a {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 0.75rem;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  border-top: 1px solid rgb(var(--color-neutral-200));
+  font-size: 1rem;
+}
+
+.dark .archive-card a {
+  border-color: rgb(var(--color-neutral-700));
+}
+
+.archive-card a:hover,
+.archive-years a:hover {
+  color: rgb(var(--color-primary-600));
+}
+
+.dark .archive-card a:hover,
+.dark .archive-years a:hover {
+  color: rgb(var(--color-primary-400));
+}
+
+.archive-years {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  gap: 0.5rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.archive-years a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  font-weight: 600;
 }
