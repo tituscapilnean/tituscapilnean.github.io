@@ -1,0 +1,34 @@
+{{ define "main" }}
+  {{/* Themes come from data/category_themes.yaml */}}
+  {{ $terms := .Data.Terms.ByCount }}
+  {{ $shown := slice "English" "Romanian" }}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  {{ partial "language-switch.html" . }}
+  {{ range hugo.Data.category_themes }}
+    {{ $names := .categories }}
+    {{ $shown = $shown | append $names }}
+    {{ template "theme" (dict "name" .name "terms" $terms "in" $names) }}
+  {{ end }}
+  {{ template "theme" (dict "name" "Everything else" "terms" $terms "notin" $shown) }}
+{{ end }}
+
+{{ define "theme" }}
+  {{ $group := slice }}
+  {{ $in := .in }}
+  {{ $notin := .notin }}
+  {{ range .terms }}
+    {{ if cond (eq $in nil) (not (in $notin .Page.Title)) (in $in .Page.Title) }}
+      {{ $group = $group | append . }}
+    {{ end }}
+  {{ end }}
+  {{ with $group }}
+    <section class="category-theme">
+      <h2 class="text-2xl font-bold text-neutral-700 dark:text-neutral-300">{{ $.name }}</h2>
+      <div class="category-theme-terms">
+        {{ range . }}{{ partial "term-link/text.html" . }}{{ end }}
+      </div>
+    </section>
+  {{ end }}
+{{ end }}

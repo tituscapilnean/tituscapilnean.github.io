@@ -106,3 +106,15 @@ main article > header img.rounded-full,
   background: var(--brand-gradient);
   color: #16181c;
 }
+
+/* Categories grouped by theme */
+.category-theme {
+  margin-top: 2.25rem;
+}
+
+.category-theme-terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}

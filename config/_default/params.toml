@@ -36,6 +36,7 @@ fingerprintAlgorithm = "sha256"
   showRelatedContent = true
   relatedContentLimit = 3
   showTaxonomies = true
+  showTags = false # tag pages still exist, for old links and search engines
 
 [list]
   showSummary = true
