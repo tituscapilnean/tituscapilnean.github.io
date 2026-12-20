@@ -4,7 +4,7 @@ date: 2014-03-28 07:50:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/03/problema-de-corporatist-sau-freelancer-de-unde-comand-de-mancare/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Gadgeturi și aplicații"]
 tags: ["mobil"]
 author: titus_capilnean
 ---

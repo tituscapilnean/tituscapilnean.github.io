@@ -4,7 +4,7 @@ date: 2009-07-19 20:49:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/la-mare-nu-cu-masina/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: ["anunt", "distractiv", "mare", "masina"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Te defineste modul in care treci strada"
 date: 2009-11-30 22:19:52 +0000
 aliases:
   - "/2009/12/te-defineste-modul-in-care-treci-strada/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Societate"]
 tags: ["viata"]
 author: titus_capilnean
 ---

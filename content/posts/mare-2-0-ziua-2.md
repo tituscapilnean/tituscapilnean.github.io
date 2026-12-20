@@ -4,7 +4,7 @@ date: 2009-07-28 18:19:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/mare-2-0-ziua-2/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: ["cariera", "job", "mare", "online"]
 author: titus_capilnean
 ---

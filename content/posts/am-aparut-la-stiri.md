@@ -3,7 +3,7 @@ title: "Am aparut la stiri"
 date: 2009-11-08 20:41:18 +0000
 aliases:
   - "/2009/11/am-aparut-la-stiri/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Presă și TV", "Social Media"]
 tags: ["politia", "social-media", "tv", "twitter"]
 author: titus_capilnean
 ---

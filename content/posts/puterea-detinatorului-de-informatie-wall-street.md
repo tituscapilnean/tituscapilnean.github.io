@@ -4,7 +4,7 @@ date: 2009-06-08 05:45:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/06/puterea-detinatorului-de-informatie-wall-street/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Filme și muzică"]
 tags: ["film", "piata"]
 author: titus_capilnean
 ---

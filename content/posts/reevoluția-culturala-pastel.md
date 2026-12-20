@@ -3,7 +3,7 @@ title: "ReEvoluția Culturală – pastel"
 date: 2009-07-03 09:40:00 +0000
 aliases:
   - "/2009/07/reevoluția-culturala-pastel/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Societate"]
 tags: ["ganduri"]
 author: titus_capilnean
 ---

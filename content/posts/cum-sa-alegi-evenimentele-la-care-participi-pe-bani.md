@@ -4,7 +4,7 @@ date: 2013-02-19 11:57:53 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/cum-sa-alegi-evenimentele-la-care-participi-pe-bani/"
-categories: ["Romanian", "Altele de online", "Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2013", "de-ce", "evenimente", "motive", "participare", "romania"]
 author: titus_capilnean
 ---

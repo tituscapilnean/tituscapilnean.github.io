@@ -4,7 +4,7 @@ date: 2009-10-05 21:40:14 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/articolele-saptamanii-pe-titusblog-net/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: []
 author: titus_capilnean
 ---

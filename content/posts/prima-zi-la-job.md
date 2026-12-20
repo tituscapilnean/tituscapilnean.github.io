@@ -3,7 +3,7 @@ title: "Prima zi la job"
 date: 2009-05-25 18:57:00 +0000
 aliases:
   - "/2009/05/prima-zi-la-job/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: ["job", "online"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-07-26 08:30:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/daca-as-fi-student-as-ocoli-oxford-ul-daca-a-acceptat-o-asa-gandire/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-05-03 16:38:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/05/televiziunile-de-stiri-de-la-noi-nu-respecta-dreptul-la-imagine/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Presă și TV"]
 tags: ["imagine", "tv"]
 author: titus_capilnean
 ---

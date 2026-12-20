@@ -4,7 +4,7 @@ date: 2012-02-07 12:09:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/social-media-nu-omoara-website-urile-ci-le-modifica-utilitatea/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["social-media", "trenduri", "website"]
 author: titus_capilnean
 ---

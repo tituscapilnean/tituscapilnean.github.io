@@ -4,7 +4,7 @@ date: 2010-03-01 13:02:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/un-mod-inedit-de-a-agata-hainele/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Creativitate"]
 tags: ["creativ", "inedit"]
 author: titus_capilnean
 ---

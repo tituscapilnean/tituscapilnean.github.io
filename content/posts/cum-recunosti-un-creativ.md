@@ -4,7 +4,7 @@ date: 2013-09-24 07:13:37 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/09/cum-recunosti-un-creativ/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Creativitate"]
 tags: ["caracteristici", "creativitate", "oameni"]
 author: titus_capilnean
 ---

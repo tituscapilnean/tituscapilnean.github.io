@@ -4,7 +4,7 @@ date: 2009-07-17 06:45:47 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/ce-a-avut-cu-bietul-petrache/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["bucuresti", "distractiv", "inedit", "metrou"]
 author: titus_capilnean
 ---

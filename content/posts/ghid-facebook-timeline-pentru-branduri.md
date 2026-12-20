@@ -4,7 +4,7 @@ date: 2012-03-28 14:33:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/03/ghid-facebook-timeline-pentru-branduri/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Social Media"]
 tags: ["ghid", "timeline"]
 author: titus_capilnean
 ---

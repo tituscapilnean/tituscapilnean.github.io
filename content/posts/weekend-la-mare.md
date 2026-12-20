@@ -3,7 +3,7 @@ title: "Weekend la mare"
 date: 2009-07-17 14:13:05 +0000
 aliases:
   - "/2009/07/weekend-la-mare/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: ["anunt", "mare"]
 author: titus_capilnean
 ---

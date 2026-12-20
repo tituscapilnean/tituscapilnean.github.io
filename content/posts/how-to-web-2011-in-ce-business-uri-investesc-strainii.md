@@ -4,7 +4,7 @@ date: 2011-11-09 08:34:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/how-to-web-2011-in-ce-business-uri-investesc-strainii/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2011", "how-to-web", "live-blog"]
 author: titus_capilnean
 ---

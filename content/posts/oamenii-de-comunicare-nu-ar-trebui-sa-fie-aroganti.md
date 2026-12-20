@@ -4,7 +4,7 @@ date: 2011-03-09 11:09:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/03/oamenii-de-comunicare-nu-ar-trebui-sa-fie-aroganti/"
-categories: ["Romanian", "Altele de online", "Marketing", "Publicitate"]
+categories: ["Romanian", "Marketing", "Publicitate"]
 tags: ["comunicare", "ganduri", "oameni"]
 author: titus_capilnean
 ---

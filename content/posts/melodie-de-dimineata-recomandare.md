@@ -3,7 +3,7 @@ title: "Melodie de dimineata – recomandare"
 date: 2009-09-17 04:46:45 +0000
 aliases:
   - "/2009/09/melodie-de-dimineata-recomandare/"
-categories: ["Romanian", "Altele de online", "Cu telefonul"]
+categories: ["Romanian", "Filme și muzică"]
 tags: []
 author: titus_capilnean
 ---

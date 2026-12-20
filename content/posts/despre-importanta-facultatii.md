@@ -4,7 +4,7 @@ date: 2023-08-13 10:00:00 +0300
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2023/08/despre-importanta-facultatii-si-cum-sa-te-asiguri-ca-esti-angajabil/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: []
 author: titus_capilnean
 ---

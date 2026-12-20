@@ -4,7 +4,7 @@ date: 2011-06-05 22:12:53 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/teatru-in-aer-la-sibiu/"
-categories: ["Romanian", "Altele de online", "Evenimente", "Turism"]
+categories: ["Romanian", "Evenimente", "Turism"]
 tags: []
 author: titus_capilnean
 ---

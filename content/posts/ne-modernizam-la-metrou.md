@@ -4,7 +4,7 @@ date: 2010-01-05 09:54:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/ne-modernizam-la-metrou/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["intamplari", "metrou"]
 author: titus_capilnean
 ---

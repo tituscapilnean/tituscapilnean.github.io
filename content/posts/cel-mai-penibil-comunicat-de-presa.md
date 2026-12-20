@@ -3,7 +3,7 @@ title: "Cel mai penibil comunicat de presa"
 date: 2012-05-04 13:20:19 +0000
 aliases:
   - "/2012/05/cel-mai-penibil-comunicat-de-presa/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["bucuresti"]
 author: titus_capilnean
 ---

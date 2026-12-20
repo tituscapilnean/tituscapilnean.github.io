@@ -4,7 +4,7 @@ date: 2013-10-12 14:05:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/10/un-site-din-estonia-ia-amenda-pentru-defaimare-in-comentarii/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["internet", "online"]
 author: titus_capilnean
 ---

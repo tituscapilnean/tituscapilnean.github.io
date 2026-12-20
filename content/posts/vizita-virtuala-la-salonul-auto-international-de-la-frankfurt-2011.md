@@ -4,7 +4,7 @@ date: 2011-09-16 10:15:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/09/vizita-virtuala-la-salonul-auto-international-de-la-frankfurt-2011/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: []
 author: titus_capilnean
 ---

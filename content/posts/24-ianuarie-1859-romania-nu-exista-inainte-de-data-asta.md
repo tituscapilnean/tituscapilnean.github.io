@@ -4,7 +4,7 @@ date: 2011-01-24 12:00:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/24-ianuarie-1859-romania-nu-exista-inainte-de-data-asta/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Societate"]
 tags: ["romania"]
 author: titus_capilnean
 ---

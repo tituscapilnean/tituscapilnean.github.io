@@ -4,7 +4,7 @@ date: 2012-01-04 12:17:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/cateva-trenduri-de-online-pentru-2012/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Marketing"]
 tags: ["2012", "comunicare", "online", "piata", "trenduri"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Presa online face transcrieri de la TV"
 date: 2012-04-19 09:01:27 +0000
 aliases:
   - "/2012/04/presa-online-face-transcrieri-de-la-tv/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Presă și TV"]
 tags: ["online", "politica", "promovare", "tv"]
 author: titus_capilnean
 ---

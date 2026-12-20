@@ -4,7 +4,7 @@ date: 2012-01-28 09:48:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/de-ce-sunt-de-acord-cu-acta/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["2012"]
 author: titus_capilnean
 ---

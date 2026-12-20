@@ -3,7 +3,7 @@ title: "Pestele blogosferic fericit"
 date: 2009-09-23 11:25:30 +0000
 aliases:
   - "/2009/09/pestele-blogosferic-fericit/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Blogosferă"]
 tags: ["arhi", "film"]
 author: titus_capilnean
 ---

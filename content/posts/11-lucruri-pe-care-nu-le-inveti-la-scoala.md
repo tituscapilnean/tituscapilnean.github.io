@@ -4,7 +4,7 @@ date: 2010-09-03 09:43:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/11-lucruri-pe-care-nu-le-inveti-la-scoala/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: ["email", "reguli", "viata"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2012-01-09 11:14:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/imobiliarele-criza-si-online-ul-nu-arata-a-2012/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["2012", "online", "website"]
 author: titus_capilnean
 ---

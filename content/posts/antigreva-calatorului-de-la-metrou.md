@@ -3,7 +3,7 @@ title: "Antigreva calatorului de la metrou"
 date: 2009-11-18 08:16:00 +0000
 aliases:
   - "/2009/11/antigreva-calatorului-de-la-metrou/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["greva", "metrou", "protest"]
 author: titus_capilnean
 ---

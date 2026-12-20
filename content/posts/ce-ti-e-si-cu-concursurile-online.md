@@ -3,7 +3,7 @@ title: "Ce ti-e si cu concursurile online"
 date: 2009-11-05 09:36:51 +0000
 aliases:
   - "/2009/11/ce-ti-e-si-cu-concursurile-online/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Blogosferă"]
 tags: ["bloguri", "concursuri", "online"]
 author: titus_capilnean
 ---

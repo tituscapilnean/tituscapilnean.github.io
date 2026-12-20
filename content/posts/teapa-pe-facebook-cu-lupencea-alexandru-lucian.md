@@ -4,7 +4,7 @@ date: 2012-11-28 17:24:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/11/teapa-pe-facebook-cu-lupencea-alexandru-lucian/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "fani", "teapa"]
 author: titus_capilnean
 ---

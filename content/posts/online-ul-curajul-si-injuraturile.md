@@ -4,7 +4,7 @@ date: 2012-03-21 12:16:51 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2012/03/online-ul-curajul-si-injuraturile/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["online"]
 author: titus_capilnean
 ---

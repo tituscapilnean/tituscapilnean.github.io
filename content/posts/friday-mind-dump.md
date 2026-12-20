@@ -3,7 +3,7 @@ title: "Friday mind dump"
 date: 2010-02-12 11:38:38 +0000
 aliases:
   - "/2010/02/friday-mind-dump/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["personal"]
 author: titus_capilnean
 ---

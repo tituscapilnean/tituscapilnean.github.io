@@ -4,7 +4,7 @@ date: 2013-04-02 11:49:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/04/cine-are-iphone-si-vreapoate-sa-ma-ajute-sa-testam-o-aplicatie/"
-categories: ["Romanian", "Cu telefonul", "Social Media"]
+categories: ["Romanian", "Social Media", "Gadgeturi și aplicații"]
 tags: []
 author: titus_capilnean
 ---

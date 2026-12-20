@@ -3,7 +3,7 @@ title: "Ma duc la European CSR Lessons"
 date: 2012-05-10 15:04:44 +0000
 aliases:
   - "/2012/05/ma-duc-la-european-csr-lessons/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Evenimente"]
 tags: ["csr", "lectii", "romania"]
 author: titus_capilnean
 ---

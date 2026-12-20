@@ -4,7 +4,7 @@ date: 2010-10-05 20:18:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/venetia-la-pas-in-3-ore/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Turism"]
 tags: ["2010", "golden-drum"]
 author: titus_capilnean
 ---

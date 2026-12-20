@@ -3,7 +3,7 @@ title: "De weekend – nu te plictisi"
 date: 2009-09-12 17:24:19 +0000
 aliases:
   - "/2009/09/de-weekend-nu-te-plictisi/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["social-media", "weekend"]
 author: titus_capilnean
 ---

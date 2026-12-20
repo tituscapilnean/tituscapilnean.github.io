@@ -4,7 +4,7 @@ date: 2010-11-18 14:45:07 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/myspace-introduce-facebook-connect/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2014-01-08 09:00:00 +0200
 lastmod: 2026-03-16 21:01:02 -0700
 aliases:
   - "/2014/01/12-trenduri-digitale-pentru-2014-si-reconcilerea-cu-2013/"
-categories: ["Romanian", "Altele de online", "Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: [campanii, digital, integrare, online, trenduri]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Cu taxiul prin Capitala"
 date: 2009-09-09 16:18:00 +0000
 aliases:
   - "/2009/09/cu-taxiul-prin-capitala/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["anunt", "bucuresti"]
 author: titus_capilnean
 ---

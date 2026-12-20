@@ -3,7 +3,7 @@ title: "Intrare in publicitate"
 date: 2009-03-31 13:51:00 +0000
 aliases:
   - "/2009/03/intrare-in-publicitate/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: ["cariera", "experiment"]
 author: titus_capilnean
 ---

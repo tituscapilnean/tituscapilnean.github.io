@@ -3,7 +3,7 @@ title: "Feed down"
 date: 2009-10-06 10:03:26 +0000
 aliases:
   - "/2009/10/feed-down/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: []
 author: titus_capilnean
 ---

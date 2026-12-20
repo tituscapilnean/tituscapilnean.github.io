@@ -1,27 +1,37 @@
 # Cards on /categories/, in this order, shown once per language. A card only
-# lists categories that have posts in that language. A category missing from
-# this file shows up under "Everything else" / "Altele".
+# lists categories that have posts in that language, so a card can be English
+# only or Romanian only. A category missing from this file shows up under
+# "Everything else" / "Altele".
 - en: AI and technology
   ro: Tehnologie
-  categories: [AI, Technology, Blockchain, Cu telefonul]
+  categories: [AI, Technology, Blockchain, Gadgeturi și aplicații, Web și internet]
 - en: Marketing
   ro: Marketing și publicitate
-  categories: [Marketing, Social Media, Online Training, Digital Tips, Sondaje și Studii, Publicitate, Istoria reclamelor bune]
+  categories: [Marketing, Social Media, Online Training, Digital Tips, Sondaje și Studii, Publicitate, Istoria reclamelor bune, Creativitate]
 - en: PR and communication
-  ro: PR și comunicare
-  categories: [Relatii Publice, PR 3.0, Comunicare]
+  ro: PR, presă și bloguri
+  categories: [Relatii Publice, PR 3.0, Comunicare, Blogosferă, Presă și TV]
 - en: Startups and business
-  ro: Business și investiții
-  categories: [Startups, Strategy, Business, Business Models, Business & Investitii, Investitii, Change Management, Mining]
+  ro: Business și carieră
+  categories: [Startups, Strategy, Business, Business Models, Business & Investitii, Investitii, Change Management, Mining, Carieră și educație]
 - en: Money and investing
   ro: Bani
   categories: [Finance, Venture Capital]
-- en: Politics
-  ro: Politică și România
-  categories: [Politics, Politica, Romania]
-- en: Events
+- en: Life, politics and events
+  ro: Viață, politică și evenimente
+  categories: [Life, Politics, Digital Events]
+- en: Politics and society
+  ro: Politică și societate
+  categories: [Politica, Romania, Societate]
+- en: Events and podcast
   ro: Evenimente și podcast
-  categories: [Podcast, Evenimente, Digital Events]
-- en: Life
-  ro: Călătorii și filme
-  categories: [Life, Turism, Filme Bucuresti]
+  categories: [Evenimente, Podcast]
+- en: City and travel
+  ro: București și călătorii
+  categories: [Viața în București, La mare, Turism]
+- en: Films, music and humor
+  ro: Filme, muzică și umor
+  categories: [Filme Bucuresti, Filme și muzică, Umor]
+- en: Personal
+  ro: Personal
+  categories: [Jurnal, Despre blog]

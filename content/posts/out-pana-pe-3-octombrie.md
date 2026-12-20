@@ -3,7 +3,7 @@ title: "Out pana pe 3 Octombrie"
 date: 2011-09-21 09:26:10 +0000
 aliases:
   - "/2011/09/out-pana-pe-3-octombrie/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: ["personal"]
 author: titus_capilnean
 ---

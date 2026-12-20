@@ -3,7 +3,7 @@ title: "Interviu in Bringiton.ro"
 date: 2012-03-01 17:13:23 +0000
 aliases:
   - "/2012/03/interviu-in-bringiton-ro/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: []
 author: titus_capilnean
 ---

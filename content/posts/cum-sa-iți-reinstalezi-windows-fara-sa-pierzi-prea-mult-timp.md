@@ -4,7 +4,7 @@ date: 2010-10-24 12:59:18 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/cum-sa-iți-reinstalezi-windows-fara-sa-pierzi-prea-mult-timp/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Gadgeturi și aplicații"]
 tags: []
 author: titus_capilnean
 ---

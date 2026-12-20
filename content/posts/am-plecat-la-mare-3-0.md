@@ -3,7 +3,7 @@ title: "Am plecat la Mare 3.0"
 date: 2009-08-08 04:01:03 +0000
 aliases:
   - "/2009/08/am-plecat-la-mare-3-0/"
-categories: ["Romanian", "Cu telefonul"]
+categories: ["Romanian", "La mare"]
 tags: ["mare", "weekend"]
 author: titus_capilnean
 ---

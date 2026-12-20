@@ -4,7 +4,7 @@ date: 2009-07-24 15:04:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/plecare-la-mare-2-0/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: ["anunt", "blogging", "job", "locuri-de-blog", "mare", "vineri"]
 author: titus_capilnean
 ---

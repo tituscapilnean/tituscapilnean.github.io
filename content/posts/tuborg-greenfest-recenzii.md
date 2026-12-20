@@ -3,7 +3,7 @@ title: "Tuborg Greenfest – recenzii"
 date: 2009-09-06 16:12:35 +0000
 aliases:
   - "/2009/09/tuborg-greenfest-recenzii/"
-categories: ["Romanian", "Cu telefonul", "Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bere", "bucuresti", "party"]
 author: titus_capilnean
 ---

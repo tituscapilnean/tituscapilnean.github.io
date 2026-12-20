@@ -4,7 +4,7 @@ date: 2013-04-01 07:44:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/04/niste-glume-bune-de-1-aprilie/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["seo"]
 author: titus_capilnean
 ---

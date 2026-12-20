@@ -4,7 +4,7 @@ date: 2013-05-07 15:27:07 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2013/05/diferenta-pe-care-o-face-internetul/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["internet"]
 author: titus_capilnean
 ---

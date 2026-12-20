@@ -3,7 +3,7 @@ title: "O blonda cauta un pletos pe care sa il transforme in Spock"
 date: 2010-11-13 12:50:38 +0000
 aliases:
   - "/2010/11/o-blonda-cauta-un-pletos-pe-care-sa-il-transforme-in-spock/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["anunt"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Internship in PR la The Practice – povesti cu oameni de zapada"
 date: 2011-10-24 17:04:57 +0000
 aliases:
   - "/2011/10/internship-in-pr-la-the-practice-povesti-cu-oameni-de-zapada/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: []
 author: titus_capilnean
 ---

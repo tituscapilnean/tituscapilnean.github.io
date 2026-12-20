@@ -26,6 +26,8 @@ package-lock.json
 _sass/vendors
 assets/js/dist
 
+.DS_Store
+
 # Hugo
 public
 resources/_gen

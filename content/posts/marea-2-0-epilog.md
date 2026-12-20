@@ -4,7 +4,7 @@ date: 2009-08-03 08:15:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/marea-2-0-epilog/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: []
 author: titus_capilnean
 ---

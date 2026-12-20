@@ -4,7 +4,7 @@ date: 2010-04-14 10:08:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/04/blogul-resurectat/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-08-03 13:50:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/telefoane-de-bloggeri/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Gadgeturi și aplicații"]
 tags: ["blogger", "online", "telecom"]
 author: titus_capilnean
 ---
