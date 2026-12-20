@@ -1,0 +1,52 @@
+colorScheme = "titus"
+defaultAppearance = "light"
+autoSwitchAppearance = true
+
+mainSections = ["posts"]
+enableSearch = true
+enableCodeCopy = true
+fingerprintAlgorithm = "sha256"
+
+[seo]
+  metaDescriptionOrder = ["description", "summary", "site"]
+
+[header]
+  layout = "basic"
+
+[footer]
+  showMenu = true
+  showCopyright = true
+  showThemeAttribution = true
+  showAppearanceSwitcher = true
+  showScrollToTop = true
+
+[homepage]
+  layout = "custom" # layouts/partials/home/custom.html
+  showRecent = false
+
+[article]
+  showDate = true
+  showDateUpdated = true
+  showAuthor = true
+  showHeadingAnchors = true
+  showPagination = true
+  showReadingTime = true
+  showWordCount = false
+  showTableOfContents = true
+  showRelatedContent = true
+  relatedContentLimit = 3
+  showTaxonomies = true
+  sharingLinks = ["twitter", "linkedin", "threads"]
+
+[list]
+  showSummary = true
+  groupByYear = true
+
+[taxonomy]
+  showTermCount = true
+
+[term]
+  groupByYear = true
+
+[sitemap]
+  excludedKinds = []

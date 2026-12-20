@@ -1,0 +1,36 @@
+/* Brand scheme: mint #27f598, cyan #27ebf5, blue #2784f5, off-white #faf9f5 */
+:root {
+  --color-neutral: 250, 249, 245;
+  --color-neutral-50: 250, 249, 245;
+  --color-neutral-100: 242, 241, 235;
+  --color-neutral-200: 230, 228, 220;
+  --color-neutral-300: 201, 204, 209;
+  --color-neutral-400: 152, 157, 166;
+  --color-neutral-500: 94, 99, 107;
+  --color-neutral-600: 58, 64, 74;
+  --color-neutral-700: 38, 43, 51;
+  --color-neutral-800: 18, 21, 25;
+  --color-neutral-900: 22, 24, 28;
+  /* Blue for light mode, cyan (400) for dark mode */
+  --color-primary-50: 238, 245, 254;
+  --color-primary-100: 217, 233, 253;
+  --color-primary-200: 181, 212, 252;
+  --color-primary-300: 127, 182, 250;
+  --color-primary-400: 39, 235, 245;
+  --color-primary-500: 39, 132, 245;
+  --color-primary-600: 26, 99, 194;
+  --color-primary-700: 26, 99, 194;
+  --color-primary-800: 18, 63, 123;
+  --color-primary-900: 15, 49, 95;
+  /* Mint */
+  --color-secondary-50: 233, 254, 244;
+  --color-secondary-100: 205, 253, 230;
+  --color-secondary-200: 157, 250, 208;
+  --color-secondary-300: 98, 247, 180;
+  --color-secondary-400: 39, 245, 152;
+  --color-secondary-500: 20, 196, 117;
+  --color-secondary-600: 15, 155, 93;
+  --color-secondary-700: 11, 122, 75;
+  --color-secondary-800: 9, 92, 57;
+  --color-secondary-900: 7, 66, 41;
+}

@@ -1,0 +1,75 @@
+:root {
+  --brand-gradient: linear-gradient(90deg, #27f598 0%, #27ebf5 50%, #2784f5 100%);
+}
+
+body {
+  font-family: 'Open Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background: rgb(39 235 245 / 35%);
+}
+
+/* Thin gradient strip along the top of every page */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--brand-gradient);
+  z-index: 1100;
+  pointer-events: none;
+}
+
+/* Gradient ring around the avatar */
+main article > header img.rounded-full,
+.author img.rounded-full {
+  padding: 3px;
+  background: var(--brand-gradient);
+}
+
+/* The theme's profile fills the screen; posts follow it here */
+.home-profile > article {
+  height: auto;
+  padding-top: 1.5rem;
+}
+
+.home-posts {
+  margin-top: 3rem;
+}
+
+.timeline {
+  margin-top: 0.75rem;
+}
+
+.timeline li {
+  display: flex;
+  gap: 1rem;
+  padding: 0.2rem 0;
+}
+
+.timeline time {
+  flex: 0 0 4rem;
+  color: rgb(var(--color-neutral-500));
+}
+
+.dark .timeline time {
+  color: rgb(var(--color-neutral-400));
+}
+
+.timeline a:hover {
+  color: rgb(var(--color-primary-600));
+  text-decoration: underline;
+}
+
+.dark .timeline a:hover {
+  color: rgb(var(--color-primary-400));
+}
+
+.heading-anchor::before {
+  content: '#';
+}

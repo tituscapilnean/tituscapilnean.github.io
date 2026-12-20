@@ -1,0 +1,14 @@
+{{- /* Search index: posts only, loaded the first time search opens */ -}}
+{{- $index := slice -}}
+{{- range where site.RegularPages "Section" "posts" -}}
+  {{- $index = $index | append (dict
+    "date" (.Date.Format "Jan 2, 2006")
+    "title" .Title
+    "section" (delimit .Params.categories ", ")
+    "summary" (.Summary | plainify | htmlUnescape | truncate 200)
+    "content" (.Plain | htmlUnescape)
+    "permalink" .RelPermalink
+    "type" .Type
+  ) -}}
+{{- end -}}
+{{- $index | jsonify -}}

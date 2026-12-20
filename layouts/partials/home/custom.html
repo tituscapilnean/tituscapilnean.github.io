@@ -1,0 +1,14 @@
+{{/* Profile on page 1, then every post, 10 per page */}}
+{{ $posts := where site.RegularPages "Section" "posts" }}
+{{ $paginator := .Paginate $posts 10 }}
+{{ if eq $paginator.PageNumber 1 }}
+  <div class="home-profile">{{ partial "home/profile.html" . }}</div>
+{{ else }}
+  <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">Page {{ $paginator.PageNumber }}</h1>
+{{ end }}
+<section class="home-posts space-y-10 w-full">
+  {{ range $paginator.Pages }}
+    {{ partial "article-link/simple.html" . }}
+  {{ end }}
+</section>
+{{ partial "pagination.html" . }}

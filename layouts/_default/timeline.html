@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  {{ range (where site.RegularPages "Section" "posts").GroupByDate "2006" }}
+    <h2 class="mt-12 text-2xl font-bold text-neutral-700 dark:text-neutral-300" id="{{ .Key }}">{{ .Key }}</h2>
+    <ul class="timeline">
+      {{ range .Pages }}
+        <li>
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+      {{ end }}
+    </ul>
+  {{ end }}
+{{ end }}
