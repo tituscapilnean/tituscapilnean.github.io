@@ -35,7 +35,7 @@ globalArguments:
               config: { artifact: idea }
 
     - id: stubbing
-      description: Create _drafts/<slug>.md from the stub template.
+      description: Create content/posts/<slug>.md (draft true) from the stub template.
       work:
         mode: method
         method:
@@ -270,7 +270,7 @@ globalArguments:
           to: revising
 
     - id: publishing
-      description: Strip the working notes, set the date, move the post to _posts/.
+      description: Strip the working notes, set the date, drop the draft flag.
       work:
         mode: method
         method:

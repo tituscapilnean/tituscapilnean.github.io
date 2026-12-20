@@ -1,6 +1,7 @@
 ---
 title: "An API Is a Promise. A UI Is a Suggestion."
 date: 2026-11-16 12:00:00 +0000
+draft: true
 categories: [English, AI]
 tags: [ai, agents, mcp, api, ux, saas, outbound, "2026"]
 author: titus

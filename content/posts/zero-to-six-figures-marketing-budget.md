@@ -1,6 +1,7 @@
 ---
 title: "From $0 to Six Figures a Month, One Segment at a Time"
 date: 2026-11-30 12:00:00 +0000
+draft: true
 categories: [English, Marketing]
 tags: [marketing, budget, brand, demand generation, gtm, "2026"]
 author: titus

@@ -4,42 +4,32 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-Jekyll-based personal blog using the [Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy). Hosted at https://tituscapilnean.ro via GitHub Pages. Content covers GTM, AI, blockchain, identity, and geopolitics.
+Personal blog at https://tituscapilnean.ro, built with [Hugo](https://gohugo.io) and the [Blowfish](https://blowfish.page) theme, hosted on GitHub Pages. About 1,480 posts since 2009 in Romanian and English.
 
 ## Commands
 
 ```bash
-# Development server (with live reload)
-bash tools/run.sh
-
-# Production build + html-proofer validation
-bash tools/test.sh
-
-# Install Ruby dependencies
-bundle install
-
-# Install/build frontend assets
-cd assets/lib && npm install && npm run build
+git submodule update --init   # once per clone: the theme
+hugo server -D                # local preview with live reload, drafts included
+bash tools/test.sh            # production build into public/ plus the site check
 ```
+
+Use the Hugo version pinned in `.github/actions/hugo/action.yml`. `themes/blowfish/config.toml` lists the versions the theme supports.
 
 ## Architecture
 
-- **`_posts/`** — Published articles as Markdown with YAML frontmatter (title, date, categories, tags, author)
-- **`_drafts/`** — Unpublished drafts
-- **`_tabs/`** — Static pages rendered as navigation items (About, Categories, Tags, Timeline)
-- **`_data/`** — Site metadata: `authors.yml`, `contact.yml`, `share.yml`
-- **`_plugins/posts-lastmod-hook.rb`** — Auto-captures last-modified date from git history
-- **`assets/lib/`** — Frontend dependencies (FontAwesome, Mermaid, TocBot, etc.) managed via npm
-- **`tools/`** — `run.sh` (dev server), `test.sh` (production build + validation)
-- **`.github/workflows/pages-deploy.yml`** — CI/CD: builds with `JEKYLL_ENV=production` and deploys to GitHub Pages on push to main
-- **`pipeline/`** — Separate swamp repo for writing posts: idea, voice interview, draft, review, fact-check, publish, PR (`blog-factory`). Excluded from the Jekyll build and from CI. See `pipeline/README.md`
-- **`.github/workflows/pr-check.yml`** — runs the production build plus html-proofer on every pull request
-
-## Known Gotchas
-
-- **Year numbers in YAML tags must be quoted** — bare integers like `2025` break Jekyll's `slugify` filter with `undefined method 'gsub' for an instance of Integer`. Always use `"2025"` not `2025` in `tags`.
-- **Bulk edits to posts should not change "last updated" dates** — put `[skip lastmod]` in the commit message and `_plugins/posts-lastmod-hook.rb` ignores that commit.
-- **Always use UTC for post dates** — GitHub Pages builds in UTC. A date like `09:00:00 -0800` equals `17:00:00 UTC`, so if the build runs before that time the post is treated as future and hidden. Always use `+0000` timezone, e.g. `date: 2026-03-15 08:00:00 +0000`.
+- **`content/posts/`**: every post, as `<slug>.md`. Served at `/posts/<slug>/`. Drafts sit here too, with `draft: true`
+- **`content/about.md`, `content/timeline.md`**: pages
+- **`content/categories/`, `content/tags/`**: only for terms that need a custom URL, text or redirects
+- **`content/legacy/`**: redirects from the Jekyll pagination (`/page2/`) to `/page/2/`
+- **`config/_default/`**: site config, theme params, menu
+- **`layouts/`**: overrides of the theme. Never edit `themes/blowfish`, it's a submodule
+- **`data/category_themes.yaml`**: groups on the Categories page
+- **`assets/css/schemes/titus.css`, `assets/css/custom.css`**: brand colors and styles
+- **`static/`**: served as is. Post images are in `static/assets/img/posts/YEAR/SLUG/`, linked as `/assets/img/posts/...`
+- **`tools/check_site.py`**: fails if any URL the site ever served breaks, or a post has no language category
+- **`.github/workflows/`**: `pages-deploy.yml` builds and deploys on push to main; `pr-check.yml` builds, then runs the site check and HTML-Proofer on pull requests
+- **`pipeline/`**: separate swamp repo for writing posts: idea, voice interview, draft, review, fact-check, publish, PR (`blog-factory`). Hugo and CI ignore it. See `pipeline/README.md`
 
 ## Post Frontmatter
 
@@ -47,11 +37,26 @@ cd assets/lib && npm install && npm run build
 ---
 title: "Post Title"
 date: YYYY-MM-DD HH:MM:SS +0000
-categories: [Category]
-tags: [tag1, tag2]
-author: titus_capilnean   # defined in _data/authors.yml
+categories: [English, AI]
+tags: [tag1, tag2, "2026"]
+author: titus
 ---
 ```
+
+- **Language:** every post has exactly one of `English` or `Romanian` as its first category. The language switch and the Categories page depend on it.
+- **Topic:** add at least one topic that already exists (see `data/category_themes.yaml`). Don't create a category for fewer than 3 posts.
+- **Tags** aren't shown to readers. They feed related posts and the tag pages, which stay online for old links.
+- **Dates** are in UTC (`+0000`). Hugo leaves out posts dated in the future, and nothing rebuilds the site when the date arrives.
+- **Quote year numbers** in tags (`"2026"`).
+
+## Known Gotchas
+
+- **"Updated" dates are set by hand.** Add `lastmod: YYYY-MM-DD HH:MM:SS +0000` after a real edit to a published post. Git history is ignored, so bulk edits don't change dates.
+- **Never change a published URL without a redirect.** Add the old path to `aliases` in the new page. If it's in `tools/production-urls.txt`, add it to `tools/moved-urls.txt` too.
+- **Keep `static/sw.min.js`.** It removes the service worker the Jekyll site installed in readers' browsers.
+- **The theme ships precompiled Tailwind.** A utility class the theme doesn't already use does nothing; write plain CSS in `assets/css/custom.css`.
+- **`content/legacy/_content.gotmpl`:** the `build` map needs `render` set explicitly, or no page is generated.
+- **Old post frontmatter** may have `# BROKEN_IMAGES` or `# EMBED_ISSUES` comments: media that was missing from the WordPress backup.
 
 ## Git Workflow
 
@@ -64,53 +69,6 @@ gh pr create --title "..." --body "..."
 # merge via PR
 ```
 
-## Archivarix Migration
+## History
 
-Blog posts were migrated from two Archivarix backups of the original WordPress sites:
-
-| Site | Backup | Distinct articles | Permalinks |
-|---|---|---|---|
-| tituscapilnean.ro | `/opt/homebrew/var/www/tituscapilnean_ro/.content.5jGCYXv6/` (default) | 1,341 | `/YYYY/MM/slug/` |
-| tituscapilnean.com | `tituscapilnean.com/.content.hs3rRz8O/` (pass `--site com --content-dir`) | 112 | `/slug/` |
-
-All articles from both backups are now in `_posts/`. (The older "~1,621" figure counted comment/attachment sub-pages.) Images live under `binary/` in the backup; anything not archived is listed as `# BROKEN_IMAGES` in the post's frontmatter.
-**Script:** `./migrate.py`
-**Branch:** `migrate/archivarix-posts` (PR to master — never push migration directly to master)
-
-### Resuming migration
-
-```bash
-python3 migrate.py --stats          # check progress
-python3 migrate.py --batch 100      # migrate next 100 articles
-python3 migrate.py                  # migrate all remaining
-python3 migrate.py --url "http://tituscapilnean.ro/2009/03/my-post/"  # single article
-python3 migrate.py --batch 10 --dry-run  # preview without writing
-python3 migrate.py --urls-file urls.txt  # migrate only the listed URLs
-python3 migrate.py --site com --content-dir <path>/.content.hs3rRz8O --urls-file urls.txt
-```
-
-### What the script does
-
-For each article it:
-1. Parses WordPress HTML → extracts title, date, categories, tags, `.entry-content`
-2. Copies images from Archivarix `html/` to `assets/img/posts/YEAR/SLUG/` and rewrites `src` paths
-3. Flags broken images and iframe/embed issues as YAML comments in the post frontmatter
-4. Converts HTML to Markdown with `html2text`
-5. Writes `_posts/YYYY-MM-DD-slug.md`
-
-### Post-migration review
-
-Find posts needing manual attention:
-```bash
-grep -l 'BROKEN_IMAGES\|EMBED_ISSUES' _posts/*.md
-```
-
-### Dependencies
-
-```bash
-pip3 install beautifulsoup4 html2text
-```
-
-## Theme Customization
-
-The Chirpy theme is installed as a gem (`jekyll-theme-chirpy`). To override theme files, copy them from the gem into the corresponding local path. Key config is in `_config.yml`.
+The blog moved from WordPress to Jekyll in 2026 (`migrate.py`), then to Hugo (issue #31). Both sets of migration scripts are in the git history.

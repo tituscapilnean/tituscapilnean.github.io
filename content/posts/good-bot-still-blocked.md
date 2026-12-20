@@ -1,6 +1,7 @@
 ---
 title: "I'm the Good Bot, and I Still Get Blocked"
 date: 2026-11-23 12:00:00 +0000
+draft: true
 categories: [English, AI]
 tags: [ai, agents, identity, open web, scraping, bots, "2026"]
 author: titus

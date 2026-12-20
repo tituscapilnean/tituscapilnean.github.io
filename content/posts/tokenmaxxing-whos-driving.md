@@ -1,6 +1,7 @@
 ---
 title: "Who's Driving? The Stupidity of Tokenmaxxing"
 date: 2026-12-07 12:00:00 +0000
+draft: true
 categories: [English, AI]
 tags: [ai, agents, productivity, tokenmaxxing, metrics, "2026"]
 author: titus
