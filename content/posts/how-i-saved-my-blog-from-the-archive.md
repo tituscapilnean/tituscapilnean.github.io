@@ -69,7 +69,7 @@ If you ever need to do something similar:
 - **[Jekyll Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy)** — clean, fast static blog
 - **Claude Code** — the AI coding assistant that helped write the migration script, debug the edge cases, and write this article
 
-The migration script lives in the repo at [`migrate.py`](https://github.com/tituscapilnean/tituscapilnean.github.io/blob/main/migrate.py) if you want to see how it works or adapt it for your own WordPress rescue operation.
+The migration script lives in the repo at [`migrate.py`](https://github.com/tituscapilnean/tituscapilnean.github.io/blob/ad6391665da958af849fc2f6d5ccbe5e953d831d/migrate.py) if you want to see how it works or adapt it for your own WordPress rescue operation.
 
 ---
 
