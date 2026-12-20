@@ -4,7 +4,7 @@ date: 2009-12-24 12:35:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/12/mai-greu-cu-scrisul-in-concediu/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: ["altele-de-online", "craciun"]
 author: titus_capilnean
 ---

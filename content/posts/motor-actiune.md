@@ -3,7 +3,7 @@ title: "Zboara, paharule, zboara!"
 date: 2010-11-19 09:45:48 +0000
 aliases:
   - "/2010/11/motor-actiune/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["personal", "videoclipuri"]
 author: titus_capilnean
 ---

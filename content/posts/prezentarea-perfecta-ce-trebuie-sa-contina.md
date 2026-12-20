@@ -4,7 +4,7 @@ date: 2011-05-23 21:43:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/prezentarea-perfecta-ce-trebuie-sa-contina/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: ["invitatie", "prezentare", "vorbitor"]
 author: titus_capilnean
 ---

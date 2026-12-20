@@ -4,7 +4,7 @@ date: 2009-09-16 14:06:00 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/inglorious-bastards-sau-ticalosii-fara-glorie/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Filme și muzică"]
 tags: ["analiza", "film", "razboi"]
 author: titus_capilnean
 ---

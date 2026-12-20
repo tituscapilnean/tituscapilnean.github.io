@@ -3,7 +3,7 @@ title: "Mai mult 5000 Euro pe luna sa nu faci nimic"
 date: 2009-10-22 14:30:22 +0000
 aliases:
   - "/2009/10/mai-mult-5000-euro-pe-luna-sa-nu-faci-nimic/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["blogosfera"]
 author: titus_capilnean
 ---

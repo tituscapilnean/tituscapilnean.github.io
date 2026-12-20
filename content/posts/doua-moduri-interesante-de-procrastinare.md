@@ -4,7 +4,7 @@ date: 2010-03-02 16:00:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/doua-moduri-interesante-de-procrastinare/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Gratar pe trotuar"
 date: 2009-05-23 13:25:00 +0000
 aliases:
   - "/2009/05/gratar-pe-trotuar/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["bucuresti", "distractiv", "inedit"]
 author: titus_capilnean
 ---

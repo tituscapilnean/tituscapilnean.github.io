@@ -4,7 +4,7 @@ date: 2010-02-19 08:38:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/poze-de-zapada-in-varf-de-munte/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Turism"]
 tags: []
 author: titus_capilnean
 ---

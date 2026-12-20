@@ -4,7 +4,7 @@ date: 2012-07-05 12:11:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/07/responsive-web-in-romania-vitantis-ro/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: []
 author: titus_capilnean
 ---

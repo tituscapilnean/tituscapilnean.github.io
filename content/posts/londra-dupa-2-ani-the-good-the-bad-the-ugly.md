@@ -4,7 +4,7 @@ date: 2016-05-12 09:00:00 +0100
 lastmod: 2026-03-16 21:01:02 -0700
 aliases:
   - "/2016/05/londra-dupa-2-ani-the-good-the-bad-the-ugly/"
-categories: [Romanian, Altele de online]
+categories: ["Romanian", "Turism"]
 tags: []
 author: titus_capilnean
 ---

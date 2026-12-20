@@ -4,7 +4,7 @@ date: 2010-08-24 14:47:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/08/m-am-intors/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["personal"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2012-01-16 08:34:58 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/01/nu-ma-simt-in-siguranta/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Politica"]
 tags: ["2012", "revolutie", "romania"]
 author: titus_capilnean
 ---

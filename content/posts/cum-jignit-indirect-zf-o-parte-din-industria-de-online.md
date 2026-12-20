@@ -4,7 +4,7 @@ date: 2012-10-19 14:23:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/cum-jignit-indirect-zf-o-parte-din-industria-de-online/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Presă și TV"]
 tags: ["asa-nu", "digital"]
 author: titus_capilnean
 ---

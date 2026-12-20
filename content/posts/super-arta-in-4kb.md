@@ -3,7 +3,7 @@ title: "Super-arta in 4Kb"
 date: 2010-08-05 12:02:40 +0000
 aliases:
   - "/2010/08/super-arta-in-4kb/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Creativitate"]
 tags: ["arta", "video"]
 author: titus_capilnean
 ---

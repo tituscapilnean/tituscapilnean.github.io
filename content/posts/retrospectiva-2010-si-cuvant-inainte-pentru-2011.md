@@ -4,7 +4,7 @@ date: 2011-01-03 15:05:14 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/01/retrospectiva-2010-si-cuvant-inainte-pentru-2011/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["ganduri", "personale"]
 author: titus_capilnean
 ---

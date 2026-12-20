@@ -4,7 +4,7 @@ date: 2009-12-02 21:05:24 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/12/spam-politic-ierarhic-psdist/"
-categories: ["Romanian", "Altele de online", "Social Media"]
+categories: ["Romanian", "Social Media", "Politica"]
 tags: ["geoana", "mail", "spam"]
 author: titus_capilnean
 ---

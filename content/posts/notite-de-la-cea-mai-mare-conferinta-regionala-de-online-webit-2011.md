@@ -4,7 +4,7 @@ date: 2011-11-02 15:59:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/notite-de-la-cea-mai-mare-conferinta-regionala-de-online-webit-2011/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "iab"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

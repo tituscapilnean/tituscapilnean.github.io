@@ -3,7 +3,7 @@ title: "Baltoaca din Lia Manoliu"
 date: 2009-06-01 18:19:00 +0000
 aliases:
   - "/2009/06/baltoaca-din-lia-manoliu/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["bucuresti", "distractiv", "inedit"]
 author: titus_capilnean
 ---

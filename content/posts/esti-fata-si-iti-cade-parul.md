@@ -3,7 +3,7 @@ title: "Esti fata si iti cade parul?"
 date: 2009-05-22 03:27:00 +0000
 aliases:
   - "/2009/05/esti-fata-si-iti-cade-parul/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["distractiv", "viral", "youtube"]
 author: titus_capilnean
 ---

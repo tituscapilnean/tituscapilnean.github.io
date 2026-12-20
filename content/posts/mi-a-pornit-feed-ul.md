@@ -4,7 +4,7 @@ date: 2009-10-12 11:10:25 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2009/10/mi-a-pornit-feed-ul/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: ["rss"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-10-08 11:58:21 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/cum-alegi-un-ong-studentesc-prin-social-media/"
-categories: ["Romanian", "Altele de online", "Social Media"]
+categories: ["Romanian", "Social Media", "Carieră și educație"]
 tags: ["ase", "despre", "ong", "organizatie", "student"]
 author: titus_capilnean
 ---

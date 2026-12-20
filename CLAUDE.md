@@ -44,7 +44,7 @@ author: titus
 ```
 
 - **Language:** every post has exactly one of `English` or `Romanian` as its first category. The language switch and the Categories page depend on it.
-- **Topic:** add at least one topic that already exists (see `data/category_themes.yaml`). Don't create a category for fewer than 3 posts.
+- **Topic:** add at least one topic that already exists (see `data/category_themes.yaml`). Don't create a category for fewer than 3 posts. There is no catch-all category on purpose.
 - **Tags** aren't shown to readers. They feed related posts and the tag pages, which stay online for old links.
 - **Dates** are in UTC (`+0000`). Hugo leaves out posts dated in the future, and nothing rebuilds the site when the date arrives.
 - **Quote year numbers** in tags (`"2026"`).

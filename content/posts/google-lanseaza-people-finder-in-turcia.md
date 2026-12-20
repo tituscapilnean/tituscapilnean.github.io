@@ -4,7 +4,7 @@ date: 2011-10-24 10:17:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/google-lanseaza-people-finder-in-turcia/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["aplicatie", "google"]
 author: titus_capilnean
 ---

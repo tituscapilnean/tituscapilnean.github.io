@@ -4,7 +4,7 @@ date: 2013-11-27 08:45:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/11/doua-romanisme-despre-proaspata-iarna/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Societate"]
 tags: ["romania", "vodafone"]
 author: titus_capilnean
 ---

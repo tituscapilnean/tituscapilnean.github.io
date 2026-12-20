@@ -4,7 +4,7 @@ date: 2010-08-06 11:49:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/08/de-ce/"
-categories: ["Romanian", "Altele de online", "Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

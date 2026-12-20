@@ -4,7 +4,7 @@ date: 2013-08-21 09:13:37 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/08/am-facut-dus-la-universitate/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["bucuresti"]
 author: titus_capilnean
 ---

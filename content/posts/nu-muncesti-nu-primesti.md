@@ -4,7 +4,7 @@ date: 2012-12-12 09:46:06 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/12/nu-muncesti-nu-primesti/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Societate"]
 tags: ["munca", "oameni"]
 author: titus_capilnean
 ---

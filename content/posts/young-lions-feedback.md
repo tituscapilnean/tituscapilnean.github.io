@@ -3,7 +3,7 @@ title: "Young Lions – feedback"
 date: 2009-05-12 10:29:00 +0000
 aliases:
   - "/2009/05/young-lions-feedback/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Publicitate"]
 tags: ["cannes-lions", "cariera", "concurs", "print"]
 author: titus_capilnean
 ---

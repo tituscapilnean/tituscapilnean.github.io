@@ -3,7 +3,7 @@ title: "Asa, de alegeri – observati vreo diferenta?"
 date: 2009-12-06 14:08:26 +0000
 aliases:
   - "/2009/12/asa-de-alegeri-observati-vreo-diferenta/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Politica"]
 tags: ["alegeri", "basescu", "geoana"]
 author: titus_capilnean
 ---

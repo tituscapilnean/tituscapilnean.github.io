@@ -3,7 +3,7 @@ title: "Blog Action Day în România – La muncă!"
 date: 2012-10-15 06:00:28 +0000
 aliases:
   - "/2012/10/blog-action-day-in-romania-la-munca/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Societate"]
 tags: ["blog", "social"]
 author: titus_capilnean
 # EMBED_ISSUES: 3 embed(s) need review

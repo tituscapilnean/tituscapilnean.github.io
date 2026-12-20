@@ -4,7 +4,7 @@ date: 2013-02-13 12:44:48 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/m-am-saturat-de-site-uri-incarcate/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Web și internet"]
 tags: ["2013", "design"]
 author: titus_capilnean
 ---

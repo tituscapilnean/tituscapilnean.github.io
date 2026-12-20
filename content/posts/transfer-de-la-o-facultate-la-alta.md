@@ -4,7 +4,7 @@ date: 2009-07-15 10:00:00 +0300
 lastmod: 2026-03-16 21:01:02 -0700
 aliases:
   - "/2009/07/transfer-de-la-o-facultate-la-alta/"
-categories: [Romanian, Altele de online]
+categories: ["Romanian", "Carieră și educație"]
 tags: [ase, facultate, transfer]
 author: titus_capilnean
 ---

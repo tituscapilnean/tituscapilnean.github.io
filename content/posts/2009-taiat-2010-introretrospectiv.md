@@ -3,7 +3,7 @@ title: "2009 Taiat 2010 – introretrospectiv"
 date: 2009-12-31 10:45:20 +0000
 aliases:
   - "/2009/12/2009-taiat-2010-introretrospectiv/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["ganduri", "personale"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Schimbare in Baia Mare"
 date: 2009-04-22 09:54:00 +0000
 aliases:
   - "/2009/04/schimbare-in-baia-mare/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["schimbari"]
 author: titus_capilnean
 ---

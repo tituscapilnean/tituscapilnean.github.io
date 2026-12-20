@@ -4,7 +4,7 @@ date: 2011-12-12 10:04:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/12/cateva-efecte-pe-termen-lung-ale-smartphone-urilor/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Gadgeturi și aplicații"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-09-09 16:25:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/una-scurta/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["personal"]
 author: titus_capilnean
 ---

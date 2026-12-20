@@ -4,7 +4,7 @@ date: 2009-07-23 13:18:37 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/07/zeci-de-motive-sa-planezi-un-copac/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Societate"]
 tags: ["campanie", "motive", "responsabilitate"]
 author: titus_capilnean
 ---

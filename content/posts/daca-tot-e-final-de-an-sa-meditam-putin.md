@@ -3,7 +3,7 @@ title: "Daca tot e final de an, sa meditam putin"
 date: 2010-12-26 10:31:31 +0000
 aliases:
   - "/2010/12/daca-tot-e-final-de-an-sa-meditam-putin/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["motivational"]
 author: titus_capilnean
 ---

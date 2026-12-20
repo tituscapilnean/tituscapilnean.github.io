@@ -4,7 +4,7 @@ date: 2010-06-28 09:58:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/mamaistul-de-vama-o-contradictie-reala/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: ["mare", "vama"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Am plecat la Snow Explosion"
 date: 2009-12-12 15:32:54 +0000
 aliases:
   - "/2009/12/am-plecat-la-snow-explosion/"
-categories: ["Romanian", "Altele de online", "Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["snow-explosion", "zapada"]
 author: titus_capilnean
 ---

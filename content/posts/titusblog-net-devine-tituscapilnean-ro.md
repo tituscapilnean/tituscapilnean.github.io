@@ -4,7 +4,7 @@ date: 2011-07-27 10:28:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/titusblog-net-devine-tituscapilnean-ro/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: ["schimbare"]
 author: titus_capilnean
 ---

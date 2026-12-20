@@ -4,7 +4,7 @@ date: 2012-03-28 08:29:07 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/03/cum-s-a-facut-de-ras-daedalus-la-allthingsfacebook/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "online", "romania", "top"]
 author: titus_capilnean
 ---

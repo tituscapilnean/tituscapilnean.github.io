@@ -3,7 +3,7 @@ title: "14 Aplicatii de stiri pe care le recomand pentru iPhone"
 date: 2010-06-09 22:29:01 +0000
 aliases:
   - "/2010/06/14-aplicatii-de-stiri-pe-care-le-recomand-pentru-iphone/"
-categories: ["Romanian", "Cu telefonul"]
+categories: ["Romanian", "Gadgeturi și aplicații"]
 tags: []
 author: titus_capilnean
 ---

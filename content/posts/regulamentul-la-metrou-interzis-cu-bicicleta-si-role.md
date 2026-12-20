@@ -4,7 +4,7 @@ date: 2010-02-17 07:35:22 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/regulamentul-la-metrou-interzis-cu-bicicleta-si-role/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["bicicleta", "metrou"]
 author: titus_capilnean
 ---

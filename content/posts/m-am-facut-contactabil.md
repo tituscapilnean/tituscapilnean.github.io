@@ -3,7 +3,7 @@ title: "M-am facut contactabil"
 date: 2009-09-03 11:01:58 +0000
 aliases:
   - "/2009/09/m-am-facut-contactabil/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: []
 author: titus_capilnean
 ---

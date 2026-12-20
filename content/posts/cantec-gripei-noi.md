@@ -3,7 +3,7 @@ title: "Cantecul gripei noi"
 date: 2009-11-25 07:19:17 +0000
 aliases:
   - "/2009/11/cantec-gripei-noi/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["video", "viral"]
 author: titus_capilnean
 ---

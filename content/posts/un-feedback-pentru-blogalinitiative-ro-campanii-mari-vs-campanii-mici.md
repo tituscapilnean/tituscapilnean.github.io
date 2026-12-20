@@ -4,7 +4,7 @@ date: 2011-08-02 13:47:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/un-feedback-pentru-blogalinitiative-ro-campanii-mari-vs-campanii-mici/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Blogosferă"]
 tags: ["blogal-intiative", "campanii", "feedback", "idei"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Prima saptamana de blog"
 date: 2009-04-08 20:57:00 +0000
 aliases:
   - "/2009/04/prima-saptamana-de-blog/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: ["blogger", "rezultate"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Updates scurte"
 date: 2010-06-21 11:15:35 +0000
 aliases:
   - "/2010/06/updates-scurte/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["personal"]
 author: titus_capilnean
 ---

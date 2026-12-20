@@ -4,7 +4,7 @@ date: 2011-12-15 10:18:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/12/un-din-cele-mai-tari-campanii-pe-mobile-mini-countryman-getaway/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2010", "campanie", "mobile"]
 author: titus_capilnean
 ---

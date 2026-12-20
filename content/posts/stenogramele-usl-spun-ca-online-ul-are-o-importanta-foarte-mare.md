@@ -3,7 +3,7 @@ title: "Stenogramele USL spun că online-ul are o importanță foarte mare"
 date: 2012-07-25 18:04:58 +0000
 aliases:
   - "/2012/07/stenogramele-usl-spun-ca-online-ul-are-o-importanta-foarte-mare/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Politica"]
 tags: ["online", "politica"]
 author: titus_capilnean
 ---

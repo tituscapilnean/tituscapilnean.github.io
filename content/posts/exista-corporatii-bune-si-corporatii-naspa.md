@@ -4,7 +4,7 @@ date: 2012-09-11 07:38:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/09/exista-corporatii-bune-si-corporatii-naspa/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Carieră și educație"]
 tags: []
 author: titus_capilnean
 ---

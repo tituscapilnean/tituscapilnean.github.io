@@ -1,4 +1,8 @@
 ---
 title: Categories
-aliases: [/categories/more/]
+aliases:
+  - /categories/more/
+  - /categories/altele/
+  - /categories/altele-de-online/
+  - /categories/uniunea-europeana/
 ---

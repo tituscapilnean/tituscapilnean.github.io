@@ -3,7 +3,7 @@ title: "Creativ si vreau la Cannes!"
 date: 2009-05-17 11:07:00 +0000
 aliases:
   - "/2009/05/creativ-si-vreau-la-cannes/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Publicitate"]
 tags: ["cannes-lions", "cariera", "concurs", "print"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-08-10 13:22:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/de-ce-este-iphone-este-smartphone/"
-categories: ["Romanian", "Cu telefonul"]
+categories: ["Romanian", "Gadgeturi și aplicații"]
 tags: ["analiza", "de-ce"]
 author: titus_capilnean
 ---

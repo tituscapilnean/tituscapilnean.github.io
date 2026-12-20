@@ -4,7 +4,7 @@ date: 2010-03-14 09:52:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/ce-inseamna-sa-astepti-prea-mult/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["poveste"]
 author: titus_capilnean
 ---

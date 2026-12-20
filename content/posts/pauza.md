@@ -3,7 +3,7 @@ title: "Pauza"
 date: 2009-09-24 10:59:22 +0000
 aliases:
   - "/2009/09/pauza/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Despre blog"]
 tags: []
 author: titus_capilnean
 ---

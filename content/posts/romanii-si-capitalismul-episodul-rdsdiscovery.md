@@ -4,7 +4,7 @@ date: 2012-12-03 08:03:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/12/romanii-si-capitalismul-episodul-rdsdiscovery/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Presă și TV"]
 tags: ["scandal"]
 author: titus_capilnean
 ---

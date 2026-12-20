@@ -3,7 +3,7 @@ title: "Snoresville US – population : Apple"
 date: 2010-05-14 07:47:05 +0000
 aliases:
   - "/2010/05/snoresville-us-population-apple/"
-categories: ["Romanian", "Cu telefonul"]
+categories: ["Romanian", "Umor"]
 tags: ["apple"]
 author: titus_capilnean
 ---

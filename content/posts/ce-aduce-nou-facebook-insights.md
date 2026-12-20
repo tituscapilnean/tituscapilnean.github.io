@@ -4,7 +4,7 @@ date: 2011-11-22 08:45:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/ce-aduce-nou-facebook-insights/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "nou"]
 author: titus_capilnean
 ---

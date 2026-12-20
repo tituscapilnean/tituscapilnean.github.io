@@ -3,7 +3,7 @@ title: "Cainele sau coada"
 date: 2009-05-25 20:00:00 +0000
 aliases:
   - "/2009/05/cainele-sau-coada/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Filme și muzică"]
 tags: ["film", "scandal", "sport"]
 author: titus_capilnean
 ---

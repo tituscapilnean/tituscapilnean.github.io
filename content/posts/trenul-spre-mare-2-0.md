@@ -4,7 +4,7 @@ date: 2009-07-26 21:33:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/trenul-spre-mare-2-0/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: ["distractiv", "mare"]
 author: titus_capilnean
 ---

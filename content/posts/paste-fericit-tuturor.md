@@ -3,7 +3,7 @@ title: "Paste Fericit tuturor!"
 date: 2009-04-18 06:41:00 +0000
 aliases:
   - "/2009/04/paste-fericit-tuturor/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["sarbatori", "urari"]
 author: titus_capilnean
 ---

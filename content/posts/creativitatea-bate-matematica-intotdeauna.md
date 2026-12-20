@@ -4,7 +4,7 @@ date: 2012-01-23 15:56:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/creativitatea-bate-matematica-intotdeauna/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Creativitate", "Marketing"]
 tags: ["creativitate", "online", "strategie"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-11-16 10:12:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/apple-face-campanie-de-teasing-pe-site/"
-categories: ["Romanian", "Cu telefonul", "Marketing"]
+categories: ["Romanian", "Marketing", "Gadgeturi și aplicații"]
 tags: ["apple"]
 author: titus_capilnean
 ---

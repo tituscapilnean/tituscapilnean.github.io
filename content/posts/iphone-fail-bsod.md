@@ -3,7 +3,7 @@ title: "iPhone Fail – BSOD"
 date: 2009-08-31 09:22:23 +0000
 aliases:
   - "/2009/08/iphone-fail-bsod/"
-categories: ["Romanian", "Cu telefonul"]
+categories: ["Romanian", "Gadgeturi și aplicații"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-03-25 08:23:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/un-vot-pentru-romania-bucuresti-si-sibiu/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Turism"]
 tags: ["2013", "bucuresti", "vot"]
 author: titus_capilnean
 ---

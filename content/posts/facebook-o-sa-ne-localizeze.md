@@ -4,7 +4,7 @@ date: 2010-03-11 10:43:38 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/facebook-o-sa-ne-localizeze/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "harta"]
 author: titus_capilnean
 ---

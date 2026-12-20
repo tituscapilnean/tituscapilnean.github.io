@@ -4,7 +4,7 @@ date: 2009-10-13 17:53:26 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/o-zi-neobisnuita-bitter-sweet/"
-categories: ["Romanian", "Altele de online", "Evenimente"]
+categories: ["Romanian", "Evenimente", "Jurnal"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

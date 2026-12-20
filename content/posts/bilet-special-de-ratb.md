@@ -3,7 +3,7 @@ title: "Bilet special de RATB"
 date: 2009-09-04 09:58:22 +0000
 aliases:
   - "/2009/09/bilet-special-de-ratb/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: []
 author: titus_capilnean
 ---

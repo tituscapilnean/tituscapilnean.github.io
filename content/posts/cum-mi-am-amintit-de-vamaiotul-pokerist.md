@@ -4,7 +4,7 @@ date: 2010-11-23 13:00:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/cum-mi-am-amintit-de-vamaiotul-pokerist/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "La mare"]
 tags: ["concurs", "mare", "vama"]
 author: titus_capilnean
 ---

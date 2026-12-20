@@ -3,7 +3,7 @@ title: "Gunoaie pe youtube si initiativa Dozatorul"
 date: 2010-02-20 17:56:31 +0000
 aliases:
   - "/2010/02/gunoaie-pe-youtube-si-initiativa-dozatorul/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Umor"]
 tags: ["persoanl"]
 author: titus_capilnean
 ---

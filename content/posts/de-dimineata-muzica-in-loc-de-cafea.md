@@ -4,7 +4,7 @@ date: 2010-01-29 07:48:13 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/01/de-dimineata-muzica-in-loc-de-cafea/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Filme și muzică"]
 tags: ["in-loc-de-cafea", "muzica"]
 author: titus_capilnean
 ---

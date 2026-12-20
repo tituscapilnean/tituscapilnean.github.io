@@ -4,7 +4,7 @@ date: 2009-10-27 20:37:14 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/snow-explosion-e-pe-bune/"
-categories: ["Romanian", "Altele de online", "Evenimente", "Turism"]
+categories: ["Romanian", "Evenimente", "Turism"]
 tags: ["austria", "ski", "snow-explosion", "snowboard"]
 author: titus_capilnean
 ---

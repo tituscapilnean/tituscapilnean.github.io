@@ -4,7 +4,7 @@ date: 2010-09-12 10:09:57 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/hard-candy-un-film-foarte-prost/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Filme și muzică"]
 tags: ["film"]
 author: titus_capilnean
 ---

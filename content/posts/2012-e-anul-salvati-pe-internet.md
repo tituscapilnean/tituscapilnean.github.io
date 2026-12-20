@@ -4,7 +4,7 @@ date: 2012-01-12 09:15:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/2012-e-anul-salvati-pe-internet/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2012", "campanie", "online", "trenduri"]
 author: titus_capilnean
 ---

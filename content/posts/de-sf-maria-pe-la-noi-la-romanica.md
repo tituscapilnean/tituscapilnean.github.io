@@ -3,7 +3,7 @@ title: "De Sf. Maria, pe la noi, la Romanica"
 date: 2009-08-15 19:30:02 +0000
 aliases:
   - "/2009/08/de-sf-maria-pe-la-noi-la-romanica/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Jurnal"]
 tags: ["distractiv", "inedit", "romania", "sarbatori", "video"]
 author: titus_capilnean
 ---

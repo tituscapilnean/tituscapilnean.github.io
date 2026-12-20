@@ -3,7 +3,7 @@ title: "Fa cadou un zambet de Craciun"
 date: 2009-12-09 09:52:29 +0000
 aliases:
   - "/2009/12/fa-cadou-un-zambet-de-craciun/"
-categories: ["Romanian", "Altele de online", "Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["copii", "craciun"]
 author: titus_capilnean
 ---

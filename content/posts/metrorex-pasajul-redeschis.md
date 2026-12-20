@@ -3,7 +3,7 @@ title: "Metrorex – pasajul redeschis"
 date: 2009-09-03 07:21:36 +0000
 aliases:
   - "/2009/09/metrorex-pasajul-redeschis/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Viața în București"]
 tags: ["bucuresti", "metrou"]
 author: titus_capilnean
 ---

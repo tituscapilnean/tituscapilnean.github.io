@@ -4,7 +4,7 @@ date: 2011-10-25 06:27:54 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/probleme-legale-de-care-te-poti-lovi-in-online/"
-categories: ["Romanian", "Altele de online"]
+categories: ["Romanian", "Social Media", "Evenimente"]
 tags: ["live-blog", "probleme", "social-media"]
 author: titus_capilnean
 ---
