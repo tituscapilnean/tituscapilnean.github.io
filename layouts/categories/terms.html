@@ -1,0 +1,74 @@
+{{ define "main" }}
+  {{/* Map of the whole archive: language, then theme, then category.
+       Themes come from data/category_themes.yaml */}}
+  {{ $languages := slice
+    (dict "key" "en" "id" "english" "category" "English" "name" "English" "all" "All English posts" "posts" "posts" "rest" "Everything else")
+    (dict "key" "ro" "id" "romana" "category" "Romanian" "name" "Română" "all" "Toate articolele în română" "posts" "articole" "rest" "Altele")
+  }}
+  {{ $pages := dict }}
+  {{ $titles := slice }}
+  {{ range .Data.Terms.ByCount }}
+    {{ $pages = merge $pages (dict .Page.Title .Page) }}
+    {{ $titles = $titles | append .Page.Title }}
+  {{ end }}
+  {{ $known := slice "English" "Romanian" }}
+  {{ range hugo.Data.category_themes }}{{ $known = $known | append .categories }}{{ end }}
+  {{ $rest := complement $known $titles }}
+  {{ $years := (where site.RegularPages "Section" "posts").GroupByDate "2006" }}
+
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <nav class="language-switch" aria-label="On this page">
+    {{ range $languages }}
+      <a href="#{{ .id }}" lang="{{ .key }}">{{ .name }} <span class="count">{{ len (index $pages .category).Pages | lang.FormatNumber 0 }}</span></a>
+    {{ end }}
+    <a href="#years">By year</a>
+  </nav>
+
+  {{ range $language := $languages }}
+    {{ $all := index $pages .category }}
+    {{ $posts := $all.Pages }}
+    {{ $themes := hugo.Data.category_themes | append (dict .key .rest "categories" $rest) }}
+    <section class="archive-language" id="{{ .id }}" lang="{{ .key }}">
+      <h2 class="text-3xl font-extrabold text-neutral-900 dark:text-neutral">{{ .name }}</h2>
+      <a class="archive-all" href="{{ $all.RelPermalink }}">{{ .all }} &rarr;</a>
+      <div class="archive-cards">
+        {{ range $theme := $themes }}
+          {{ $rows := slice }}
+          {{ range .categories }}
+            {{ $page := index $pages . }}
+            {{ with $page }}
+              {{ $count := len (where $posts "Params.categories" "intersect" (slice .Title)) }}
+              {{ if $count }}
+                {{ $link := .RelPermalink }}
+                {{ if ne $count (len .Pages) }}{{ $link = printf "%s#%s" $link $language.id }}{{ end }}
+                {{ $rows = $rows | append (dict "title" .Title "count" $count "link" $link) }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+          {{ with $rows }}
+            <section class="archive-card">
+              <h3>{{ index $theme $language.key }}</h3>
+              <p>{{ len (where $posts "Params.categories" "intersect" $theme.categories) }} {{ $language.posts }}</p>
+              <ul>
+                {{ range sort . "count" "desc" }}
+                  <li><a href="{{ .link }}"><span>{{ .title }}</span> <span class="count">{{ .count }}</span></a></li>
+                {{ end }}
+              </ul>
+            </section>
+          {{ end }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+
+  <section class="archive-language" id="years">
+    <h2 class="text-3xl font-extrabold text-neutral-900 dark:text-neutral">By year</h2>
+    <ul class="archive-years">
+      {{ range $years }}
+        <li><a href="{{ "timeline/" | relURL }}#{{ .Key }}"><span>{{ .Key }}</span> <span class="count">{{ len .Pages }}</span></a></li>
+      {{ end }}
+    </ul>
+  </section>
+{{ end }}

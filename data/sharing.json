@@ -1,0 +1,17 @@
+{
+  "twitter": {
+    "icon": "x-twitter",
+    "title": "sharing.twitter",
+    "url": "https://twitter.com/intent/tweet/?url=%s&text=%s"
+  },
+  "linkedin": {
+    "icon": "linkedin",
+    "title": "sharing.linkedin",
+    "url": "https://www.linkedin.com/shareArticle?mini=true&url=%s&title=%s"
+  },
+  "threads": {
+    "icon": "threads",
+    "title": "sharing.threads",
+    "url": "https://www.threads.net/intent/post?url=%s&text=%s"
+  }
+}

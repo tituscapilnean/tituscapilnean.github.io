@@ -29,30 +29,28 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          submodules: true
+
+      - name: Install Hugo
+        uses: ./.github/actions/hugo
+
+      - name: Build site
+        run: hugo
+
+      - name: Check URLs, redirects and categories
+        run: python3 tools/check_site.py public
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: 3.3
-          bundler-cache: true
 
-      - name: Cache Jekyll build
-        uses: actions/cache@v4
-        with:
-          path: .jekyll-cache
-          key: jekyll-${{ runner.os }}-${{ hashFiles('_config.yml', 'Gemfile.lock') }}
-          restore-keys: |
-            jekyll-${{ runner.os }}-
+      - name: Install HTML-Proofer
+        run: gem install html-proofer --version '~> 5.0' --no-document
 
-      - name: Build site
-        run: bundle exec jekyll b -d _site
-        env:
-          JEKYLL_ENV: "production"
-
-      - name: Test site
+      - name: Test HTML
         run: |
-          bundle exec htmlproofer _site \
-            \-\-disable-external \
-            \-\-no-enforce-https \
-            \-\-ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"
+          htmlproofer public \
+            --disable-external \
+            --no-enforce-https \
+            --ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/"

@@ -1,0 +1,21 @@
+locale = "en"
+label = "English"
+weight = 1
+title = "Titus Capilnean"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  dateFormat = "Jan 2, 2006"
+  description = "Titus Capilnean writes about AI-first marketing, growth, startups and identity, in English and Romanian. Head of Product Marketing at E2B."
+
+[params.author]
+  name = "Titus Capilnean"
+  image = "img/avatar.jpeg"
+  headline = "Marketing and growth. Building AI-first marketing teams."
+  links = [
+    { x-twitter = "https://twitter.com/titus_k" },
+    { github = "https://github.com/tituscapilnean" },
+    { linkedin = "https://www.linkedin.com/in/tituscapilnean" },
+    { rss = "/feed.xml" },
+  ]

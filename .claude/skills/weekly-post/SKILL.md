@@ -48,7 +48,7 @@ Run all three data reads in parallel:
 
 ## Step 3: Analyze tone from recent blog posts
 
-Read the 3 most recent English-language posts from `_posts/` to calibrate:
+Read the 3 most recent English-language posts from `content/posts/` to calibrate:
 - Sentence structure and rhythm
 - How sections are organized (H2 headers, short paragraphs)
 - Opening style (direct, declarative, data-led)
@@ -69,8 +69,8 @@ Keep the proposal concise. **Wait for user approval of title and structure befor
 ### Frontmatter rules (from CLAUDE.md)
 - `date:` must use UTC: `YYYY-MM-DD HH:MM:SS +0000`
 - `tags:` — year numbers must be quoted strings (e.g., `"2026"` not `2026`)
-- `author: titus` (defined in `_data/authors.yml`)
-- `categories: [English, AI]` (adjust if content warrants different categories)
+- `author: titus`
+- `categories: [English, AI]` (keep the language first; use topics from `data/category_themes.yaml`)
 
 ### Content rules
 - **Tone**: Direct, opinionated, structured. No hedging. No filler. Lead with the point, not the reasoning.
@@ -84,8 +84,8 @@ Keep the proposal concise. **Wait for user approval of title and structure befor
 - **Length**: 1,200-2,000 words. Long enough to develop ideas, short enough to hold attention.
 
 ### File naming
-- Save to `_posts/YYYY-MM-DD-slug-from-title.md`
-- Use today's date
+- Save to `content/posts/slug-from-title.md`
+- Use today's date in the frontmatter
 - Slug should be 4-6 words max, lowercase, hyphenated
 
 ## Step 6: Review with user

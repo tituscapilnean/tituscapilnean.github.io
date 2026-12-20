@@ -1,0 +1,13 @@
+{{/* Redirects from the Jekyll pagination (/page2/ ... /page149/) to /page/N/.
+     Frozen at the last page Jekyll published. */}}
+{{ range seq 2 149 }}
+  {{ $.AddPage (dict
+    "path" (printf "page%d" .)
+    "title" (printf "Page %d" .)
+    "url" (printf "/page%d/" .)
+    "layout" "redirect"
+    "params" (dict "target" (printf "/page/%d/" .) "excludeFromSearch" true)
+    "build" (dict "render" "always" "list" "never")
+    "sitemap" (dict "disable" true)
+  ) }}
+{{ end }}

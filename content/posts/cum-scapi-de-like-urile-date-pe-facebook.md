@@ -1,0 +1,34 @@
+---
+title: "Cum scapi de like-urile date paginilor de pe Facebook?"
+date: 2012-02-19 17:02:24 +0000
+lastmod: 2026-11-02 22:29:08 -0800
+aliases:
+  - "/2012/02/cum-scapi-de-like-urile-date-pe-facebook/"
+categories: ["Romanian", "Online Training"]
+tags: ["cum-sa-faci", "facebook", "pagini"]
+author: titus_capilnean
+---
+
+Dacă ești ca mine și ai cont pe Facebook de mai mult de 4-5 ani, atunci ai adunat de-a lungul timpului sute de pagini cărora le-ai dat Like dintr-un motiv sau altul. Odată cu schimbările survenite de modul în care se afișează profilul tău, like-urile au început să fie aranjate pe interese și domenii și, astfel, te-ai trezit caracterizat de ele, chit că vrei sau nu.
+
+
+
+![](/assets/img/posts/2012/cum-scapi-de-like-urile-date-pe-facebook/likes.png)
+
+Ele se accesează de pe contul tău de Facebook, în partea dreaptă, printr-un link care duce spre sectiunea lor, unde sunt și detaliate.
+
+
+
+De cele principale poți să scapi destul de ușor, dând click pe ele și folosind butonul de UNLIKE, din partea de stânga jos a fiecărei pagini.
+
+Ce te faci dacă ai câteva sute de pagini de care vrei să scapi? Nu merită să pierzi vremea și să intri pe fiecare, după care să dai UNLIKE.
+
+Există o metodă mai simplă:
+
+Apeși _Edit_ și cobori la _Other pages:_
+
+
+
+Ultimul pas e să alegi cu ce pagini vrei să rămâi la curent. Simplu.
+
+Sper că ți-am ușurat măcar un pic viața cu articolul ăsta.

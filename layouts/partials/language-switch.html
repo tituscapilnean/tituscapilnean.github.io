@@ -1,0 +1,11 @@
+{{- /* Every post is in either the English or the Romanian category */ -}}
+{{- $current := .RelPermalink -}}
+<nav class="language-switch" aria-label="Post language">
+  {{- range slice
+    (dict "name" "All posts" "lang" "en" "page" site.Home)
+    (dict "name" "English" "lang" "en" "page" (site.GetPage "/categories/english"))
+    (dict "name" "Română" "lang" "ro" "page" (site.GetPage "/categories/romanian"))
+  }}
+  <a href="{{ .page.RelPermalink }}" lang="{{ .lang }}"{{ if eq .page.RelPermalink $current }} aria-current="page"{{ end }}>{{ .name }}</a>
+  {{- end }}
+</nav>

@@ -1,0 +1,30 @@
+---
+title: "Top Social Brands 2011 – brandurile din Social Media in Romania"
+date: 2011-04-19 14:54:13 +0000
+lastmod: 2026-11-02 22:29:08 -0800
+aliases:
+  - "/2011/04/top-social-brands-2011-brandurile-din-social-media-in-romania/"
+categories: ["Romanian", "Evenimente"]
+tags: ["2011", "branduri", "romania", "top"]
+author: titus_capilnean
+---
+
+Am văzut la Manafu o poză din revista Biz, unde apare topul celo mai bine reprezentate branduri în Social Media în România în 2011. Pe prima pagină avem **Vodafone, BCR, Microsoft, Petrom, Avon, Nokia** și **Orange** , primele 6 branduri de la noi. Ele sunt active pe Facebook, Twitter, prezente pe bloguri – dincolo de asta nu prea mai știu ce prezențe au – poate pe Youtube, dar mai timid acolo.
+
+Am mai scris aici despre cum ar trebui să arate o prezență online a unei companii/a unui brand și unde apar câțiva actori din top.
+
+Una peste alta, ele s-au văzut cel mai bine până acum pe cele mai traficate rețele sociale de la noi. Îmi pare rău că n-am reușit să ajung la eveniment, dar sunt plecat din București cu treburi.
+
+Mă revanșez și preiau ce a mai scris lumea:
+
+Manafu(am dat link mai sus)
+
+Subiectiv – despre prima parte a evenimentului
+
+Bogdana – despre epuizarea prin Social Media
+
+Adleras – a pus toată revista Biz pe blog, cu embed
+
+deocamdată atât 🙂
+
+

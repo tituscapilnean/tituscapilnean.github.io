@@ -1,0 +1,55 @@
+---
+title: "OOH de gheață @ Pasajul Universității, by BBC Knowledge"
+date: 2013-06-03 11:49:18 +0000
+lastmod: 2026-11-02 22:29:08 -0800
+aliases:
+  - "/2013/06/ooh-de-gheata-pasajul-universitatii-by-bbc-knowledge/"
+categories: ["Romanian", "Marketing"]
+tags: ["ooh"]
+author: titus_capilnean
+---
+
+N-am mai scris de multă vreme despre OOH-uri și alte manifestări ale publicității offline. Astăzi, pe la ora 11, am fost la Universitate, în pasaj, unde BBC Knowledge promovează serialul _Frozen Planet_ , avându-l ca prezentator şi voce pe celebrul Sir David Attenborough, care n-a fost deloc ușor de filmat, deci promite să fie spectaculos, dacă vă plac producțiile de genul ăsta.
+
+> **Despre Frozen Planet în date:**  
+>  – **56** de luni de producție  
+>  – **2356** de zile de filmări pe teren  
+>  – **18** **luni** de filmări pe mare  
+>  – peste **6 luni** pe gheață  
+>  – **134 de ore** sub gheață  
+>  – **10 zile** blocați pe gheață  
+>  – **1** noapte într-o închisoare rusească  
+>  – **4 ore** într-o saună cu un elan înghețat  
+>  – **38** de câini de sanie  
+>  – **22** de bărci  
+>  – **12** reni  
+>  – **10** atv-uri  
+>  – **5** vehicule amfibii  
+>  – **1** navă a marinei regale britanice  
+>  – **1** tanc rusesc  
+>  – cea mai mică temperatură înregistrată în timpul filmărilor: **-50 o C**  
+>  – cea mai mare viteză a vânturilor înregistrată în timpul filmărilor: **238km/h**
+
+De pe 3 până pe 12 Iunie, în pasajul Nicolae Bălcescu sunt ecrane și elemente de peisaj Arctic și Antarctic, deci gheață, urși, niște balene și pinguini.
+
+Mi-ar fi plăcut totuși să pună o plăcuță cu informațiile de mai sus lângă OOH și eventual să fi introdus măcar 1-2 elemente interactive în set, ca să aibă omul pe ce să apese sau de ce să tragă, ca să intre mai bine în experiența pe care o promite documentarul, care începe pe 12 Iunie.
+
+![](/assets/img/posts/2013/ooh-de-gheata-pasajul-universitatii-by-bbc-knowledge/NIK2735-150x150.jpg)
+
+![](/assets/img/posts/2013/ooh-de-gheata-pasajul-universitatii-by-bbc-knowledge/972233_10151496504185892_565723293_n-150x150.jpg)
+
+![](/assets/img/posts/2013/ooh-de-gheata-pasajul-universitatii-by-bbc-knowledge/NIK2543-150x150.jpg)
+
+![](/assets/img/posts/2013/ooh-de-gheata-pasajul-universitatii-by-bbc-knowledge/NIK2741-150x150.jpg)
+
+![](/assets/img/posts/2013/ooh-de-gheata-pasajul-universitatii-by-bbc-knowledge/NIK2721-150x150.jpg)
+
+
+
+
+
+
+
+
+
+

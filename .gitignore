@@ -25,3 +25,8 @@ package-lock.json
 # Misc
 _sass/vendors
 assets/js/dist
+
+# Hugo
+public
+resources/_gen
+.hugo_build.lock

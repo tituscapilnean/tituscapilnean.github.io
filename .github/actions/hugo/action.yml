@@ -1,0 +1,17 @@
+name: Install Hugo
+description: Install the Hugo version this site is built with
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        # Blowfish lists the Hugo versions it supports in themes/blowfish/config.toml
+        HUGO_VERSION: 0.172.3
+        HUGO_SHA256: b05a8b1bb32e36b4e87e83b9f3ea26ccb1376c52385b9e9b919ddcf4832ad57f
+      run: |
+        file="hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+        cd "$RUNNER_TEMP"
+        curl -fsSLO --retry 3 "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/${file}"
+        echo "${HUGO_SHA256}  ${file}" | sha256sum --check
+        mkdir -p hugo-bin && tar -xzf "$file" -C hugo-bin hugo
+        echo "$RUNNER_TEMP/hugo-bin" >> "$GITHUB_PATH"

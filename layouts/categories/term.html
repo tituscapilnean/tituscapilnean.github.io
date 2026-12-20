@@ -1,0 +1,28 @@
+{{ define "main" }}
+  {{ .Scratch.Set "scope" "term" }}
+  {{ $english := where .Pages "Params.categories" "intersect" (slice "English") }}
+  {{ $romanian := where .Pages "Params.categories" "intersect" (slice "Romanian") }}
+  <header class="mt-5">
+    <a class="back-to-map" href="{{ "categories/" | relURL }}">&larr; All categories</a>
+    <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  {{ .Content }}
+
+  {{ if and $english $romanian }}
+    {{/* Both languages: one section each, linked from the categories page */}}
+    {{ range slice (dict "id" "english" "name" "English" "pages" $english) (dict "id" "romana" "name" "Română" "pages" $romanian) }}
+      <section class="archive-language space-y-10 w-full" id="{{ .id }}">
+        <h2 class="text-2xl font-bold text-neutral-700 dark:text-neutral-300">{{ .name }} <span class="count">{{ len .pages }}</span></h2>
+        {{ range .pages }}{{ partial "article-link/simple.html" . }}{{ end }}
+      </section>
+    {{ end }}
+  {{ else }}
+    <section class="space-y-10 w-full">
+      {{ range (.Paginate (.Pages.GroupByDate "2006")).PageGroups }}
+        <h2 class="mt-12 text-2xl font-bold text-neutral-700 first:mt-8 dark:text-neutral-300">{{ .Key }}</h2>
+        {{ range .Pages }}{{ partial "article-link/simple.html" . }}{{ end }}
+      {{ end }}
+    </section>
+    {{ partial "pagination.html" . }}
+  {{ end }}
+{{ end }}

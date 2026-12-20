@@ -1,0 +1,61 @@
+baseURL = "https://tituscapilnean.ro/"
+theme = "blowfish"
+title = "Titus Capilnean"
+defaultContentLanguage = "en"
+timeZone = "America/Los_Angeles"
+enableRobotsTXT = true
+capitalizeListTitles = false
+pluralizeListTitles = false
+summaryLength = 40
+buildDrafts = false
+buildFuture = false
+
+[pagination]
+  pagerSize = 50 # home uses 10, see layouts/partials/home/custom.html
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+# lastmod is set by hand in the frontmatter, only for real edits
+[frontmatter]
+  lastmod = ["lastmod", "date"]
+
+[sitemap]
+  filename = "sitemap.xml"
+
+[services.googleAnalytics]
+  id = "G-KV965NC342"
+
+# Atom at /feed.xml, the address and format readers are subscribed to
+[outputFormats.Feed]
+  mediaType = "application/atom+xml"
+  baseName = "feed"
+  rel = "alternate"
+  isPlainText = false
+  noUgly = true
+
+[mediaTypes."application/atom+xml"]
+  suffixes = ["xml"]
+
+[outputs]
+  home = ["HTML", "Feed", "JSON"]
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
+
+[related]
+  threshold = 0
+  toLower = true
+
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+
+  [[related.indices]]
+    name = "categories"
+    weight = 40
+
+  [[related.indices]]
+    name = "date"
+    weight = 10

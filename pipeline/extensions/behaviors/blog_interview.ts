@@ -1,6 +1,6 @@
 // Blog article pipeline for tituscapilnean.ro: create a stub, voice-interview
 // Titus in the browser, lint a draft against his voice rules, and publish the
-// finished draft to _posts/. Driven step by step by the blog-factory
+// finished draft by dropping its draft flag. Driven step by step by the blog-factory
 // (@swamp/software-factory); each method also works on its own.
 import { z } from "npm:zod@4";
 
@@ -17,10 +17,10 @@ const GlobalArgsSchema = z.object({
   port: z.number().int().default(8765),
 });
 
-// Every method finds its draft by slug (_drafts/<slug>.md) or by path.
+// Every method finds its draft by slug (content/posts/<slug>.md, draft: true) or by path.
 const TargetSchema = z.object({
   slug: z.string().regex(/^[a-z0-9][a-z0-9-]*$/).optional().describe(
-    "Article slug; the draft lives at _drafts/<slug>.md",
+    "Article slug; the draft lives at content/posts/<slug>.md",
   ),
   draftPath: z.string().optional().describe("Absolute path to the draft"),
 });
@@ -121,8 +121,15 @@ type Submission = {
   audio: Uint8Array | null;
 };
 
+// Drafts and published posts share a folder; `draft: true` tells them apart.
+function postPathOf(blogRepo: string, slug: string): string {
+  return `${blogRepo}/content/posts/${slug}.md`;
+}
+
+const DRAFT_FLAG = /^draft: true[ \t]*(\n|$)/m;
+
 function resolveDraft(target: Target, globalArgs: GlobalArgs): string {
-  if (target.slug) return `${globalArgs.blogRepo}/_drafts/${target.slug}.md`;
+  if (target.slug) return postPathOf(globalArgs.blogRepo, target.slug);
   if (target.draftPath) return target.draftPath;
   if (globalArgs.draftPath) return globalArgs.draftPath;
   throw new Error("Pass slug or draftPath");
@@ -141,6 +148,7 @@ function stubTemplate(a: z.infer<typeof CreateStubArgsSchema>): string {
   return `---
 title: ${JSON.stringify(a.title)}
 date: ${new Date().toISOString().slice(0, 10)} 12:00:00 +0000
+draft: true
 categories: [${a.categories.join(", ")}]
 tags: [${tags.join(", ")}]
 author: titus
@@ -429,6 +437,11 @@ function lintText(md: string, path: string): z.infer<typeof LintSchema> {
   const date = frontmatter.match(/^date: (.+)$/m)?.[1] ?? "";
   if (!/\+0000$/.test(date)) errors.push(`frontmatter: date must end in +0000 (${date || "missing"})`);
   if (!/^author: titus$/m.test(frontmatter)) errors.push("frontmatter: author must be titus");
+  const categories = (frontmatter.match(/^categories: \[(.*)\]$/m)?.[1] ?? "")
+    .split(",").map((s) => s.trim().replace(/^["']|["']$/g, ""));
+  if (categories.filter((c) => c === "English" || c === "Romanian").length !== 1) {
+    errors.push("frontmatter: categories need exactly one of English or Romanian");
+  }
   const tags = frontmatter.match(/^tags: \[(.*)\]$/m)?.[1] ?? "";
   for (const t of tags.split(",").map((s) => s.trim())) {
     if (/^\d{4}$/.test(t)) errors.push(`frontmatter: quote the year tag ${t}`);
@@ -489,7 +502,7 @@ export const behavior = {
   globalArguments: GlobalArgsSchema,
   resources: {
     stub: {
-      description: "An article stub created in _drafts/",
+      description: "An article stub created in content/posts/",
       schema: StubSchema,
       lifetime: "infinite",
       garbageCollection: 50,
@@ -507,7 +520,7 @@ export const behavior = {
       garbageCollection: 20,
     },
     published: {
-      description: "A draft published to _posts/",
+      description: "A draft published in content/posts/",
       schema: PublishedSchema,
       lifetime: "infinite",
       garbageCollection: 50,
@@ -530,13 +543,13 @@ export const behavior = {
   methods: {
     create_stub: {
       description:
-        "Create _drafts/<slug>.md from the stub template with the idea in Titus's words. An existing stub is adopted as is, never overwritten.",
+        "Create content/posts/<slug>.md (draft: true) from the stub template with the idea in Titus's words. An existing stub is adopted as is, never overwritten.",
       arguments: CreateStubArgsSchema,
       execute: async (
         args: z.infer<typeof CreateStubArgsSchema>,
         context: Context,
       ) => {
-        const path = `${context.globalArgs.blogRepo}/_drafts/${args.slug}.md`;
+        const path = postPathOf(context.globalArgs.blogRepo, args.slug);
         let existing: string | null = null;
         try {
           existing = await Deno.readTextFile(path);
@@ -546,10 +559,12 @@ export const behavior = {
         if (existing === null) {
           await Deno.writeTextFile(path, stubTemplate(args));
           context.logger.info(`Created ${path}`);
-        } else if (/^---\n[\s\S]*?\n---\n/.test(existing) && existing.includes("\n## Draft\n")) {
+        } else if (
+          DRAFT_FLAG.test(splitPost(existing).frontmatter) && existing.includes("\n## Draft\n")
+        ) {
           context.logger.info(`Adopted existing stub ${path}`);
         } else {
-          throw new Error(`${path} exists but isn't a stub (needs frontmatter and a "## Draft" section)`);
+          throw new Error(`${path} exists but isn't a stub (needs draft: true and a "## Draft" section)`);
         }
         const handle = await context.writeResource("stub", args.slug, {
           slug: args.slug,
@@ -630,7 +645,7 @@ export const behavior = {
 
     publish: {
       description:
-        "Strip the stub's working notes, set the publish date, write _posts/<date>-<slug>.md, archive the full stub as a file, and delete the draft. Refuses if the result fails lint.",
+        "Strip the stub's working notes, set the publish date, drop draft: true, and archive the full stub as a file. The post stays at content/posts/<slug>.md. Refuses if the result fails lint.",
       arguments: PublishArgsSchema,
       execute: async (
         args: z.infer<typeof PublishArgsSchema>,
@@ -641,13 +656,14 @@ export const behavior = {
         const stub = await Deno.readTextFile(draftPath);
         const fm = stub.match(/^---\n[\s\S]*?\n---\n/);
         if (!fm) throw new Error(`No frontmatter in ${draftPath}`);
+        if (!DRAFT_FLAG.test(fm[0])) throw new Error(`Not a draft: ${draftPath}`);
         const draftAt = stub.indexOf("\n## Draft\n");
         if (draftAt === -1) throw new Error(`No "## Draft" section in ${draftPath}`);
 
         const frontmatter = fm[0].replace(
           /^date: .*$/m,
           `date: ${args.date} 12:00:00 +0000`,
-        );
+        ).replace(DRAFT_FLAG, "");
         const body = stub.slice(draftAt + "\n## Draft\n".length).replace(
           /^\s+/,
           "",
@@ -656,12 +672,14 @@ export const behavior = {
 
         const postSlug = args.postSlug ??
           slugOf(draftPath).replace(/^\d{4}-\d{2}-(\d{2}|xx|zz)-/i, "");
-        const postPath = `${blogRepo}/_posts/${args.date}-${postSlug}.md`;
-        try {
-          await Deno.stat(postPath);
-          throw new Error(`Post already exists: ${postPath}`);
-        } catch (e) {
-          if (!(e instanceof Deno.errors.NotFound)) throw e;
+        const postPath = postPathOf(blogRepo, postSlug);
+        if (postPath !== draftPath) {
+          try {
+            await Deno.stat(postPath);
+            throw new Error(`Post already exists: ${postPath}`);
+          } catch (e) {
+            if (!(e instanceof Deno.errors.NotFound)) throw e;
+          }
         }
 
         const check = lintText(post, postPath);
@@ -674,8 +692,9 @@ export const behavior = {
           `stub-${postSlug}`,
         ).writeAll(new TextEncoder().encode(stub));
         await Deno.writeTextFile(postPath, post);
-        await Deno.remove(draftPath);
-        context.logger.info(`Published ${postPath}, removed ${draftPath}`);
+        // Usually the same file: the draft becomes the post in place
+        if (draftPath !== postPath) await Deno.remove(draftPath);
+        context.logger.info(`Published ${postPath}`);
 
         const handle = await context.writeResource("published", postSlug, {
           slug: postSlug,

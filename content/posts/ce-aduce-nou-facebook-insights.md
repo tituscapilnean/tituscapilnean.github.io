@@ -1,0 +1,41 @@
+---
+title: "Ce aduce nou Facebook Insights"
+date: 2011-11-22 08:45:41 +0000
+lastmod: 2026-11-02 22:29:08 -0800
+aliases:
+  - "/2011/11/ce-aduce-nou-facebook-insights/"
+categories: ["Romanian", "Altele de online"]
+tags: ["facebook", "nou"]
+author: titus_capilnean
+---
+
+De dimineață s-a activat pe paginile mele de Facebook noul sistem de **Insights** , prin care pot să văd mai multe date relevante pentru rapoarte și analize care să mă ajute să înțeleg mai bine structura fanilor, stilul cel mai potrivit de comunicare, modul în care se propagă mesajul etc.
+
+
+
+![](/assets/img/posts/2011/ce-aduce-nou-facebook-insights/insights-273x300.jpg)
+
+###  Și totuși, ce aduce în plus Facebook Insights?
+
+  * integrare direct în pagina de Facebook, nu mai e nevoie să treci în modulul de administrare
+  * grafice accesibile și date centralizate pentru întreaga pagină
+  * corelează frecvența de publicare pe Wall cu numărul de Like-uri și People Talking About This și cu Reach-ul total săpămânal(adică numărul total de oameni care au văzut conținutul tău)
+  * apare pentru prima dată Viralitatea(adică procentul de oameni care au creat conținut nou folosind materiale de pe pagină)
+
+
+
+
+
+  * avem acces la frecvența cu care utilizatorii au văzut conținutul nostru
+  * vedem structura traficului de pe pagina de Facebook, dacă materialele noastre sunt preluate
+  * avem acces la **demografice pentru oamenii care au văzut conținutul(REACH)**
+
+
+
+
+
+  * Facebook construiește grafice cu Reach-ul viral, foarte util pentru a vedea ce fel de conținut a funcționat în care momente ale săptămânii/lunii.
+
+
+
+Cam astea sunt punctele care mi-au atras mie atenția. Cu siguranță va fi mai ușor să facem analize și rapoarte pe formatul nou de Insights.

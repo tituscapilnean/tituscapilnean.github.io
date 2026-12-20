@@ -1,0 +1,24 @@
+[[main]]
+  name = "About"
+  pageRef = "about"
+  weight = 10
+
+[[main]]
+  name = "English"
+  pageRef = "categories/english"
+  weight = 20
+
+[[main]]
+  name = "Română"
+  pageRef = "categories/romanian"
+  weight = 30
+
+[[main]]
+  name = "Timeline"
+  pageRef = "timeline"
+  weight = 40
+
+[[main]]
+  name = "Categories"
+  pageRef = "categories"
+  weight = 50
