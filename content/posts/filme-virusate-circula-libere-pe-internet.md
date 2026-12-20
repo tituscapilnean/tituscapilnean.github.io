@@ -3,7 +3,7 @@ title: "Filme virusate circula libere pe internet"
 date: 2009-07-06 15:30:00 +0000
 aliases:
   - "/2009/07/filme-virusate-circula-libere-pe-internet/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["film", "nou", "virus"]
 author: titus_capilnean
 ---

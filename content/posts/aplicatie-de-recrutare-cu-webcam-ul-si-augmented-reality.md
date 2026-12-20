@@ -4,7 +4,7 @@ date: 2012-04-26 05:20:27 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/04/aplicatie-de-recrutare-cu-webcam-ul-si-augmented-reality/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["coca-cola", "recrutare"]
 author: titus_capilnean
 ---

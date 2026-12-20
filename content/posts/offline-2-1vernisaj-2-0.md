@@ -4,7 +4,7 @@ date: 2010-05-27 10:22:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/offline-2-1vernisaj-2-0/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["offline"]
 author: titus_capilnean
 ---

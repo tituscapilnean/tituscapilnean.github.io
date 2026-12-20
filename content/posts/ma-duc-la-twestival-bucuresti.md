@@ -3,7 +3,7 @@ title: "Ma duc la Twestival Bucuresti"
 date: 2009-09-10 12:01:28 +0000
 aliases:
   - "/2009/09/ma-duc-la-twestival-bucuresti/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bucuresti", "concurs", "premiu", "twitter"]
 author: titus_capilnean
 ---

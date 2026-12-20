@@ -4,7 +4,7 @@ date: 2010-11-23 08:00:47 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/prima-lansare-de-font-din-romania/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["lansare"]
 author: titus_capilnean
 ---

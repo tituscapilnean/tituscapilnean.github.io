@@ -4,7 +4,7 @@ date: 2011-04-14 16:44:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/04/sunt-ambasador-ziborian-si-ma-bucur-de-statutul-meu/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["campanie", "zibo"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "30 minute de outage pe Titusblog"
 date: 2009-10-04 19:18:16 +0000
 aliases:
   - "/2009/10/30-minute-de-outage-pe-titusblog/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["hosting"]
 author: titus_capilnean
 ---

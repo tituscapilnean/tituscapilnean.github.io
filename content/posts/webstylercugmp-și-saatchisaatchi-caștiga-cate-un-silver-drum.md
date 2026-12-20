@@ -4,7 +4,7 @@ date: 2010-10-07 19:47:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/webstylercugmp-și-saatchisaatchi-caștiga-cate-un-silver-drum/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: ["2010", "castigatori", "golden-drum"]
 author: titus_capilnean
 ---

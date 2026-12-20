@@ -3,7 +3,7 @@ title: "7 linkuri despre online, strategie, idei și analiză"
 date: 2013-10-29 16:45:41 +0000
 aliases:
   - "/2013/10/7-linkuri-despre-online-strategie-idei-si-analiza/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["online"]
 author: titus_capilnean
 ---

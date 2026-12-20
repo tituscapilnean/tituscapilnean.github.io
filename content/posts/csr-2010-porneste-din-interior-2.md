@@ -4,7 +4,7 @@ date: 2010-05-26 20:28:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/csr-2010-porneste-din-interior-2/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2010", "conferinta", "csr"]
 author: titus_capilnean
 ---

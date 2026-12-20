@@ -4,7 +4,7 @@ date: 2011-07-06 11:22:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/ghid-de-live-blogging-pentru-participantul-la-evenimente/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["bloggeri", "evenimente", "ghid", "live-blog", "sfaturi"]
 author: titus_capilnean
 ---

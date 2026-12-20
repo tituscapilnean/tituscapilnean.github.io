@@ -3,7 +3,7 @@ title: "Clubul fumatorilor cu zippo"
 date: 2010-05-03 14:26:04 +0000
 aliases:
   - "/2010/05/clubul-fumatorilor-cu-zippo/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

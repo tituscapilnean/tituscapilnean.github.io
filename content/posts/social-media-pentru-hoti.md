@@ -4,7 +4,7 @@ date: 2010-02-18 09:15:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/social-media-pentru-hoti/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

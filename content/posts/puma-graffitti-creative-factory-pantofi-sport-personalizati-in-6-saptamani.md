@@ -4,7 +4,7 @@ date: 2010-11-19 13:46:09 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/11/puma-graffitti-creative-factory-pantofi-sport-personalizati-in-6-saptamani/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: ["creativitate", "lansare", "puma"]
 author: titus_capilnean
 ---

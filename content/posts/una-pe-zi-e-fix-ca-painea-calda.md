@@ -4,7 +4,7 @@ date: 2010-09-28 15:45:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/una-pe-zi-e-fix-ca-painea-calda/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["viral"]
 author: titus_capilnean
 ---

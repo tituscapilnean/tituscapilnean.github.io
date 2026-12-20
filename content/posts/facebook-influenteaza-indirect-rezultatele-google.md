@@ -4,7 +4,7 @@ date: 2011-06-15 07:38:24 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/facebook-influenteaza-indirect-rezultatele-google/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "seo", "social-media"]
 author: titus_capilnean
 ---

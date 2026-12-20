@@ -3,7 +3,7 @@ title: "Toate pozele Snow Explosion Weekend"
 date: 2009-10-29 07:59:18 +0000
 aliases:
   - "/2009/10/toate-pozele-snow-explosion-weekend/"
-categories: ["Publicitate", "Turism"]
+categories: ["Romanian", "Publicitate", "Turism"]
 tags: ["decembrie", "poze", "snow-explosion", "vacanta"]
 author: titus_capilnean
 ---

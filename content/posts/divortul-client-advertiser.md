@@ -3,7 +3,7 @@ title: "Divortul client – advertiser"
 date: 2009-07-27 06:11:13 +0000
 aliases:
   - "/2009/07/divortul-client-advertiser/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "client", "consumator"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Bing – Cautatorul destept"
 date: 2009-06-03 11:58:00 +0000
 aliases:
   - "/2009/06/bing-cautatorul-destept/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["microsoft", "search-engine"]
 author: titus_capilnean
 ---

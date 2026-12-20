@@ -4,7 +4,7 @@ date: 2013-05-27 17:55:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/05/prin-elvetia-mea/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: []
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Red Robin – chemarea fast food-ului"
 date: 2010-02-25 15:00:58 +0000
 aliases:
   - "/2010/02/red-robin-chemarea-fast-food-ului/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

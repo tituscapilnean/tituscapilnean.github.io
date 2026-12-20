@@ -4,7 +4,7 @@ date: 2010-05-18 18:33:57 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/05/una-pe-zi-consumul-moderat-de-alcool-cu-o-abordare-noua/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

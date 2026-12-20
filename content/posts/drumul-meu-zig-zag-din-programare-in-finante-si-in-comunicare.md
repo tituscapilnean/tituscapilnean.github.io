@@ -4,7 +4,7 @@ date: 2010-03-30 10:20:08 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/03/drumul-meu-zig-zag-din-programare-in-finante-si-in-comunicare/"
-categories: ["Altele de online", "Publicitate"]
+categories: ["Romanian", "Altele de online", "Publicitate"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

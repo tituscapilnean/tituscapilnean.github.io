@@ -3,7 +3,7 @@ title: "Cu ce m-am distrat azi dimineata"
 date: 2009-10-22 07:03:04 +0000
 aliases:
   - "/2009/10/cu-ce-m-am-distrat-azi-dimineata/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

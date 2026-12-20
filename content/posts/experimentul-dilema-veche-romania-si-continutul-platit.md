@@ -4,7 +4,7 @@ date: 2012-02-15 14:34:38 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/experimentul-dilema-veche-romania-si-continutul-platit/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["continut"]
 author: titus_capilnean
 ---

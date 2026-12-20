@@ -4,7 +4,7 @@ date: 2012-09-18 11:18:33 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/09/ideile-bune-sunt-scumpe/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["creatie", "idei"]
 author: titus_capilnean
 ---

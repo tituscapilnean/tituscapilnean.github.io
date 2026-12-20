@@ -4,7 +4,7 @@ date: 2009-10-22 11:16:37 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/blogger-la-radio-varianta-titus-tedx/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["blogger", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

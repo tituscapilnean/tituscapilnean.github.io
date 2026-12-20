@@ -3,7 +3,7 @@ title: "Una pe zi – Procrastinarea de luni"
 date: 2009-11-09 18:51:29 +0000
 aliases:
   - "/2009/11/una-pe-zi-procrastinarea-de-luni/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["social"]
 author: titus_capilnean
 ---

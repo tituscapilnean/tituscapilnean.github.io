@@ -4,7 +4,7 @@ date: 2009-07-12 16:05:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/m-am-mutat-aici-e-acasa/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["hosting", "nou", "online"]
 author: titus_capilnean
 ---

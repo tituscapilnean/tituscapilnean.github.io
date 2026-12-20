@@ -4,7 +4,7 @@ date: 2010-11-04 08:15:33 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/n-ai-de-ce-sa-comentezi-pe-bloguri-concluzii/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "blogging", "concluzii"]
 author: titus_capilnean
 ---

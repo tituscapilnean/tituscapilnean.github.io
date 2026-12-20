@@ -3,7 +3,7 @@ title: "Există și români de treabă"
 date: 2010-07-27 09:25:06 +0000
 aliases:
   - "/2010/07/exista-și-romani-de-treaba/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["masina"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

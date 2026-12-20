@@ -3,7 +3,7 @@ title: "Wii pentru femei"
 date: 2010-05-05 12:02:30 +0000
 aliases:
   - "/2010/05/wii-pentru-femei/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["apple"]
 author: titus_capilnean
 ---

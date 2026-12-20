@@ -4,7 +4,7 @@ date: 2013-01-25 09:20:38 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2013/01/roi-ul-excursiilor-cu-bloggeri/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["bloggeri", "campanii", "roi"]
 author: titus_capilnean
 ---

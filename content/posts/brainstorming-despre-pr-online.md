@@ -4,7 +4,7 @@ date: 2011-08-19 06:18:11 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2011/08/brainstorming-despre-pr-online/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["idei", "online"]
 author: titus_capilnean
 ---

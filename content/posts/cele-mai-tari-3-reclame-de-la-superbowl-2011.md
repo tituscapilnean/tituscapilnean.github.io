@@ -3,7 +3,7 @@ title: "Cele mai tari 3 reclame de la Superbowl 2011"
 date: 2011-02-09 07:00:24 +0000
 aliases:
   - "/2011/02/cele-mai-tari-3-reclame-de-la-superbowl-2011/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2011", "superbowl"]
 author: titus_capilnean
 ---

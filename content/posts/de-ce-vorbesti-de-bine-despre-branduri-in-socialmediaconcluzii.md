@@ -4,7 +4,7 @@ date: 2010-11-22 07:40:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/de-ce-vorbesti-de-bine-despre-branduri-in-socialmediaconcluzii/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["analiza", "branduri", "concluzii", "sondaj"]
 author: titus_capilnean
 ---

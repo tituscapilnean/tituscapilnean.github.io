@@ -3,7 +3,7 @@ title: "Dorna – reclama noua"
 date: 2009-05-08 14:00:00 +0000
 aliases:
   - "/2009/05/dorna-reclama-noua/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza"]
 author: titus_capilnean
 ---

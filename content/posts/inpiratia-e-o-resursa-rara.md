@@ -4,7 +4,7 @@ date: 2010-03-03 06:24:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/inpiratia-e-o-resursa-rara/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["creativitate", "design"]
 author: titus_capilnean
 ---

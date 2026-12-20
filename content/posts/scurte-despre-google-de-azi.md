@@ -4,7 +4,7 @@ date: 2010-07-09 14:06:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/scurte-despre-google-de-azi/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "fail", "youtube"]
 author: titus_capilnean
 ---

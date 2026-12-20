@@ -3,7 +3,7 @@ title: "Fail – Cum să nu faci publicitate pe Twitter"
 date: 2009-06-25 12:41:00 +0000
 aliases:
   - "/2009/06/fail-cum-sa-nu-faci-publicitate-pe-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["fail", "promovare", "twitter"]
 author: titus_capilnean
 ---

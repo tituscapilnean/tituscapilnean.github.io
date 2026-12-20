@@ -4,7 +4,7 @@ date: 2012-02-22 06:19:37 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/ghid-anti-teapa-pentru-clientii-de-online/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["campanii", "online", "reguli", "teapa"]
 author: titus_capilnean
 ---

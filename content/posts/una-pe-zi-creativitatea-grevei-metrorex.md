@@ -3,7 +3,7 @@ title: "Una pe zi – Creativitatea grevei Metrorex"
 date: 2009-11-16 16:43:08 +0000
 aliases:
   - "/2009/11/una-pe-zi-creativitatea-grevei-metrorex/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["greva", "metrou"]
 author: titus_capilnean
 ---

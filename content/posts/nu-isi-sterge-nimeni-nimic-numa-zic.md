@@ -3,7 +3,7 @@ title: "Nu isi sterge nimeni nimic, numa zic"
 date: 2012-01-26 19:54:01 +0000
 aliases:
   - "/2012/01/nu-isi-sterge-nimeni-nimic-numa-zic/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["2012", "blogosfera", "scandal"]
 author: titus_capilnean
 ---

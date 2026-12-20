@@ -4,7 +4,7 @@ date: 2010-11-25 15:41:14 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/11/doreleee-ai-luat-burta-ma/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["spoof"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-02-26 06:53:49 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/02/promovarea-romaniei-printr-un-gest-simplu-tag-urile-fotografiiilor/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["google", "promovare", "romania"]
 author: titus_capilnean
 ---

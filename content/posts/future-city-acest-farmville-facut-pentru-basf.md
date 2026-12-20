@@ -4,7 +4,7 @@ date: 2012-10-29 16:19:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/future-city-acest-farmville-facut-pentru-basf/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["farmville"]
 author: titus_capilnean
 ---

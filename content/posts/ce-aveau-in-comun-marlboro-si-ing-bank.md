@@ -4,7 +4,7 @@ date: 2011-07-22 11:34:29 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/ce-aveau-in-comun-marlboro-si-ing-bank/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["fail"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Cel mai tare anunt de angajare de pana acum"
 date: 2010-10-04 07:03:36 +0000
 aliases:
   - "/2010/10/cel-mai-tare-anunt-de-angajare-de-pana-acum/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["job"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-11-28 11:26:58 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/11/zilele-biz-cateva-impresii-si-concluzii/"
-categories: ["Evenimente", "Marketing"]
+categories: ["Romanian", "Evenimente", "Marketing"]
 tags: ["concluzii", "conferinta", "media", "zilele-biz"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Twitterville, the unicorn"
 date: 2009-10-26 16:48:39 +0000
 aliases:
   - "/2009/10/twitterville-the-unicorn/"
-categories: ["Altele de online", "Social Media"]
+categories: ["Romanian", "Altele de online", "Social Media"]
 tags: ["prieteni", "twitter"]
 author: titus_capilnean
 ---

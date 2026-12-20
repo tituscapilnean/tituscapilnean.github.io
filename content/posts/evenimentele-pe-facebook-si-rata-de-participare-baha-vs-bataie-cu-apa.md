@@ -4,7 +4,7 @@ date: 2011-06-28 06:00:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/evenimentele-pe-facebook-si-rata-de-participare-baha-vs-bataie-cu-apa/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanii", "facebook", "participare"]
 author: titus_capilnean
 ---

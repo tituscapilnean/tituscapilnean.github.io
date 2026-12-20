@@ -4,7 +4,7 @@ date: 2012-01-24 15:57:07 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/01/care-sunt-purtatorii-de-cuvant-credibili-pentru-2012-in-romania/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["2012", "online", "sondaj"]
 author: titus_capilnean
 ---

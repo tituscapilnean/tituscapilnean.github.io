@@ -4,7 +4,7 @@ date: 2010-10-08 15:20:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/lecții-pentru-piața-de-comunicare-din-romania-golden-drum-2010/"
-categories: ["Marketing", "Publicitate"]
+categories: ["Romanian", "Marketing", "Publicitate"]
 tags: ["2010", "concluzii", "golden-drum"]
 author: titus_capilnean
 ---

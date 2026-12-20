@@ -4,7 +4,7 @@ date: 2012-05-07 09:15:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/05/alternativa-la-zelist-un-calculator-de-influenta-din-uk/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bloguri", "romania", "top"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

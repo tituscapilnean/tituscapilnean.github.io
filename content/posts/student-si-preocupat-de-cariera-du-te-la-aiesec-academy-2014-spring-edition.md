@@ -4,7 +4,7 @@ date: 2014-03-26 17:25:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/03/student-si-preocupat-de-cariera-du-te-la-aiesec-academy-2014-spring-edition/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "cariera", "evenimente"]
 author: titus_capilnean
 ---

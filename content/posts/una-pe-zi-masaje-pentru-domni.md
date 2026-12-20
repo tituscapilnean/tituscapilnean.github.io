@@ -3,7 +3,7 @@ title: "Una pe zi – Masaje pentru domni"
 date: 2009-08-10 08:30:50 +0000
 aliases:
   - "/2009/08/una-pe-zi-masaje-pentru-domni/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

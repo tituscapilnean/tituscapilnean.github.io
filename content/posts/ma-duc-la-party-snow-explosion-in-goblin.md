@@ -3,7 +3,7 @@ title: "Ma duc la party Snow Explosion in Goblin"
 date: 2009-11-06 07:25:58 +0000
 aliases:
   - "/2009/11/ma-duc-la-party-snow-explosion-in-goblin/"
-categories: ["Altele de online", "Turism"]
+categories: ["Romanian", "Altele de online", "Turism"]
 tags: ["party", "snow-explosion"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-08-12 11:05:33 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2009/08/una-pe-zi-bere-pentru-aia-care-asteapta/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bere"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-09-15 10:28:32 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/bing-video-search-incepe-cu-un-fail/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bing", "fail", "lansare", "microsoft"]
 author: titus_capilnean
 ---

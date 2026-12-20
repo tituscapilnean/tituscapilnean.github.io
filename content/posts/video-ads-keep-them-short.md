@@ -4,7 +4,7 @@ date: 2013-08-20 09:22:22 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/08/video-ads-keep-them-short/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["video"]
 author: titus_capilnean
 ---

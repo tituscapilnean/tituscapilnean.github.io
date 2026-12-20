@@ -4,7 +4,7 @@ date: 2011-10-14 11:49:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/academia-vodca-si-ardeleanul/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["lansare", "online"]
 author: titus_capilnean
 ---

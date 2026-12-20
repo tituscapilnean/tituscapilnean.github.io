@@ -3,7 +3,7 @@ title: "De pe Aeroport – Snow Explosion"
 date: 2009-10-24 11:05:47 +0000
 aliases:
   - "/2009/10/de-pe-aeroport-snow-explosion/"
-categories: ["Evenimente", "Turism"]
+categories: ["Romanian", "Evenimente", "Turism"]
 tags: ["decembrie", "party", "snow-explosion", "zapada"]
 author: titus_capilnean
 ---

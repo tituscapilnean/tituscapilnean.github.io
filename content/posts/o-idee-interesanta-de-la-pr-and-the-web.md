@@ -4,7 +4,7 @@ date: 2012-04-05 16:04:30 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/04/o-idee-interesanta-de-la-pr-and-the-web/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["strategie", "studiu"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

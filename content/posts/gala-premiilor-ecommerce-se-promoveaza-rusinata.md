@@ -3,7 +3,7 @@ title: "Gala Premiilor eCommerce se promoveaza rusinata"
 date: 2009-09-08 10:51:30 +0000
 aliases:
   - "/2009/09/gala-premiilor-ecommerce-se-promoveaza-rusinata/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["analiza", "promovare", "video"]
 author: titus_capilnean
 ---

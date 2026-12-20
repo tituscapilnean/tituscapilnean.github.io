@@ -2,7 +2,7 @@
 title: "Vineri cu Titus și Zoran – episodul 5"
 date: 2025-08-29 13:00:00 +0300
 lastmod: 2026-03-16 21:17:50 -0700
-categories: [Podcast, Romania]
+categories: [Romanian, Podcast, Romania]
 tags: [geopolitica, romania, conflict, societate, razboi]
 author: titus_capilnean
 ---

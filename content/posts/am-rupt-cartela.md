@@ -3,7 +3,7 @@ title: "Am rupt cartela!"
 date: 2009-11-19 08:56:14 +0000
 aliases:
   - "/2009/11/am-rupt-cartela/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["activism", "new-media", "protest", "social-media"]
 author: titus_capilnean
 ---

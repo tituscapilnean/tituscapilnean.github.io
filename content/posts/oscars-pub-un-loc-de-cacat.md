@@ -4,7 +4,7 @@ date: 2012-02-18 12:16:10 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/oscars-pub-un-loc-de-cacat/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["mizerie", "romania"]
 author: titus_capilnean
 ---

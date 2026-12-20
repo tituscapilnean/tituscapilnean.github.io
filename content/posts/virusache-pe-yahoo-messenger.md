@@ -4,7 +4,7 @@ date: 2010-05-04 10:06:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/virusache-pe-yahoo-messenger/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["virus", "yahoo"]
 author: titus_capilnean
 ---

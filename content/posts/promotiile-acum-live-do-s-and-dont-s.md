@@ -3,7 +3,7 @@ title: "Promotiile Acum – Live – Do-s and Dont-s"
 date: 2009-07-09 10:39:00 +0000
 aliases:
   - "/2009/07/promotiile-acum-live-do-s-and-dont-s/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog", "promotii", "smark"]
 author: titus_capilnean
 ---

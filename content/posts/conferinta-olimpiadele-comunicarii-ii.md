@@ -3,7 +3,7 @@ title: "Conferinta Olimpiadele Comunicarii (II)"
 date: 2009-04-28 19:34:00 +0000
 aliases:
   - "/2009/04/conferinta-olimpiadele-comunicarii-ii/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "live-blog", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

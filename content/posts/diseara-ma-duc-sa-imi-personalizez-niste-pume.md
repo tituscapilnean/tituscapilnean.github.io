@@ -4,7 +4,7 @@ date: 2010-11-17 11:24:04 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/diseara-ma-duc-sa-imi-personalizez-niste-pume/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["campanie", "creativitate", "puma"]
 author: titus_capilnean
 ---

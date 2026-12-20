@@ -3,7 +3,7 @@ title: "Vlog – Red Bull X-Fighters 2009 in Bucuresti"
 date: 2009-07-04 18:27:00 +0000
 aliases:
   - "/2009/07/vlog-red-bull-x-fighters-2009-in-bucuresti/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "distractiv", "international"]
 author: titus_capilnean
 ---

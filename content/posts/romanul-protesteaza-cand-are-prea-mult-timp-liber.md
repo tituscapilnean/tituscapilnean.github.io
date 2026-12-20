@@ -4,7 +4,7 @@ date: 2009-12-02 08:27:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/12/romanul-protesteaza-cand-are-prea-mult-timp-liber/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["facebook", "protest", "revolutie", "twitter"]
 author: titus_capilnean
 ---

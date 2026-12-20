@@ -2,7 +2,7 @@
 title: Why videos go viral?
 date: 2014-05-23 00:00:00 +0000
 lastmod: 2026-03-16 21:17:50 -0700
-categories: ['Digital Events']
+categories: [English, 'Digital Events']
 tags: ['social-media']
 author: Titus
 ---

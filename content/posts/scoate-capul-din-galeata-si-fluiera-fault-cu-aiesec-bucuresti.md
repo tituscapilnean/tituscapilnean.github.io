@@ -3,7 +3,7 @@ title: "Scoate capul din găleată si fluieră fault cu AIESEC Bucuresti!"
 date: 2009-03-23 15:42:00 +0000
 aliases:
   - "/2009/03/scoate-capul-din-galeata-si-fluiera-fault-cu-aiesec-bucuresti/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "bucurestiul-fluiera-fault"]
 author: titus_capilnean
 ---

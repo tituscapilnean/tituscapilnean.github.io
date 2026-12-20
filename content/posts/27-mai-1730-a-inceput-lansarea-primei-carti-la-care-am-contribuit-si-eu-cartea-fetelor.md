@@ -3,7 +3,7 @@ title: "27 mai, 17:30 a inceput lansarea primei carti la care am contribuit si e
 date: 2011-05-27 22:45:44 +0000
 aliases:
   - "/2011/05/27-mai-1730-a-inceput-lansarea-primei-carti-la-care-am-contribuit-si-eu-cartea-fetelor/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["carte", "facebook"]
 author: titus_capilnean
 ---

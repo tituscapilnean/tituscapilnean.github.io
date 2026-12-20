@@ -3,7 +3,7 @@ title: "Una pe zi – Poster caritabil pe loc"
 date: 2009-09-18 18:20:57 +0000
 aliases:
   - "/2009/09/una-pe-zi-poster-caritabil-pe-loc/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["print"]
 author: titus_capilnean
 ---

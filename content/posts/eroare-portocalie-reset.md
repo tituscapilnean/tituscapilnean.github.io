@@ -3,7 +3,7 @@ title: "Eroare portocalie – Reset"
 date: 2009-05-17 18:59:00 +0000
 aliases:
   - "/2009/05/eroare-portocalie-reset/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["comunicare", "orange", "protest"]
 author: titus_capilnean
 ---

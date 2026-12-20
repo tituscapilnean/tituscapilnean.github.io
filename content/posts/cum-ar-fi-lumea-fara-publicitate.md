@@ -4,7 +4,7 @@ date: 2010-12-02 14:00:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/cum-ar-fi-lumea-fara-publicitate/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["concluzii", "leapsa", "pauza-de-publicitate"]
 author: titus_capilnean
 ---

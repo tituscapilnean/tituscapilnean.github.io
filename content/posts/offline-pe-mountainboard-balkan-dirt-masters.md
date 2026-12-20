@@ -4,7 +4,7 @@ date: 2012-06-29 09:26:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/06/offline-pe-mountainboard-balkan-dirt-masters/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["sport"]
 author: titus_capilnean
 ---

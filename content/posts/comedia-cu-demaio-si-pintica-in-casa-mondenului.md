@@ -4,7 +4,7 @@ date: 2010-01-28 07:14:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/comedia-cu-demaio-si-pintica-in-casa-mondenului/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

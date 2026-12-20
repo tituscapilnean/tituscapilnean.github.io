@@ -4,7 +4,7 @@ date: 2010-03-01 07:00:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/leapsa-joca-de-a-principiile/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["leapsa", "persoanl"]
 author: titus_capilnean
 ---

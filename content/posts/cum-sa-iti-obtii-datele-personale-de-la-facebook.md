@@ -4,7 +4,7 @@ date: 2011-09-29 11:20:04 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/09/cum-sa-iti-obtii-datele-personale-de-la-facebook/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["facebook", "online"]
 author: titus_capilnean
 ---

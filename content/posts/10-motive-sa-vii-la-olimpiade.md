@@ -3,7 +3,7 @@ title: "10 motive sa vii la Olimpiade"
 date: 2009-04-08 20:54:00 +0000
 aliases:
   - "/2009/04/10-motive-sa-vii-la-olimpiade/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "leapsa", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

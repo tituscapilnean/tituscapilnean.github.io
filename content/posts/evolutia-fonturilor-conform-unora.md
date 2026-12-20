@@ -4,7 +4,7 @@ date: 2010-02-08 16:56:07 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/evolutia-fonturilor-conform-unora/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["poveste"]
 author: titus_capilnean
 ---

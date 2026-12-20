@@ -4,7 +4,7 @@ date: 2010-12-23 07:37:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/prima-lecție-pe-care-trebuie-sa-o-invețe-oamenii-din-ong-uri-followup-ul/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["ong", "sfaturi"]
 author: titus_capilnean
 ---

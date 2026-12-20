@@ -4,7 +4,7 @@ date: 2011-08-09 14:02:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/de-ce-campania-raiffeisen-cu-bloggeri-va-avea-impact-limitat/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["bloggeri", "campanie", "feedback", "idei", "ong"]
 author: titus_capilnean
 ---

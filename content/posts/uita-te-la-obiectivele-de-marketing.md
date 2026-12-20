@@ -3,7 +3,7 @@ title: "Uită-te, băă, la obiectivele de marketing, băă…"
 date: 2010-11-08 14:09:28 +0000
 aliases:
   - "/2010/11/uita-te-la-obiectivele-de-marketing/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["fals", "online", "scandal", "trafic"]
 author: titus_capilnean
 ---

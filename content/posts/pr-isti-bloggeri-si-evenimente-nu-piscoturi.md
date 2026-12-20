@@ -4,7 +4,7 @@ date: 2012-09-20 13:12:10 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/09/pr-isti-bloggeri-si-evenimente-nu-piscoturi/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bloggeri", "evenimente", "pr"]
 author: titus_capilnean
 ---

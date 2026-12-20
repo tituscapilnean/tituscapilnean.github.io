@@ -3,7 +3,7 @@ title: "Ce faci atunci cand te lovesti de incompetenta si prostie"
 date: 2011-10-21 10:45:45 +0000
 aliases:
   - "/2011/10/ce-faci-atunci-cand-te-lovesti-de-incompetenta-si-prostie/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["probleme"]
 author: titus_capilnean
 ---

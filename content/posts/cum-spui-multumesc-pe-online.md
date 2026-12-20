@@ -3,7 +3,7 @@ title: "Cum spui multumesc pe online"
 date: 2009-09-28 07:40:00 +0000
 aliases:
   - "/2009/09/cum-spui-multumesc-pe-online/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["cum-sa-faci"]
 author: titus_capilnean
 ---

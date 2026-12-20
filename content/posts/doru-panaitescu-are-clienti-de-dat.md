@@ -4,7 +4,7 @@ date: 2011-03-30 08:20:22 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/03/doru-panaitescu-are-clienti-de-dat/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["agentii", "campanii", "oportunitate"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-05-19 22:21:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/un-mars-si-multe-idei-pentru-o-capitala-curata-si-civilizata-bucurestiul-fluiera-fault/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["aiesec", "bucuresti", "bucurestiul-fluiera-fault", "eco", "vox-populi"]
 author: titus_capilnean
 ---

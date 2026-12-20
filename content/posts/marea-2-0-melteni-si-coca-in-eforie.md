@@ -4,7 +4,7 @@ date: 2009-07-30 18:54:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/marea-2-0-melteni-si-coca-in-eforie/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["distractiv", "job", "mare", "online"]
 author: titus_capilnean
 ---

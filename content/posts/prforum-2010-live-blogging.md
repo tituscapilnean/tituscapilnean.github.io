@@ -4,7 +4,7 @@ date: 2010-03-23 07:25:04 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/prforum-2010-live-blogging/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog"]
 author: titus_capilnean
 ---

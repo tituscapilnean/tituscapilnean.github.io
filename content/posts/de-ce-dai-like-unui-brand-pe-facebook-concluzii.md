@@ -4,7 +4,7 @@ date: 2011-01-04 08:00:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/de-ce-dai-like-unui-brand-pe-facebook-concluzii/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concluzii", "facebook", "sondaj", "studiu"]
 author: titus_capilnean
 ---

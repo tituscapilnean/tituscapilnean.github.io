@@ -4,7 +4,7 @@ date: 2009-11-24 21:48:37 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/11/invitatii-google-wave/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["google", "google-wave", "gratis", "invitatii", "social-media"]
 author: titus_capilnean
 ---

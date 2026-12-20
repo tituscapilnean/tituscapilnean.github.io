@@ -4,7 +4,7 @@ date: 2010-06-14 21:55:24 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/fereastra-de-creativitateproductivitate/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["creativitate"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-10-19 12:13:29 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/reclame-expandabile-pe-facebook-da-sau-nu/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["facebook", "online"]
 author: titus_capilnean
 ---

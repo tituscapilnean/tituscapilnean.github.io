@@ -3,7 +3,7 @@ title: "Moartea unei vedete pe Social Media și Online – Michael Jackson"
 date: 2009-06-26 02:46:00 +0000
 aliases:
   - "/2009/06/moartea-unei-vedete-pe-social-media-și-online-michael-jackson/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["social-media", "viral"]
 author: titus_capilnean
 ---

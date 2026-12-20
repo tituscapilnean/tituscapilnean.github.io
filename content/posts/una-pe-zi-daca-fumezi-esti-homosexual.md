@@ -3,7 +3,7 @@ title: "Una pe zi – Daca fumezi, esti homosexual"
 date: 2009-10-06 13:45:30 +0000
 aliases:
   - "/2009/10/una-pe-zi-daca-fumezi-esti-homosexual/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["tigari"]
 author: titus_capilnean
 ---

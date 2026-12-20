@@ -4,7 +4,7 @@ date: 2010-12-02 08:00:32 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/12/cum-sa-faci-campanii-bune-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanii", "cum-sa-faci", "facebook", "ghiduri"]
 author: titus_capilnean
 ---

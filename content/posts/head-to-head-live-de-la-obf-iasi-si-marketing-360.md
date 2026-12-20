@@ -3,7 +3,7 @@ title: "Head to head – Live de la OBF Iasi si Marketing 360"
 date: 2010-06-15 08:43:30 +0000
 aliases:
   - "/2010/06/head-to-head-live-de-la-obf-iasi-si-marketing-360/"
-categories: ["Evenimente", "Marketing", "Social Media"]
+categories: ["Romanian", "Evenimente", "Marketing", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

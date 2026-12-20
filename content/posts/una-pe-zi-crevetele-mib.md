@@ -3,7 +3,7 @@ title: "Una pe zi – Crevetele MIB"
 date: 2009-10-21 08:27:06 +0000
 aliases:
   - "/2009/10/una-pe-zi-crevetele-mib/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

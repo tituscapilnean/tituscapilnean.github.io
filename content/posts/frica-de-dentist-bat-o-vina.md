@@ -4,7 +4,7 @@ date: 2011-07-20 11:56:37 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/frica-de-dentist-bat-o-vina/"
-categories: ["Altele de online", "Publicitate"]
+categories: ["Romanian", "Altele de online", "Publicitate"]
 tags: ["bloggeri", "dentestet", "dentist"]
 author: titus_capilnean
 ---

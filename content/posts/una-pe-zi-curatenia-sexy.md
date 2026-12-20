@@ -3,7 +3,7 @@ title: "Una pe zi – Curatenia sexy"
 date: 2009-12-04 14:24:22 +0000
 aliases:
   - "/2009/12/una-pe-zi-curatenia-sexy/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["sexy"]
 author: titus_capilnean
 ---

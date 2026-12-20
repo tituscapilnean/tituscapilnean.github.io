@@ -4,7 +4,7 @@ date: 2013-03-18 08:46:04 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/participa-la-balul-albastru-2013/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2013", "eveniment"]
 author: titus_capilnean
 ---

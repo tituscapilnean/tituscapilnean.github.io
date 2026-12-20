@@ -4,7 +4,7 @@ date: 2014-01-15 15:30:29 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/01/boston-consulting-group-cum-vinde-brand-advocacy-ul/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["branding", "campanii"]
 author: titus_capilnean
 ---

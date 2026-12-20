@@ -4,7 +4,7 @@ date: 2013-12-03 13:15:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/12/festivalul-brazilor-de-craciun-2013-brazi-pentru-educatie-fbc2013/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["anunt"]
 author: titus_capilnean
 ---

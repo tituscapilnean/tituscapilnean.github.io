@@ -3,7 +3,7 @@ title: "N-am văzut mai nimic – inRead videos"
 date: 2013-07-01 08:47:06 +0000
 aliases:
   - "/2013/07/n-am-vazut-mai-nimic-inread-videos/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: []
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

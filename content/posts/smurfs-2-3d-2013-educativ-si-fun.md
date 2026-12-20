@@ -4,7 +4,7 @@ date: 2013-08-22 08:22:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/08/smurfs-2-3d-2013-educativ-si-fun/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film"]
 author: titus_capilnean
 ---

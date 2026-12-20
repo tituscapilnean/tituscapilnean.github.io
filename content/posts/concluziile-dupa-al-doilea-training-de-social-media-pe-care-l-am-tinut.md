@@ -3,7 +3,7 @@ title: "Concluziile dupa al doilea training de social media pe care l-am tinut"
 date: 2010-12-13 12:38:30 +0000
 aliases:
   - "/2010/12/concluziile-dupa-al-doilea-training-de-social-media-pe-care-l-am-tinut/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concluzii", "ong", "social-media", "training"]
 author: titus_capilnean
 ---

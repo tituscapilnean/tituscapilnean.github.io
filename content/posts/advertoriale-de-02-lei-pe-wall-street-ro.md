@@ -4,7 +4,7 @@ date: 2013-01-15 07:00:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/advertoriale-de-02-lei-pe-wall-street-ro/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["mizerie"]
 author: titus_capilnean
 ---

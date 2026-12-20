@@ -4,7 +4,7 @@ date: 2009-05-19 17:23:00 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2009/05/olimpiadele-comunicarii-2009-ziua-2-–-pitchurile-publice/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "live-blog", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

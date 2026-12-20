@@ -3,7 +3,7 @@ title: "5 Plugin-uri de Wordpress necesare pentru blogul tau"
 date: 2009-08-01 12:00:00 +0000
 aliases:
   - "/2009/08/5-plugin-uri-de-wordpress-necesare-pentru-blogul-tau/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

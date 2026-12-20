@@ -3,7 +3,7 @@ title: "Vinerea cartierul ma inspira"
 date: 2010-05-31 10:11:25 +0000
 aliases:
   - "/2010/05/vinerea-cartierul-ma-inspira/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["offline", "poveste"]
 author: titus_capilnean
 ---

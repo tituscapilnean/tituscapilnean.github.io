@@ -3,7 +3,7 @@ title: "Un print slab de tot – mama UE"
 date: 2009-04-24 17:57:00 +0000
 aliases:
   - "/2009/04/un-print-slab-de-tot-mama-ue/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["design", "guvern"]
 author: titus_capilnean
 ---

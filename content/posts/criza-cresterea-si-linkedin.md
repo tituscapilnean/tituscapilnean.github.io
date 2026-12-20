@@ -3,7 +3,7 @@ title: "Criza, cresterea si Linkedin"
 date: 2009-10-14 18:00:19 +0000
 aliases:
   - "/2009/10/criza-cresterea-si-linkedin/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["crestere", "linkedin", "social-media", "stire"]
 author: titus_capilnean
 ---

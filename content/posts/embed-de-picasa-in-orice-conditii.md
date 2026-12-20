@@ -3,7 +3,7 @@ title: "Embed pentru orice album de Picasa"
 date: 2010-02-01 08:39:03 +0000
 aliases:
   - "/2010/02/embed-de-picasa-in-orice-conditii/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["cum-sa-faci", "google"]
 author: titus_capilnean
 ---

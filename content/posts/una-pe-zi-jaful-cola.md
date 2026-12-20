@@ -3,7 +3,7 @@ title: "Una pe zi – Jaful Cola"
 date: 2009-12-01 17:46:15 +0000
 aliases:
   - "/2009/12/una-pe-zi-jaful-cola/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["coca-cola"]
 author: titus_capilnean
 ---

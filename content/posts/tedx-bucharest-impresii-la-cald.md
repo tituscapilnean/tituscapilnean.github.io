@@ -3,7 +3,7 @@ title: "TEDx Bucharest – impresii la cald"
 date: 2009-10-16 14:05:37 +0000
 aliases:
   - "/2009/10/tedx-bucharest-impresii-la-cald/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

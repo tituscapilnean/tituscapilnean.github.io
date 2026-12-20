@@ -4,7 +4,7 @@ date: 2013-09-25 16:48:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/09/pe-1-octombrie-iab-forum-aduce-un-1-mai-toamna/"
-categories: ["Evenimente", "Online Training"]
+categories: ["Romanian", "Evenimente", "Online Training"]
 tags: ["iab", "online", "trenduri"]
 author: titus_capilnean
 ---

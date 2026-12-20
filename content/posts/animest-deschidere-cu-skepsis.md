@@ -3,7 +3,7 @@ title: "Animest – deschidere cu skepsis"
 date: 2009-10-04 15:11:31 +0000
 aliases:
   - "/2009/10/animest-deschidere-cu-skepsis/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2009", "animest", "bucuresti"]
 author: titus_capilnean
 ---

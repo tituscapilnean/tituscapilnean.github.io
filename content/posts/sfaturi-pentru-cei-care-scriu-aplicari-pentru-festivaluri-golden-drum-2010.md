@@ -4,7 +4,7 @@ date: 2010-10-08 07:00:57 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/sfaturi-pentru-cei-care-scriu-aplicari-pentru-festivaluri-golden-drum-2010/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2010", "ghid", "golden-drum"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-07-08 14:36:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/una-pe-zi-ghici-ciuperca-ce-i/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["print"]
 author: titus_capilnean
 ---

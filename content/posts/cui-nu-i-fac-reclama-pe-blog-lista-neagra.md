@@ -4,7 +4,7 @@ date: 2011-01-27 14:30:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/cui-nu-i-fac-reclama-pe-blog-lista-neagra/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["leapsa"]
 author: titus_capilnean
 ---

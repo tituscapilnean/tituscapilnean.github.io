@@ -3,7 +3,7 @@ title: "Una pe zi – Office 2010"
 date: 2009-07-09 21:12:00 +0000
 aliases:
   - "/2009/07/una-pe-zi-pauza-de-reclame-4/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["microsoft"]
 author: titus_capilnean
 ---

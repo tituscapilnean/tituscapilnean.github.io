@@ -4,7 +4,7 @@ date: 2010-01-30 17:49:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/anii-90-pe-facebook-grupul-nostalgicilor/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "personal"]
 author: titus_capilnean
 ---

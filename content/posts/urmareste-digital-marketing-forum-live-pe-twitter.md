@@ -4,7 +4,7 @@ date: 2010-02-24 08:55:50 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/02/urmareste-digital-marketing-forum-live-pe-twitter/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["digital-forum", "twitter"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-09-24 09:00:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/asa-nu-un-newsletter-care-se-vrea-amuzant/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["fail"]
 author: titus_capilnean
 ---

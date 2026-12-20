@@ -4,7 +4,7 @@ date: 2013-08-01 09:38:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/08/becks-degeaba-ai-qr-code-daca-nu-merge-site-ul/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["fail", "qr-code"]
 author: titus_capilnean
 ---

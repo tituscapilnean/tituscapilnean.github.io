@@ -3,7 +3,7 @@ title: "Rog colegii de PR sa completeze si sa dezbata cei 5 C"
 date: 2011-05-18 20:07:32 +0000
 aliases:
   - "/2011/05/rog-colegii-de-pr-sa-ma-completeze-despre-cei-5-c/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["creativitate", "online"]
 author: titus_capilnean
 ---

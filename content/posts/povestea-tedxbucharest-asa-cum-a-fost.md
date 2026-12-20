@@ -4,7 +4,7 @@ date: 2009-10-19 19:57:38 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/10/povestea-tedxbucharest-asa-cum-a-fost/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

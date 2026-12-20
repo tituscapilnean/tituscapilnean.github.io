@@ -3,7 +3,7 @@ title: "Ai o zi buna?"
 date: 2010-02-02 12:53:47 +0000
 aliases:
   - "/2010/02/ai-o-zi-buna/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

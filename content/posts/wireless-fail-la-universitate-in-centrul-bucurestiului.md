@@ -4,7 +4,7 @@ date: 2010-07-08 08:29:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/wireless-fail-la-universitate-in-centrul-bucurestiului/"
-categories: ["Altele de online", "Cu telefonul"]
+categories: ["Romanian", "Altele de online", "Cu telefonul"]
 tags: ["bucuresti"]
 author: titus_capilnean
 ---

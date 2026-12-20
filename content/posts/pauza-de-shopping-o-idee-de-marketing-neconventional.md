@@ -4,7 +4,7 @@ date: 2011-04-12 12:39:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/04/pauza-de-shopping-o-idee-de-marketing-neconventional/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["metrou", "social-media"]
 author: titus_capilnean
 ---

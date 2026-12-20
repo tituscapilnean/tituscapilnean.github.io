@@ -3,7 +3,7 @@ title: "Pauză până pe 20 August"
 date: 2012-08-07 08:15:39 +0000
 aliases:
   - "/2012/08/pauza-pana-pe-20-august/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

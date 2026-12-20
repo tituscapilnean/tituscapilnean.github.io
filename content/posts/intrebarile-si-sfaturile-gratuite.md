@@ -4,7 +4,7 @@ date: 2012-11-29 07:24:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/11/intrebarile-si-sfaturile-gratuite/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["intrebari", "online", "sfaturi"]
 author: titus_capilnean
 ---

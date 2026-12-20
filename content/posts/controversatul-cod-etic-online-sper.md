@@ -3,7 +3,7 @@ title: "Controversatul cod etic online – SPER"
 date: 2009-07-09 02:00:00 +0000
 aliases:
   - "/2009/07/controversatul-cod-etic-online-sper/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

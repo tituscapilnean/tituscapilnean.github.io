@@ -3,7 +3,7 @@ title: "Asa arata si vecinii mei cand dau muzica tare"
 date: 2010-02-23 14:38:24 +0000
 aliases:
   - "/2010/02/asa-arata-si-vecinii-mei-cand-dau-muzica-tare/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["festival", "muzica"]
 author: titus_capilnean
 ---

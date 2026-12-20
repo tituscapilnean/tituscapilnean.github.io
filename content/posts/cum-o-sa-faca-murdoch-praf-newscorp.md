@@ -4,7 +4,7 @@ date: 2009-11-24 06:47:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/cum-o-sa-faca-murdoch-praf-newscorp/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bing", "continut", "google"]
 author: titus_capilnean
 ---

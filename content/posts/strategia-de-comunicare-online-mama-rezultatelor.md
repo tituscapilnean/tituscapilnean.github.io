@@ -4,7 +4,7 @@ date: 2011-06-16 08:40:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/strategia-de-comunicare-online-mama-rezultatelor/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["comunicare", "online", "sfaturi", "strategie"]
 author: titus_capilnean
 ---

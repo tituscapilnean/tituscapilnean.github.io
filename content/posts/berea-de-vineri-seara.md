@@ -4,7 +4,7 @@ date: 2010-09-20 15:04:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/berea-de-vineri-seara/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bere", "offline"]
 author: titus_capilnean
 ---

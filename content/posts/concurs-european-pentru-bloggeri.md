@@ -3,7 +3,7 @@ title: "Concurs european pentru bloggeri"
 date: 2010-02-24 16:51:46 +0000
 aliases:
   - "/2010/02/concurs-european-pentru-bloggeri/"
-categories: ["Uniunea Europeana"]
+categories: ["Romanian", "Uniunea Europeana"]
 tags: ["bloggeri", "concurs"]
 author: titus_capilnean
 ---

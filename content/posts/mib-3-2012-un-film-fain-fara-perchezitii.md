@@ -4,7 +4,7 @@ date: 2012-05-24 12:56:27 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/05/mib-3-2012-un-film-fain-fara-perchezitii/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["cinema", "film", "imax"]
 author: titus_capilnean
 ---

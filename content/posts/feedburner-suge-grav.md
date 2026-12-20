@@ -3,7 +3,7 @@ title: "Feedburner suge grav – updated"
 date: 2009-08-31 19:15:13 +0000
 aliases:
   - "/2009/08/feedburner-suge-grav/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["crestere"]
 author: titus_capilnean
 ---

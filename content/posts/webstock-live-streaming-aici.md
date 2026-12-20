@@ -4,7 +4,7 @@ date: 2009-09-18 04:02:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/webstock-live-streaming-aici/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2009", "webstock"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

@@ -4,7 +4,7 @@ date: 2011-01-04 14:31:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/facebook-valoreaza-de-ieri-50-miliarde-de-dolari/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "investitii"]
 author: titus_capilnean
 ---

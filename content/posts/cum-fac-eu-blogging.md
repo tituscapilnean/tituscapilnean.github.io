@@ -3,7 +3,7 @@ title: "Cum fac eu blogging"
 date: 2010-12-03 12:02:46 +0000
 aliases:
   - "/2010/12/cum-fac-eu-blogging/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blogging", "cum-sa-faci", "personal"]
 author: titus_capilnean
 ---

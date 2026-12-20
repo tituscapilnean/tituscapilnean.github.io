@@ -4,7 +4,7 @@ date: 2009-08-10 05:42:30 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/optimizare-internet-pe-mobil/"
-categories: ["Cu telefonul", "Social Media"]
+categories: ["Romanian", "Cu telefonul", "Social Media"]
 tags: ["anunt", "mobil", "online"]
 author: titus_capilnean
 ---

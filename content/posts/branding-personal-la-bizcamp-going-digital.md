@@ -4,7 +4,7 @@ date: 2011-05-10 08:34:50 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/05/branding-personal-la-bizcamp-going-digital/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["branding", "comunicare", "online", "training"]
 author: titus_capilnean
 ---

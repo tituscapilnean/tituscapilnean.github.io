@@ -4,7 +4,7 @@ date: 2010-03-09 22:39:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/expozitie-foto-vineri-my-hat-story/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["expozitie", "promovare"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

@@ -4,7 +4,7 @@ date: 2012-10-18 06:15:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/asterix-si-obelix-in-slujba-majestatii-sale-2012-film-facut-de-francezi-ca-sa-faca-misto-de-englezi/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["2012", "cinema", "film", "romania"]
 author: titus_capilnean
 ---

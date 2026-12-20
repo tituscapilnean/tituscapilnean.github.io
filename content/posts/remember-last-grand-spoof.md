@@ -3,7 +3,7 @@ title: "Remember first Grand Spoof"
 date: 2010-07-26 14:33:30 +0000
 aliases:
   - "/2010/07/remember-last-grand-spoof/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["adfel"]
 author: titus_capilnean
 ---

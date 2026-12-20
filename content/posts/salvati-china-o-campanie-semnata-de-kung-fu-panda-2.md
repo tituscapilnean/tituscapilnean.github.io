@@ -4,7 +4,7 @@ date: 2011-06-02 17:50:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/salvati-china-o-campanie-semnata-de-kung-fu-panda-2/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film", "imax", "invitatie", "samsung"]
 author: titus_capilnean
 ---

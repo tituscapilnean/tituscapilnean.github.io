@@ -4,7 +4,7 @@ date: 2009-11-02 23:26:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/facebook-a-depasit-400-000-de-utilizatori-romani/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["2009", "facebook", "romania", "statistici"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-01-16 08:32:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/citire-rapida-esentiala-pentru-web-2-0/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["2013", "digital", "online"]
 author: titus_capilnean
 ---

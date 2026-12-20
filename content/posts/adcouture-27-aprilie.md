@@ -3,7 +3,7 @@ title: "AdCouture – 27 Aprilie"
 date: 2009-04-27 22:10:00 +0000
 aliases:
   - "/2009/04/adcouture-27-aprilie/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "emisiune", "live-blog"]
 author: titus_capilnean
 ---

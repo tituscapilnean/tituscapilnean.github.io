@@ -4,7 +4,7 @@ date: 2010-09-15 08:35:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/cine-vorbeste-pregatiri-de-webstock-2010/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["vorbitori"]
 author: titus_capilnean
 ---

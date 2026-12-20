@@ -4,7 +4,7 @@ date: 2010-03-10 15:53:46 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/03/strategia-bing-in-uk-sperie-utilizatorul-de-google/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bing"]
 author: titus_capilnean
 ---

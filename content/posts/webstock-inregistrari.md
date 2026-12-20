@@ -4,7 +4,7 @@ date: 2009-10-09 08:05:02 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/webstock-inregistrari/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["filmari", "webstock", "webstock-2009"]
 author: titus_capilnean
 ---

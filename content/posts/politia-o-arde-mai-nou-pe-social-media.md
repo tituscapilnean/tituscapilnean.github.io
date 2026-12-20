@@ -3,7 +3,7 @@ title: "Politia o arde mai nou pe social media"
 date: 2009-10-11 11:32:11 +0000
 aliases:
   - "/2009/10/politia-o-arde-mai-nou-pe-social-media/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["comunicare", "facebook", "politia", "social-media", "twitter"]
 author: titus_capilnean
 ---

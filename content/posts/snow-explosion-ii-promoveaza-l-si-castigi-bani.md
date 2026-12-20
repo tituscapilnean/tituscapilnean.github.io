@@ -4,7 +4,7 @@ date: 2010-01-24 22:05:12 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/01/snow-explosion-ii-promoveaza-l-si-castigi-bani/"
-categories: ["Marketing", "Turism"]
+categories: ["Romanian", "Marketing", "Turism"]
 tags: ["afiliat", "snow-explosion"]
 author: titus_capilnean
 ---

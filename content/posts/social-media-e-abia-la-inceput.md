@@ -3,7 +3,7 @@ title: "Social media e abia la inceput"
 date: 2010-02-24 12:27:57 +0000
 aliases:
   - "/2010/02/social-media-e-abia-la-inceput/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "piata", "statistici", "twitter", "youtube"]
 author: titus_capilnean
 ---

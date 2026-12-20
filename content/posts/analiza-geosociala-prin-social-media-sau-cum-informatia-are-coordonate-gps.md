@@ -4,7 +4,7 @@ date: 2013-08-12 13:15:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/08/analiza-geosociala-prin-social-media-sau-cum-informatia-are-coordonate-gps/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["statistica", "viitor"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

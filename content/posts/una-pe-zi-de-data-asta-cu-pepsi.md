@@ -3,7 +3,7 @@ title: "Una pe zi – De data asta cu Pepsi"
 date: 2009-12-02 15:16:20 +0000
 aliases:
   - "/2009/12/una-pe-zi-de-data-asta-cu-pepsi/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["sex"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Colibri sau Emu"
 date: 2009-09-07 20:13:07 +0000
 aliases:
   - "/2009/09/colibri-sau-emu/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

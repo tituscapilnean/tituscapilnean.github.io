@@ -3,7 +3,7 @@ title: "1 miliard plus tu – de la Mozilla"
 date: 2009-08-14 07:05:44 +0000
 aliases:
   - "/2009/08/1-miliard-plus-tu-de-la-mozilla/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["anunt", "firefox", "online", "stire"]
 author: titus_capilnean
 ---

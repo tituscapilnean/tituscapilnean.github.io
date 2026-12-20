@@ -4,7 +4,7 @@ date: 2010-10-09 07:00:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/x3-studios-caștiga-argintul-la-offdrum-portoroz-piran-genius-loci-2010/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2010", "golden-drum"]
 author: titus_capilnean
 ---

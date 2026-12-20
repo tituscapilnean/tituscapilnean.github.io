@@ -4,7 +4,7 @@ date: 2012-04-10 16:08:53 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/04/cum-sa-convertesti-un-profil-de-facebook-in-pagina-de-business/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["facebook", "vox-populi"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Primul Social Media Meetup – la van Gogh cafe"
 date: 2010-04-21 08:42:07 +0000
 aliases:
   - "/2010/04/primul-social-media-meetup-la-van-gogh-cafe/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["social-media"]
 author: titus_capilnean
 ---

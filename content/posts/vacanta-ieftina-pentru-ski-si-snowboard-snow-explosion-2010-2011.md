@@ -4,7 +4,7 @@ date: 2010-11-02 07:00:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/vacanta-ieftina-pentru-ski-si-snowboard-snow-explosion-2010-2011/"
-categories: ["Evenimente", "Turism"]
+categories: ["Romanian", "Evenimente", "Turism"]
 tags: ["ski", "snow-explosion", "snowboard", "zapada"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Sa piratam, deci"
 date: 2009-09-13 07:39:56 +0000
 aliases:
   - "/2009/09/sa-piratam-deci/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["arhi", "campanie", "video"]
 author: titus_capilnean
 ---

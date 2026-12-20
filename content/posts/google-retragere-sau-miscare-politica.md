@@ -4,7 +4,7 @@ date: 2010-01-13 09:14:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/google-retragere-sau-miscare-politica/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["china", "google"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Pe cine trimiti in Parlamentul European"
 date: 2009-06-01 09:22:00 +0000
 aliases:
   - "/2009/06/pe-cine-trimiti-in-parlamentul-european/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["alegeri", "distractiv", "politica"]
 author: titus_capilnean
 ---

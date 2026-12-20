@@ -4,7 +4,7 @@ date: 2010-11-02 12:11:18 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/viral-chirila-vs-stanca-sau-invers/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["altele-de-online", "muzica", "online"]
 author: titus_capilnean
 ---

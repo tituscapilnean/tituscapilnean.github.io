@@ -4,7 +4,7 @@ date: 2012-09-21 12:10:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/09/fapte-bune-maine-in-vitantis/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

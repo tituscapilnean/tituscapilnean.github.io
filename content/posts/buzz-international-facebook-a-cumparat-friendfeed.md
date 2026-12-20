@@ -4,7 +4,7 @@ date: 2009-08-10 20:38:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/buzz-international-facebook-a-cumparat-friendfeed/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "anunt", "buzz", "facebook"]
 author: titus_capilnean
 ---

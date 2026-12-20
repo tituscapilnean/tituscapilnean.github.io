@@ -4,7 +4,7 @@ date: 2010-10-28 07:41:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/despre-un-nenorocit-ambitios-si-motivat-the-social-network/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["facebook", "film"]
 author: titus_capilnean
 ---

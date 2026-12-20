@@ -4,7 +4,7 @@ date: 2010-11-10 07:55:02 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/ronewmedia-5-0-ziua-2-remote/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["ronewmedia"]
 author: titus_capilnean
 ---

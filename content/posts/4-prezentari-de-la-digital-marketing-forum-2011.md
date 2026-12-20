@@ -3,7 +3,7 @@ title: "3 prezentari de la Digital Marketing Forum 2011"
 date: 2011-02-25 09:01:02 +0000
 aliases:
   - "/2011/02/4-prezentari-de-la-digital-marketing-forum-2011/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "digital-forum"]
 author: titus_capilnean
 ---

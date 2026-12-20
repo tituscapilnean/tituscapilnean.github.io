@@ -4,7 +4,7 @@ date: 2010-12-18 13:24:53 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/ghid-personal-de-social-media-pentru-2011/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blogging", "facebook", "ghiduri", "linkedin", "twitter"]
 author: titus_capilnean
 ---

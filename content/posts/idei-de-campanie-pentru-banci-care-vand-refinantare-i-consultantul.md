@@ -4,7 +4,7 @@ date: 2011-06-15 15:12:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/idei-de-campanie-pentru-banci-care-vand-refinantare-i-consultantul/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "idei", "online", "refinantare", "sfaturi", "web-2.0"]
 author: titus_capilnean
 ---

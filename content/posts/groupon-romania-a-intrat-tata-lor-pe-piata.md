@@ -4,7 +4,7 @@ date: 2010-12-07 08:37:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/groupon-romania-a-intrat-tata-lor-pe-piata/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["groupon"]
 author: titus_capilnean
 ---

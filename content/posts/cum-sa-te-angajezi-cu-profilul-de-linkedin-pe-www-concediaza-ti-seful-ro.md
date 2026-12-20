@@ -4,7 +4,7 @@ date: 2011-01-12 07:50:20 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2011/01/cum-sa-te-angajezi-cu-profilul-de-linkedin-pe-www-concediaza-ti-seful-ro/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["angajare", "linkedin", "vox-populi"]
 author: titus_capilnean
 ---

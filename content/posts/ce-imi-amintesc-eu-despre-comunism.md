@@ -4,7 +4,7 @@ date: 2013-09-03 09:32:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/09/ce-imi-amintesc-eu-despre-comunism/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: []
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Tineri carturari"
 date: 2009-05-11 19:40:00 +0000
 aliases:
   - "/2009/05/tineri-carturari/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["studiu"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

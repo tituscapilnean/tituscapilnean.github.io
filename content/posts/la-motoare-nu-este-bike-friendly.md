@@ -4,7 +4,7 @@ date: 2009-08-19 06:59:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/la-motoare-nu-este-bike-friendly/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bucuresti", "cu-bicicleta", "distractiv", "intamplari", "sport"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-11-17 11:38:22 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/romanii-sunt-destepti-au-talent-dar-nu-masoara/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["campanie", "romania"]
 author: titus_capilnean
 ---

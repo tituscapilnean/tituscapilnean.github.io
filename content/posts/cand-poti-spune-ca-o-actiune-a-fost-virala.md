@@ -4,7 +4,7 @@ date: 2010-03-19 08:49:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/cand-poti-spune-ca-o-actiune-a-fost-virala/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "viral", "youtube"]
 author: titus_capilnean
 ---

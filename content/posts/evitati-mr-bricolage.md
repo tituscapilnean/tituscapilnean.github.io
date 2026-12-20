@@ -4,7 +4,7 @@ date: 2012-12-19 05:56:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/12/evitati-mr-bricolage/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["asa-nu", "recomandare"]
 author: titus_capilnean
 ---

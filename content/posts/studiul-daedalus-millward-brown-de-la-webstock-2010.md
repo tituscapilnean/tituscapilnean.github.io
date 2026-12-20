@@ -4,7 +4,7 @@ date: 2010-09-22 12:27:07 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/09/studiul-daedalus-millward-brown-de-la-webstock-2010/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["statistici", "studiu"]
 author: titus_capilnean
 ---

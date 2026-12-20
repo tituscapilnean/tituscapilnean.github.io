@@ -3,7 +3,7 @@ title: "Una pe zi – Recrutare online – episodul 1/5"
 date: 2009-08-31 13:06:05 +0000
 aliases:
   - "/2009/08/una-pe-zi-recrutare-online-episodul-15/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["durex"]
 author: titus_capilnean
 ---

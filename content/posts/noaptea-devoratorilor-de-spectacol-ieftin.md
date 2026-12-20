@@ -4,7 +4,7 @@ date: 2009-10-10 14:20:41 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/noaptea-devoratorilor-de-spectacol-ieftin/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["noaptea-devoratorilor-de-publicitate", "vama"]
 author: titus_capilnean
 ---

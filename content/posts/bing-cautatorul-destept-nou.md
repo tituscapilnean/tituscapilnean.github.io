@@ -3,7 +3,7 @@ title: "Bing – Cautatorul destept – Nou"
 date: 2009-06-05 05:14:00 +0000
 aliases:
   - "/2009/06/bing-cautatorul-destept-nou/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["microsoft", "search-engine"]
 author: titus_capilnean
 ---

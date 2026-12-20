@@ -4,7 +4,7 @@ date: 2012-10-11 10:47:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/heineken007-unboxing-pe-instagram/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["campanie", "heineken"]
 author: titus_capilnean
 ---

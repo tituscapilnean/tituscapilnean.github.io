@@ -3,7 +3,7 @@ title: "Balaurul poate fi imblanzit in mai putin de 5 minute"
 date: 2009-11-09 15:04:13 +0000
 aliases:
   - "/2009/11/balaurul-poate-fi-imblanzit-in-mai-putin-de-5-minute/"
-categories: ["Publicitate", "Social Media"]
+categories: ["Romanian", "Publicitate", "Social Media"]
 tags: ["concurs", "joburi", "online", "social-media"]
 author: titus_capilnean
 ---

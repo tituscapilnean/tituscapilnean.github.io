@@ -3,7 +3,7 @@ title: "Superbowl – Cele mai bune 5 si cele mai praf 5 reclame"
 date: 2010-02-09 08:04:18 +0000
 aliases:
   - "/2010/02/superbowl-cele-mai-bune-5-si-cele-mai-praf-5-reclame/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2010", "ads", "superbowl"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-07-08 08:05:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/cum-ma-pregatesc-de-plecarea-in-vacanta/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["city-break", "idei", "paravion", "sfaturi", "vacanta"]
 author: titus_capilnean
 ---

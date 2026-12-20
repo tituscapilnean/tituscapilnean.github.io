@@ -3,7 +3,7 @@ title: "IAA Young Professionals"
 date: 2009-05-12 08:29:00 +0000
 aliases:
   - "/2009/05/iaa-young-professionals/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["comunicare", "organizatie", "recrutare"]
 author: titus_capilnean
 ---

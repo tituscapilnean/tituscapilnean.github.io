@@ -4,7 +4,7 @@ date: 2012-02-28 14:01:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/re-zambeste-campania-faina-a-dentestet/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["dentestet", "fapta-buna"]
 author: titus_capilnean
 ---

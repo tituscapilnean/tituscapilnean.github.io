@@ -3,7 +3,7 @@ title: "Online Meetup la Orange Concept Store"
 date: 2009-09-01 07:49:52 +0000
 aliases:
   - "/2009/09/online-meetup-la-orange-concept-store/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["online-meetup", "orange-concept-store", "prezentare", "social-media"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "2 ore de consultanta la Impact Marketing School – 14 Aprilie"
 date: 2011-04-13 07:52:39 +0000
 aliases:
   - "/2011/04/2-ore-de-consultanta-la-impact-marketing-school-14-aprilie/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "ong", "training", "vorbitor"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2012-02-24 09:39:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/o-fapta-buna-un-zambet-nou/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["dentist", "fapta-buna"]
 author: titus_capilnean
 ---

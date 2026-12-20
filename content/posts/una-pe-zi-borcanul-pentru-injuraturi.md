@@ -3,7 +3,7 @@ title: "Una pe zi – Borcanul pentru injuraturi"
 date: 2009-11-26 15:15:39 +0000
 aliases:
   - "/2009/11/una-pe-zi-borcanul-pentru-injuraturi/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bere", "budweiser", "distractiv", "genial"]
 author: titus_capilnean
 ---

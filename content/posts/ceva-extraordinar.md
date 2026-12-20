@@ -3,7 +3,7 @@ title: "Ceva extraordinar"
 date: 2009-05-10 15:05:00 +0000
 aliases:
   - "/2009/05/ceva-extraordinar/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["aiesec", "conferinta", "ganduri"]
 author: titus_capilnean
 ---

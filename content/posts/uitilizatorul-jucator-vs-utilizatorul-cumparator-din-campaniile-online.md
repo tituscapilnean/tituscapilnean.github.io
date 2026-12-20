@@ -4,7 +4,7 @@ date: 2010-11-25 09:30:07 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/uitilizatorul-jucator-vs-utilizatorul-cumparator-din-campaniile-online/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["campanii", "concursuri", "online", "sfaturi"]
 author: titus_capilnean
 ---

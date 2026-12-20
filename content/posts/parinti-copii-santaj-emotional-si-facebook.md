@@ -4,7 +4,7 @@ date: 2013-01-17 06:28:10 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/parinti-copii-santaj-emotional-si-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["copii", "facebook"]
 author: titus_capilnean
 ---

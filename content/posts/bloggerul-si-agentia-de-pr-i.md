@@ -4,7 +4,7 @@ date: 2011-09-15 07:31:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/09/bloggerul-si-agentia-de-pr-i/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["agentie", "bloggeri", "idei"]
 author: titus_capilnean
 ---

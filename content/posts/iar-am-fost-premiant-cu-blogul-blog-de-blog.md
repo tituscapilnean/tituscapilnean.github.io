@@ -4,7 +4,7 @@ date: 2011-03-28 19:56:55 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/03/iar-am-fost-premiant-cu-blogul-blog-de-blog/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["blogging"]
 author: titus_capilnean
 ---

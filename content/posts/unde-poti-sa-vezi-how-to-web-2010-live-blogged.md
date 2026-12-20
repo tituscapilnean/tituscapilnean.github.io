@@ -4,7 +4,7 @@ date: 2010-11-03 13:53:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/unde-poti-sa-vezi-how-to-web-2010-live-blogged/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog"]
 author: titus_capilnean
 ---

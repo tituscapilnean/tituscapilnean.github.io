@@ -4,7 +4,7 @@ date: 2012-05-01 06:52:10 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/05/tepe-cu-iphone-4-si-iphone-4s-cumparate-de-pe-okazii/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["internet", "teapa"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Un eveniment fără bloggeri – Business Congress"
 date: 2012-03-15 06:00:52 +0000
 aliases:
   - "/2012/03/un-eveniment-fara-bloggeri-business-congress/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "antreprenoriat", "bucuresti"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Prostia omeneasca la Unirii sus – etaj 4"
 date: 2009-05-31 15:12:00 +0000
 aliases:
   - "/2009/05/prostia-omeneasca-la-unirii-sus-etaj-4/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["distractiv", "scandal", "unirii"]
 author: titus_capilnean
 ---

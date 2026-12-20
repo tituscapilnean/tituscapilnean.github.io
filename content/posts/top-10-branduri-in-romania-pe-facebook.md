@@ -4,7 +4,7 @@ date: 2012-07-23 12:37:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/07/top-10-branduri-in-romania-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "romania", "top"]
 author: titus_capilnean
 ---

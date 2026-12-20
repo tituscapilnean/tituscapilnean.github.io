@@ -4,7 +4,7 @@ date: 2012-05-17 14:47:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/05/cateva-trenduri-de-csr-pentru-2012-2013/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["csr", "lectii", "trenduri"]
 author: titus_capilnean
 ---

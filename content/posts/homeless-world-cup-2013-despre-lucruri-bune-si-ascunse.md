@@ -3,7 +3,7 @@ title: "Homeless World Cup 2013 – despre lucruri bune și ascunse"
 date: 2013-04-08 13:16:53 +0000
 aliases:
   - "/2013/04/homeless-world-cup-2013-despre-lucruri-bune-si-ascunse/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["sport"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

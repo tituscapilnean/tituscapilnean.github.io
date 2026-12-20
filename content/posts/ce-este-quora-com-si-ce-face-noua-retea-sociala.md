@@ -4,7 +4,7 @@ date: 2011-01-12 13:00:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/ce-este-quora-com-si-ce-face-noua-retea-sociala/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["social-media"]
 author: titus_capilnean
 ---

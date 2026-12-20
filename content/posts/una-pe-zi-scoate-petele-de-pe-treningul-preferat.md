@@ -3,7 +3,7 @@ title: "Una pe zi – Scoate petele de pe treningul preferat"
 date: 2010-05-19 21:00:10 +0000
 aliases:
   - "/2010/05/una-pe-zi-scoate-petele-de-pe-treningul-preferat/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

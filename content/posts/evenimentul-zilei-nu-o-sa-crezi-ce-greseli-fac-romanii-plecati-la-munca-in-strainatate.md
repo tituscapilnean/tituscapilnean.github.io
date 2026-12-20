@@ -3,7 +3,7 @@ title: "Evenimentul Zilei – Nu o să crezi ce greșeli fac românii plecați l
 date: 2016-06-08 10:11:48 +0000
 aliases:
   - "/2016/06/evenimentul-zilei-nu-o-sa-crezi-ce-greseli-fac-romanii-plecati-la-munca-in-strainatate/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["diaspora", "educatie-financiara", "transfergo"]
 author: titus_capilnean
 ---

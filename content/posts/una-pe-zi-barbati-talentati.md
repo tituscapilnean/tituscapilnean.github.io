@@ -3,7 +3,7 @@ title: "Una pe zi – Barbati talentati"
 date: 2010-06-28 14:40:53 +0000
 aliases:
   - "/2010/06/una-pe-zi-barbati-talentati/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bere"]
 author: titus_capilnean
 ---

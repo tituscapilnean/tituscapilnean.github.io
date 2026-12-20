@@ -3,7 +3,7 @@ title: "Una pe zi – cu tampoane"
 date: 2010-06-30 13:43:54 +0000
 aliases:
   - "/2010/06/una-pe-zi-cu-tampoane/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

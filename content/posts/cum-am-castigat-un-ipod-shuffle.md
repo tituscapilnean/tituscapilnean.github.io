@@ -3,7 +3,7 @@ title: "Cum am castigat un iPod Shuffle?"
 date: 2009-05-14 07:41:00 +0000
 aliases:
   - "/2009/05/cum-am-castigat-un-ipod-shuffle/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["concurs", "conferinta", "live-blog"]
 author: titus_capilnean
 ---

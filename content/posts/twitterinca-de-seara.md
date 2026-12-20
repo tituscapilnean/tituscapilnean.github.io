@@ -3,7 +3,7 @@ title: "Twitterinca de seara"
 date: 2009-09-27 18:39:18 +0000
 aliases:
   - "/2009/09/twitterinca-de-seara/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

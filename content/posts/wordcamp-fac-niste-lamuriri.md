@@ -4,7 +4,7 @@ date: 2009-09-04 11:10:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/wordcamp-fac-niste-lamuriri/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["romania", "social-media", "wordpress"]
 author: titus_capilnean
 ---

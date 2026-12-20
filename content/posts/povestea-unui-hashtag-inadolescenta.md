@@ -4,7 +4,7 @@ date: 2009-08-23 21:14:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/povestea-unui-hashtag-inadolescenta/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "hashtag", "twitter"]
 author: titus_capilnean
 ---

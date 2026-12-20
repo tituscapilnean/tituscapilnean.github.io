@@ -3,7 +3,7 @@ title: "Brandul meu in blogosfera"
 date: 2009-05-15 04:22:00 +0000
 aliases:
   - "/2009/05/brandul-meu-in-blogosfera/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["blogosfera", "brand", "romania"]
 author: titus_capilnean
 ---

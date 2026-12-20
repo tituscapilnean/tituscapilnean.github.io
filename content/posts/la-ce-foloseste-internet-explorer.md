@@ -4,7 +4,7 @@ date: 2009-11-05 08:20:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/la-ce-foloseste-internet-explorer/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["de-ce", "design"]
 author: titus_capilnean
 ---

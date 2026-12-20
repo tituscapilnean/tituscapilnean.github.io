@@ -4,7 +4,7 @@ date: 2010-02-01 15:33:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/cum-sta-treaba-in-publicitate/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-10-08 17:42:26 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2010/10/romania-prezenta-in-shortlist-urile-de-film-presa-radio-și-outdoor-golden-drum-2010/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2010", "golden-drum"]
 author: titus_capilnean
 ---

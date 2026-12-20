@@ -5,7 +5,7 @@ lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/idont-care-raspunsul-apple-2/"
   - "/2009/10/idont-care-raspunsul-apple/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["apple", "motorola", "razboi", "social-media"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Una pe zi – Cursorul ajunge în offline"
 date: 2009-11-03 16:43:55 +0000
 aliases:
   - "/2009/11/una-pe-zi-cursorul-ajunge-in-offline/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["social"]
 author: titus_capilnean
 ---

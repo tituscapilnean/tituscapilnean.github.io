@@ -3,7 +3,7 @@ title: "Gmail Down – no service today – 500 Error"
 date: 2009-05-08 08:23:00 +0000
 aliases:
   - "/2009/05/gmail-down-no-service-today-500-error/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["anunt", "google"]
 author: titus_capilnean
 ---

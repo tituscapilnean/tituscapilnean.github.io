@@ -3,7 +3,7 @@ title: "Una pe zi – Cat de deschis poti sa fii"
 date: 2010-05-21 13:10:47 +0000
 aliases:
   - "/2010/05/una-pe-zi-cat-de-deschis-poti-sa-fii/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

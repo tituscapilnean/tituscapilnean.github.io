@@ -4,7 +4,7 @@ date: 2011-01-21 13:19:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/starbucks-ul-de-aseara-din-mall-vitan/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cafea"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-01-26 08:34:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/cum-sa-faci-bani-pe-blog-ghidul-pe-bune/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["comunitate", "trafic"]
 author: titus_capilnean
 ---

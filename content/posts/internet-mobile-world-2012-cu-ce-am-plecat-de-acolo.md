@@ -4,7 +4,7 @@ date: 2012-10-01 08:56:10 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/internet-mobile-world-2012-cu-ce-am-plecat-de-acolo/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "internet", "mobile", "vox-populi"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-12-21 10:31:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/12/back-to-online-dupa-austria/"
-categories: ["Altele de online", "Evenimente", "Turism"]
+categories: ["Romanian", "Altele de online", "Evenimente", "Turism"]
 tags: ["personal", "snow-explosion"]
 author: titus_capilnean
 ---

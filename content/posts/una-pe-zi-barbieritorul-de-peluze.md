@@ -3,7 +3,7 @@ title: "Una pe zi – Barbieritorul de peluze"
 date: 2009-11-24 12:40:52 +0000
 aliases:
   - "/2009/11/una-pe-zi-barbieritorul-de-peluze/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv", "ooh"]
 author: titus_capilnean
 ---

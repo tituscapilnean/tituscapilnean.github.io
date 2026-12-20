@@ -4,7 +4,7 @@ date: 2013-02-27 16:26:53 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/hitchcock-2012-umor-regal-cancan-uri-hollywoodiene/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["cinema-city", "film"]
 author: titus_capilnean
 ---

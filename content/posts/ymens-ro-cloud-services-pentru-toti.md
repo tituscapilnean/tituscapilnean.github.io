@@ -4,7 +4,7 @@ date: 2012-10-04 13:34:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/ymens-ro-cloud-services-pentru-toti/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: ["romania"]
 author: titus_capilnean
 ---

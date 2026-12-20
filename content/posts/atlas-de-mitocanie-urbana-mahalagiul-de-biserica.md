@@ -3,7 +3,7 @@ title: "Atlas de Mitocanie Urbana – Mahalagiul de Biserica"
 date: 2009-04-19 08:09:00 +0000
 aliases:
   - "/2009/04/atlas-de-mitocanie-urbana-mahalagiul-de-biserica/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["sarbatori"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Agentia anului la ADOR – hai sa o vezi"
 date: 2009-09-22 09:51:22 +0000
 aliases:
   - "/2009/09/agentia-anului-la-ador/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2009", "aiesec", "comunicare"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Una pe zi – Un jingle de anii ’80"
 date: 2010-10-21 14:51:41 +0000
 aliases:
   - "/2010/10/una-pe-zi-un-jingle-de-anii-80/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

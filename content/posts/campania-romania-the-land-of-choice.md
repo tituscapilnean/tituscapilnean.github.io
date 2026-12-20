@@ -3,7 +3,7 @@ title: "Campania – Romania, the land of choice"
 date: 2009-06-12 06:30:00 +0000
 aliases:
   - "/2009/06/campania-romania-the-land-of-choice/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["campanie", "guvern", "romania"]
 author: titus_capilnean
 ---

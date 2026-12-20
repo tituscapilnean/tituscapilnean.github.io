@@ -4,7 +4,7 @@ date: 2011-02-16 09:33:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/brandurile-nu-mai-au-niciun-motiv-sa-ramana-pe-profil-si-sa-nu-treaca-la-pagina-de-facebook/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["facebook", "ghiduri"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "New media la Unirii si Universitate"
 date: 2009-04-10 03:58:00 +0000
 aliases:
   - "/2009/04/new-media-la-unirii-si-universitate/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["metrou", "new-media", "ooh"]
 author: titus_capilnean
 ---

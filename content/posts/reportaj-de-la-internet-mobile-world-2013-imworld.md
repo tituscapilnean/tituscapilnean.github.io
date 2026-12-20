@@ -4,7 +4,7 @@ date: 2013-10-14 07:30:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/10/reportaj-de-la-internet-mobile-world-2013-imworld/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2013", "online", "trenduri", "vox-populi"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

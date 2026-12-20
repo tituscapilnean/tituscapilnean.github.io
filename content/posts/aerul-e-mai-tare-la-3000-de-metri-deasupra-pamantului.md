@@ -3,7 +3,7 @@ title: "Aerul e mai tare la 3000 de metri deasupra pamantului"
 date: 2010-04-27 08:00:43 +0000
 aliases:
   - "/2010/04/aerul-e-mai-tare-la-3000-de-metri-deasupra-pamantului/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

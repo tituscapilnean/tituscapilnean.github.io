@@ -3,7 +3,7 @@ title: "Mare 8.0"
 date: 2010-08-06 15:39:23 +0000
 aliases:
   - "/2010/08/mare-8-0/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["mare", "weekend"]
 author: titus_capilnean
 ---

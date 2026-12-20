@@ -3,7 +3,7 @@ title: "Una pe zi – Editie speciala Windows 7"
 date: 2009-10-26 15:19:51 +0000
 aliases:
   - "/2009/10/una-pe-zi-editie-speciala-windows-7/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv", "lansare"]
 author: titus_capilnean
 ---

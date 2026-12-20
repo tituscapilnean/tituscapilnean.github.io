@@ -4,7 +4,7 @@ date: 2009-04-25 05:00:00 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/04/new-media-si-la-basarab/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["metrou", "new-media", "ooh"]
 author: titus_capilnean
 ---

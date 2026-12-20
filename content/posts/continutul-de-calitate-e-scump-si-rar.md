@@ -4,7 +4,7 @@ date: 2011-09-05 16:32:51 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/09/continutul-de-calitate-e-scump-si-rar/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["content", "online"]
 author: titus_capilnean
 ---

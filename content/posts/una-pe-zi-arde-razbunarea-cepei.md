@@ -3,7 +3,7 @@ title: "Una pe zi – Arde razbunarea cepei"
 date: 2009-11-26 07:17:13 +0000
 aliases:
   - "/2009/11/una-pe-zi-arde-razbunarea-cepei/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

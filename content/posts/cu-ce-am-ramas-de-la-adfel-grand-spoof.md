@@ -3,7 +3,7 @@ title: "Cu ce am ramas de la Adfel | Grand Spoof"
 date: 2010-07-30 10:52:26 +0000
 aliases:
   - "/2010/07/cu-ce-am-ramas-de-la-adfel-grand-spoof/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["adfel", "grand-spoof"]
 author: titus_capilnean
 ---

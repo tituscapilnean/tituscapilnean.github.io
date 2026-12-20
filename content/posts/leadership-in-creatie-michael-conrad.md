@@ -3,7 +3,7 @@ title: "Leadership in Creatie – Michael Conrad"
 date: 2009-05-06 04:58:00 +0000
 aliases:
   - "/2009/05/leadership-in-creatie-michael-conrad/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "creatie", "inedit", "inovatie", "leadership", "training"]
 author: titus_capilnean
 ---

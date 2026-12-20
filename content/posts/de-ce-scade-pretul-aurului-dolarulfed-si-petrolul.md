@@ -4,7 +4,7 @@ date: 2013-06-28 13:12:02 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/06/de-ce-scade-pretul-aurului-dolarulfed-si-petrolul/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["investitii"]
 author: titus_capilnean
 ---

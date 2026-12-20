@@ -4,7 +4,7 @@ date: 2010-03-02 07:00:33 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/ghid-de-live-tweeting/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["ghiduri"]
 author: titus_capilnean
 ---

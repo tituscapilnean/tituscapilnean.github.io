@@ -3,7 +3,7 @@ title: "De ce sa nu te feresti de unfollow"
 date: 2009-09-29 10:00:09 +0000
 aliases:
   - "/2009/09/de-ce-sa-nu-te-feresti-de-unfollow/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

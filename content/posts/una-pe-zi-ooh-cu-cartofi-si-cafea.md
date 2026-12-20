@@ -3,7 +3,7 @@ title: "Una pe zi – OOH cu cartofi si cafea"
 date: 2009-09-23 13:07:22 +0000
 aliases:
   - "/2009/09/una-pe-zi-ooh-cu-cartofi-si-cafea/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["cafea", "creativ", "mcdonalds", "ooh"]
 author: titus_capilnean
 ---

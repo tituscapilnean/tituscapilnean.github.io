@@ -4,7 +4,7 @@ date: 2009-11-25 15:57:20 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2009/11/social-media-ca-drog/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["fun", "social-media"]
 author: titus_capilnean
 ---

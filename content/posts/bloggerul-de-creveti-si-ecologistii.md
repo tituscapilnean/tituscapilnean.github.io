@@ -3,7 +3,7 @@ title: "Bloggerul de creveti si ecologistii"
 date: 2010-03-30 14:33:08 +0000
 aliases:
   - "/2010/03/bloggerul-de-creveti-si-ecologistii/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["eco"]
 author: titus_capilnean
 ---

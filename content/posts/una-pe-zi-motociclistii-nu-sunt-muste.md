@@ -3,7 +3,7 @@ title: "Una pe zi – Motociclistii nu sunt muste!"
 date: 2009-11-05 15:33:31 +0000
 aliases:
   - "/2009/11/una-pe-zi-motociclistii-nu-sunt-muste/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["genial"]
 author: titus_capilnean
 ---

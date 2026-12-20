@@ -3,7 +3,7 @@ title: "Una pe zi – mai mult decât telefon – The Fune 3/5"
 date: 2009-09-09 12:28:25 +0000
 aliases:
   - "/2009/09/una-pe-zi-mai-mult-decat-telefon-the-fune/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["apple", "microsoft", "spoof"]
 author: titus_capilnean
 ---

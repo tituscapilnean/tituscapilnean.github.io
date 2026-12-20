@@ -3,7 +3,7 @@ title: "Am PR 3 de la Google"
 date: 2009-06-01 21:40:00 +0000
 aliases:
   - "/2009/06/am-pr-3-de-la-google/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blogger", "google"]
 author: titus_capilnean
 ---

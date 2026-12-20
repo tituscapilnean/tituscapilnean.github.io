@@ -4,7 +4,7 @@ date: 2009-09-30 11:29:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/cutremur-in-indonezia-pe-twitter/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["social-media", "twitter"]
 author: titus_capilnean
 ---

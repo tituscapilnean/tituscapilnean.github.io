@@ -4,7 +4,7 @@ date: 2011-06-20 08:01:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/calculatorul-de-refinantare-widget-pe-bloguri-si-site-uri-iii/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "campanie", "idei", "refinantare", "sfaturi"]
 author: titus_capilnean
 ---

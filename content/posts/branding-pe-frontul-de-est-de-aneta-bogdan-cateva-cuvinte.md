@@ -4,7 +4,7 @@ date: 2011-07-12 20:03:07 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/branding-pe-frontul-de-est-de-aneta-bogdan-cateva-cuvinte/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["branding", "carte", "recenzie", "romania"]
 author: titus_capilnean
 ---

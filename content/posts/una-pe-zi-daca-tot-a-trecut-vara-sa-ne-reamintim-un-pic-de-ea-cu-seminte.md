@@ -4,7 +4,7 @@ date: 2010-08-31 14:42:07 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/08/una-pe-zi-daca-tot-a-trecut-vara-sa-ne-reamintim-un-pic-de-ea-cu-seminte/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-10-15 19:44:10 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/orange-meetup-live-tweet/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["afiliat", "concluzii", "online", "orange"]
 author: titus_capilnean
 ---

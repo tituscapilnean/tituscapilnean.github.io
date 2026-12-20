@@ -3,7 +3,7 @@ title: "Top 3 la Grand Spoof – Happyfish 2/3"
 date: 2009-09-07 12:32:19 +0000
 aliases:
   - "/2009/09/top-3-la-grand-spoof/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["castigatori", "grand-spoof", "spoof"]
 author: titus_capilnean
 ---

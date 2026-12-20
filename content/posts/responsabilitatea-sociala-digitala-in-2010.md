@@ -4,7 +4,7 @@ date: 2011-03-08 09:53:02 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/03/responsabilitatea-sociala-digitala-in-2010/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["2010", "campanii", "csr"]
 author: titus_capilnean
 ---

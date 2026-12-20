@@ -4,7 +4,7 @@ date: 2010-04-26 19:08:38 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/04/relevanta-beertweetmeet-si-baschettweetmeet/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bere", "offline"]
 author: titus_capilnean
 ---

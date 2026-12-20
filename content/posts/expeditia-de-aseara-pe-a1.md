@@ -3,7 +3,7 @@ title: "Expeditia de aseara pe A1"
 date: 2010-02-08 11:17:03 +0000
 aliases:
   - "/2010/02/expeditia-de-aseara-pe-a1/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["personal"]
 author: titus_capilnean
 ---

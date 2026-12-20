@@ -3,7 +3,7 @@ title: "De ce cade bursa inainte de sarbatorile de primavara?"
 date: 2012-04-09 09:39:50 +0000
 aliases:
   - "/2012/04/de-ce-cade-bursa-inainte-de-sarbatorile-de-primavara/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["idei"]
 author: titus_capilnean
 ---

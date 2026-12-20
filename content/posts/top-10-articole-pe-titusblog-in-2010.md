@@ -4,7 +4,7 @@ date: 2011-01-07 08:00:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/top-10-articole-pe-titusblog-in-2010/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2010", "articol", "live-blog"]
 author: titus_capilnean
 ---

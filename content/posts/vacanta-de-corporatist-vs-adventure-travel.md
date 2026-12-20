@@ -4,7 +4,7 @@ date: 2012-06-21 09:35:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/06/vacanta-de-corporatist-vs-adventure-travel/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bloggeri", "online"]
 author: titus_capilnean
 ---

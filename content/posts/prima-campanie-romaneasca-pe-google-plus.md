@@ -3,7 +3,7 @@ title: "Prima campanie romaneasca pe Google Plus"
 date: 2011-07-07 06:21:43 +0000
 aliases:
   - "/2011/07/prima-campanie-romaneasca-pe-google-plus/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanie", "spam"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "World War Z – Ziua Z: Apocalipsa (3D)"
 date: 2013-06-21 09:17:22 +0000
 aliases:
   - "/2013/06/world-war-z-ziua-z-apocalipsa-3d/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

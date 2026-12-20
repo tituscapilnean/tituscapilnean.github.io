@@ -4,7 +4,7 @@ date: 2010-01-27 21:52:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/linkuri-noi-de-afiliat/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["afiliat", "snow-explosion"]
 author: titus_capilnean
 ---

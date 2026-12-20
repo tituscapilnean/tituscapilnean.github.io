@@ -4,7 +4,7 @@ date: 2009-07-27 11:11:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/mare-2-0-ziua-1/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["cariera", "distractiv", "job", "mare"]
 author: titus_capilnean
 ---

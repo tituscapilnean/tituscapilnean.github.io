@@ -4,7 +4,7 @@ date: 2012-05-03 14:56:47 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/05/trusturile-de-presa-n-au-inteles-o-chestie/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["online", "trafic", "website"]
 author: titus_capilnean
 ---

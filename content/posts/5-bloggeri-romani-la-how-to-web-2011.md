@@ -4,7 +4,7 @@ date: 2011-10-31 10:14:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/5-bloggeri-romani-la-how-to-web-2011/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["2011", "how-to-web"]
 author: titus_capilnean
 ---

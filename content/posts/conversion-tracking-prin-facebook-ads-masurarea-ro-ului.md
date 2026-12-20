@@ -4,7 +4,7 @@ date: 2013-01-31 20:33:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/conversion-tracking-prin-facebook-ads-masurarea-ro-ului/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["ads", "facebook", "roi"]
 author: titus_capilnean
 ---

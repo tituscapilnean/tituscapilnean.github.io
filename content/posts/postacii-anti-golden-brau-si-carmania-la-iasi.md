@@ -4,7 +4,7 @@ date: 2011-08-10 08:00:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/postacii-anti-golden-brau-si-carmania-la-iasi/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bere", "masini"]
 author: titus_capilnean
 ---

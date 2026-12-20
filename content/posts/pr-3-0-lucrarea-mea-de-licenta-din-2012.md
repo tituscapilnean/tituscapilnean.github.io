@@ -4,7 +4,7 @@ date: 2020-06-07 20:48:11 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2020/06/pr-3-0-lucrarea-mea-de-licenta-din-2012/"
-categories: ["PR 3.0"]
+categories: ["Romanian", "PR 3.0"]
 tags: []
 author: titus_capilnean
 ---

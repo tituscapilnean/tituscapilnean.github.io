@@ -3,7 +3,7 @@ title: "Cel mai tare brand din Romania este…"
 date: 2010-09-08 10:36:10 +0000
 aliases:
   - "/2010/09/cel-mai-tare-brand-din-romania-este/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["branduri", "studiu", "top"]
 author: titus_capilnean
 ---

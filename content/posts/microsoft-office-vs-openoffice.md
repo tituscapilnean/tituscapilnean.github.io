@@ -3,7 +3,7 @@ title: "Microsoft Office vs OpenOffice"
 date: 2010-10-14 08:51:26 +0000
 aliases:
   - "/2010/10/microsoft-office-vs-openoffice/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["microsoft"]
 author: titus_capilnean
 ---

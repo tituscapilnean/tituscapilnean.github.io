@@ -3,7 +3,7 @@ title: "Miscarea de duminica"
 date: 2009-10-06 09:00:14 +0000
 aliases:
   - "/2009/10/ziua-miscarii/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bicicleta", "bucuresti"]
 author: titus_capilnean
 ---

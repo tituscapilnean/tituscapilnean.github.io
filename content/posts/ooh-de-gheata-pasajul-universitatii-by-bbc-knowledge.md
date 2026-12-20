@@ -4,7 +4,7 @@ date: 2013-06-03 11:49:18 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/06/ooh-de-gheata-pasajul-universitatii-by-bbc-knowledge/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["ooh"]
 author: titus_capilnean
 ---

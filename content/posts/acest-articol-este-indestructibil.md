@@ -4,7 +4,7 @@ date: 2011-11-16 12:12:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/acest-articol-este-indestructibil/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

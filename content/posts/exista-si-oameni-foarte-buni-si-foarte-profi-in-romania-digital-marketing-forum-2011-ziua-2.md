@@ -4,7 +4,7 @@ date: 2011-02-24 09:12:02 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/exista-si-oameni-foarte-buni-si-foarte-profi-in-romania-digital-marketing-forum-2011-ziua-2/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2011", "conferinta", "digital-forum", "live-blog", "online"]
 author: titus_capilnean
 ---

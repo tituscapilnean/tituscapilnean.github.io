@@ -3,7 +3,7 @@ title: "Una pe zi – reclama romaneasca vintage"
 date: 2009-08-07 13:35:30 +0000
 aliases:
   - "/2009/08/una-pe-zi-reclama-romaneasca-vintage/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

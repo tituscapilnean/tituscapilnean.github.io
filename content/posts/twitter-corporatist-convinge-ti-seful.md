@@ -3,7 +3,7 @@ title: "Twitter corporatist – convinge-ti seful"
 date: 2009-10-07 05:19:29 +0000
 aliases:
   - "/2009/10/twitter-corporatist-convinge-ti-seful/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

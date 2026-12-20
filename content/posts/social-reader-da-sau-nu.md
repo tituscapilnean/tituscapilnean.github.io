@@ -4,7 +4,7 @@ date: 2012-01-20 12:05:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/social-reader-da-sau-nu/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["2012", "google", "twitter"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-05-03 19:20:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/cocalarul-de-vama-specie-confirmata-de-specialisti/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["1-mai", "mare", "vama"]
 author: titus_capilnean
 ---

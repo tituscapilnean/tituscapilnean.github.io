@@ -3,7 +3,7 @@ title: "Una pe zi – sunt de fapt 2 – Apple spoofs 5/5"
 date: 2009-09-11 13:56:39 +0000
 aliases:
   - "/2009/09/una-pe-zi-sunt-de-fapt-2-apple-spoofs-55/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["apple"]
 author: titus_capilnean
 ---

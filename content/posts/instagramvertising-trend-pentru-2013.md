@@ -4,7 +4,7 @@ date: 2013-01-21 12:41:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/instagramvertising-trend-pentru-2013/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["idei", "retele"]
 author: titus_capilnean
 ---

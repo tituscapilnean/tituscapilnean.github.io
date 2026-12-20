@@ -3,7 +3,7 @@ title: "Reclama zilei – ce faci cand nu mai ai idei de reclame pentru Coca Col
 date: 2010-02-15 19:38:45 +0000
 aliases:
   - "/2010/02/reclama-zilei-ce-faci-cand-nu-mai-ai-idei-de-reclame-pentru-coca-cola/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-09-23 15:42:04 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/09/una-pe-zi-animest-2010/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["2010", "animest"]
 author: titus_capilnean
 ---

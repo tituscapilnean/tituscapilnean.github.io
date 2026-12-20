@@ -3,7 +3,7 @@ title: "Reputatia praf pe Social Media – cu Kanye West"
 date: 2009-09-17 12:00:57 +0000
 aliases:
   - "/2009/09/reputatia-praf-in-social-media-cu-kanye-west/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["fail", "social-media"]
 author: titus_capilnean
 ---

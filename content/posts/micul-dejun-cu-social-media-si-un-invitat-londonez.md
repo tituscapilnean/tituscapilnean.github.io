@@ -4,7 +4,7 @@ date: 2011-10-07 09:30:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/micul-dejun-cu-social-media-si-un-invitat-londonez/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["online", "uk"]
 author: titus_capilnean
 ---

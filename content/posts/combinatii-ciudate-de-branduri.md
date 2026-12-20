@@ -4,7 +4,7 @@ date: 2010-03-03 16:05:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/combinatii-ciudate-de-branduri/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["branduri"]
 author: titus_capilnean
 ---

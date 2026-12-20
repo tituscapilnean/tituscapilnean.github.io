@@ -4,7 +4,7 @@ date: 2010-06-28 21:06:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/fruit-perv/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

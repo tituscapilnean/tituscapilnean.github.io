@@ -3,7 +3,7 @@ title: "Baiatul sub papuc – insight de consumator"
 date: 2009-07-21 05:06:21 +0000
 aliases:
   - "/2009/07/baiatul-sub-papuc-insight-de-consumator/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "comunicare", "consumator", "romania"]
 author: titus_capilnean
 ---

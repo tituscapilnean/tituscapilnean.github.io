@@ -4,7 +4,7 @@ date: 2013-04-18 10:30:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/04/heineken-romania-inoveaza-follow-up-cu-e-book-interactiv/"
-categories: ["Evenimente", "Relatii Publice"]
+categories: ["Romanian", "Evenimente", "Relatii Publice"]
 tags: ["heineken"]
 author: titus_capilnean
 ---

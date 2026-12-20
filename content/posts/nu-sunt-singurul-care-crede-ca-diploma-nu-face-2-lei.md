@@ -3,7 +3,7 @@ title: "Nu sunt singurul care crede ca diploma nu face 2 lei"
 date: 2010-02-10 13:08:49 +0000
 aliases:
   - "/2010/02/nu-sunt-singurul-care-crede-ca-diploma-nu-face-2-lei/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["facultate", "scoala"]
 author: titus_capilnean
 ---

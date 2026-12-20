@@ -3,7 +3,7 @@ title: "Ziua de repetitii TEDx – Miercuri"
 date: 2009-10-15 15:07:43 +0000
 aliases:
   - "/2009/10/ziua-de-repetitii-tedx-miercuri/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["articol", "despre", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

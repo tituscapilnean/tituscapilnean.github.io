@@ -4,7 +4,7 @@ date: 2010-11-12 06:00:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/una-pe-zi-vine-iarna-cu-cauciucuri-si-reclame/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

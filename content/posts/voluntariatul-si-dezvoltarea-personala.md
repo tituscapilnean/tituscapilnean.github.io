@@ -4,7 +4,7 @@ date: 2011-06-19 10:00:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/voluntariatul-si-dezvoltarea-personala/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["aiesec", "dezbatere", "facultate"]
 author: titus_capilnean
 ---

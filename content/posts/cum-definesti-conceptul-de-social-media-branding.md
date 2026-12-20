@@ -4,7 +4,7 @@ date: 2011-02-17 08:25:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/cum-definesti-conceptul-de-social-media-branding/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["analiza", "facebook", "social-media", "twitter", "youtube"]
 author: titus_capilnean
 ---

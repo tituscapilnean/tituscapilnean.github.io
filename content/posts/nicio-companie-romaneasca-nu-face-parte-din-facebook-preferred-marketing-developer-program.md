@@ -3,7 +3,7 @@ title: "Nicio companie romaneasca nu face parte din Facebook Preferred Marketing
 date: 2012-04-19 09:39:25 +0000
 aliases:
   - "/2012/04/nicio-companie-romaneasca-nu-face-parte-din-facebook-preferred-marketing-developer-program/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook"]
 author: titus_capilnean
 ---

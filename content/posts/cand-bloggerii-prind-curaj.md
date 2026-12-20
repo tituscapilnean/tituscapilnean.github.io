@@ -4,7 +4,7 @@ date: 2011-03-23 08:20:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/03/cand-bloggerii-prind-curaj/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bloggeri", "online"]
 author: titus_capilnean
 ---

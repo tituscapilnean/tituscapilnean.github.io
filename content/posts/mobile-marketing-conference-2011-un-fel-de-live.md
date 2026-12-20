@@ -4,7 +4,7 @@ date: 2011-05-05 06:45:03 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/mobile-marketing-conference-2011-un-fel-de-live/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "live-blog", "mobile-marketing"]
 author: titus_capilnean
 ---

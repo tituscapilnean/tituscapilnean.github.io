@@ -3,7 +3,7 @@ title: "Conferinta online de calitate cu Malcolm Gladwell"
 date: 2010-09-30 09:57:16 +0000
 aliases:
   - "/2010/09/conferinta-online-de-calitate-cu-malcolm-gladwell/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["conferinta", "online"]
 author: titus_capilnean
 ---

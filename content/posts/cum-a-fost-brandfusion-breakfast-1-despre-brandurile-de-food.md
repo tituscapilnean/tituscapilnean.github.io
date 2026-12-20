@@ -4,7 +4,7 @@ date: 2013-06-25 09:45:22 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/06/cum-a-fost-brandfusion-breakfast-1-despre-brandurile-de-food/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["branding"]
 author: titus_capilnean
 ---

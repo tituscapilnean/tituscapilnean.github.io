@@ -4,7 +4,7 @@ date: 2014-02-20 16:03:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/02/de-ce-whatsapp-valoreaza-mai-mult-decat-petrom/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["evaluare", "facebook"]
 author: titus_capilnean
 ---

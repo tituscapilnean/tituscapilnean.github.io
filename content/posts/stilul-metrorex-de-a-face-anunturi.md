@@ -3,7 +3,7 @@ title: "Stilul Metrorex de a face anunturi"
 date: 2009-07-06 17:33:00 +0000
 aliases:
   - "/2009/07/stilul-metrorex-de-a-face-anunturi/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["anunt", "metrou", "schimbari"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-01-30 07:56:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/strategia-online-relatii-versus-experienta/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["comunicare", "online", "strategie"]
 author: titus_capilnean
 # EMBED_ISSUES: 2 embed(s) need review

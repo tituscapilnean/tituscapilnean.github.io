@@ -4,7 +4,7 @@ date: 2010-10-20 09:00:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/top-10-motive-pentru-care-oamenii-nu-comenteaza-pe-blogurifacebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["oameni"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Let him rest – Michael Jackson comemorat in Piata Unirii la metrou"
 date: 2009-06-30 14:34:00 +0000
 aliases:
   - "/2009/06/let-him-rest-michael-jackson-comemorat-in-piata-unirii-la-metrou/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["metrou", "unirii"]
 author: titus_capilnean
 ---

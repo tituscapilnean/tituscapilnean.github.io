@@ -4,7 +4,7 @@ date: 2013-03-27 09:21:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/stoker-legaturi-suspecte-2013-arta-cinematografica/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["2013", "film"]
 author: titus_capilnean
 ---

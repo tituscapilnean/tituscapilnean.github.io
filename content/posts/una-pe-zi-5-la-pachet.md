@@ -3,7 +3,7 @@ title: "Una pe zi – 5 la pachet"
 date: 2009-08-24 13:29:58 +0000
 aliases:
   - "/2009/08/una-pe-zi-5-la-pachet/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv", "inedit"]
 author: titus_capilnean
 ---

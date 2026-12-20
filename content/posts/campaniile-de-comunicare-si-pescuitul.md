@@ -4,7 +4,7 @@ date: 2012-04-16 10:08:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/04/campaniile-de-comunicare-si-pescuitul/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["campanii", "cum-sa-faci", "online"]
 author: titus_capilnean
 ---

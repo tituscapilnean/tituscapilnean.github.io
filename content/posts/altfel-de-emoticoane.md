@@ -3,7 +3,7 @@ title: "Altfel de Emoticoane"
 date: 2009-06-23 08:55:00 +0000
 aliases:
   - "/2009/06/altfel-de-emoticoane/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["inedit", "social-media"]
 author: titus_capilnean
 ---

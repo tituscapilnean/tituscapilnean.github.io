@@ -3,7 +3,7 @@ title: "Una pe zi – Chipsuri, femei destepte si frumoase ?!"
 date: 2009-10-02 14:08:38 +0000
 aliases:
   - "/2009/10/una-pe-zi-chipsuri-femei-destepte-si-frumoase/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["femei", "vineri"]
 author: titus_capilnean
 ---

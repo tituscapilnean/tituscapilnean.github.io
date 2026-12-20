@@ -3,7 +3,7 @@ title: "Decapitare sau gafa Microsoft in Polonia"
 date: 2009-08-26 20:33:28 +0000
 aliases:
   - "/2009/08/decapitare-sau-gafa-microsoft-in-polonia/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["brand", "fail", "microsoft", "online", "scandal"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-07-29 07:27:04 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/07/sa-vorbim-un-pic-despre-iphone-3g/"
-categories: ["Cu telefonul"]
+categories: ["Romanian", "Cu telefonul"]
 tags: ["concurs", "recenzie"]
 author: titus_capilnean
 ---

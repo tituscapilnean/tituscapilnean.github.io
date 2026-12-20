@@ -4,7 +4,7 @@ date: 2010-01-04 09:49:05 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/01/de-anul-nou-sa-intram-in-2010-the-funny-way/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2010", "comics"]
 author: titus_capilnean
 ---

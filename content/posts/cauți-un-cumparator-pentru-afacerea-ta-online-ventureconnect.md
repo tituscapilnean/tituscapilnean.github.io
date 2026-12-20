@@ -4,7 +4,7 @@ date: 2011-05-31 23:07:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/cauți-un-cumparator-pentru-afacerea-ta-online-ventureconnect/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["antreprenoriat", "evenimente", "online"]
 author: titus_capilnean
 ---

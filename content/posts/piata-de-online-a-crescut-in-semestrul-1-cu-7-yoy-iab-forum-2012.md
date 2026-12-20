@@ -4,7 +4,7 @@ date: 2012-10-17 09:42:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/piata-de-online-a-crescut-in-semestrul-1-cu-7-yoy-iab-forum-2012/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2012", "cifre", "iab-forum", "online", "piata"]
 author: titus_capilnean
 ---

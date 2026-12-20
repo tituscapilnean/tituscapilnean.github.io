@@ -4,7 +4,7 @@ date: 2012-01-18 15:02:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/codul-qr-dezamagirea-anului-2011/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["2011", "fail"]
 author: titus_capilnean
 ---

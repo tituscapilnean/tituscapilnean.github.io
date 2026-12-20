@@ -4,7 +4,7 @@ date: 2010-04-01 07:06:25 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/04/povestea-mea-proiectata-pe-magazinul-unirea/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["bloggeri"]
 author: titus_capilnean
 ---

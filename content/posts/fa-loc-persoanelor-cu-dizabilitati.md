@@ -4,7 +4,7 @@ date: 2010-10-26 07:30:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/fa-loc-persoanelor-cu-dizabilitati/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["vox-populi"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-10-02 08:46:43 +0000
 aliases:
   - "/2009/10/oita-zglobie-de-la-animest-2/"
   - "/2009/10/oita-zglobie-de-la-animest/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2009", "animest", "bucuresti", "film"]
 author: titus_capilnean
 ---

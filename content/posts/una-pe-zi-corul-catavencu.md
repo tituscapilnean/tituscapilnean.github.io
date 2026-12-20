@@ -3,7 +3,7 @@ title: "Una pe zi – Corul Catavencu"
 date: 2009-07-22 19:53:07 +0000
 aliases:
   - "/2009/07/una-pe-zi-corul-catavencu/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

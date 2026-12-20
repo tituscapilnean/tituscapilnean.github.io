@@ -4,7 +4,7 @@ date: 2013-07-12 12:08:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/pacific-rim-2013-sau-cum-se-anuleaza-apocalipsa/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["3d", "cinema-city", "imax"]
 author: titus_capilnean
 ---

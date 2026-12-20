@@ -3,7 +3,7 @@ title: "Una pe zi – Bicicleta Q5?"
 date: 2009-07-20 17:38:33 +0000
 aliases:
   - "/2009/07/una-pe-zi-bicicleta-q5/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bicicleta", "inedit"]
 author: titus_capilnean
 ---

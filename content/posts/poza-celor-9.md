@@ -4,7 +4,7 @@ date: 2009-08-27 06:39:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/poza-celor-9/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["hi5", "romania"]
 author: titus_capilnean
 ---

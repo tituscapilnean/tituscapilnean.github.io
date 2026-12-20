@@ -4,7 +4,7 @@ date: 2011-06-27 11:19:28 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/06/creditul-de-refinantare-parerea-expertului-iv/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "campanie", "idei", "refinantare", "vox-populi"]
 author: titus_capilnean
 ---

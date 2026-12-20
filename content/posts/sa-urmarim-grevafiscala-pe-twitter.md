@@ -3,7 +3,7 @@ title: "Sa urmarim #grevafiscala pe Twitter"
 date: 2010-08-27 06:52:30 +0000
 aliases:
   - "/2010/08/sa-urmarim-grevafiscala-pe-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["greva", "guvern", "twitter"]
 author: titus_capilnean
 ---

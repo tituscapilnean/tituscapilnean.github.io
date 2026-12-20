@@ -3,7 +3,7 @@ title: "Una pe zi – Cel mai tare jingle de reclama"
 date: 2010-12-14 16:06:02 +0000
 aliases:
   - "/2010/12/una-pe-zi-cel-mai-tare-jingle-de-reclama/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["coca-cola", "craciun"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-12-03 10:49:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/12/oamenii-vor-sa-fie-fermieri-nu-microbloggeri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["crestere", "facebook", "farmville", "twitter"]
 author: titus_capilnean
 ---

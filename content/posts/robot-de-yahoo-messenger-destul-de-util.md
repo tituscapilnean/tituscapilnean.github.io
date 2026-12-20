@@ -3,7 +3,7 @@ title: "Robot de Yahoo Messenger – destul de util"
 date: 2009-10-23 08:55:23 +0000
 aliases:
   - "/2009/10/robot-de-yahoo-messenger-destul-de-util/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["yahoo"]
 author: titus_capilnean
 ---

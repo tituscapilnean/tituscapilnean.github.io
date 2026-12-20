@@ -3,7 +3,7 @@ title: "Una pe zi – cele 12 zile de Craciun de la Apple"
 date: 2009-12-21 22:13:01 +0000
 aliases:
   - "/2009/12/una-pe-zi-cele-12-zile-de-craciun-de-la-apple/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

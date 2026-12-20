@@ -4,7 +4,7 @@ date: 2011-12-08 11:17:48 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/12/facebook-pregateste-lansarea-oficiala-a-timeline/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["facebook", "timeline"]
 author: titus_capilnean
 ---

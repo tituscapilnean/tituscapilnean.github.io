@@ -3,7 +3,7 @@ title: "La ce zile sa mergi din Zilele Biz 2009"
 date: 2009-11-20 07:56:07 +0000
 aliases:
   - "/2009/11/la-ce-zile-sa-mergi-din-zilele-biz-2009/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "csr", "inovatie", "media", "online", "zilele-biz"]
 author: titus_capilnean
 ---

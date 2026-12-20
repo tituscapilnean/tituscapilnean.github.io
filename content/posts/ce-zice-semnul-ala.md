@@ -3,7 +3,7 @@ title: "Ce zice semnul ala?"
 date: 2009-09-15 11:39:18 +0000
 aliases:
   - "/2009/09/ce-zice-semnul-ala/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["altele-de-online", "america", "ooh", "politia"]
 author: titus_capilnean
 ---

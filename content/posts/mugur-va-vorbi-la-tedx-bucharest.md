@@ -4,7 +4,7 @@ date: 2009-09-11 12:07:48 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/mugur-va-vorbi-la-tedx-bucharest/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["concurs", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

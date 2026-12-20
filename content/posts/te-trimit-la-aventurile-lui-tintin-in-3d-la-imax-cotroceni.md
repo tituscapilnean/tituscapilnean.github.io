@@ -4,7 +4,7 @@ date: 2011-10-21 15:01:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/te-trimit-la-aventurile-lui-tintin-in-3d-la-imax-cotroceni/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["blogging", "concurs", "film", "imax", "samsung"]
 author: titus_capilnean
 ---

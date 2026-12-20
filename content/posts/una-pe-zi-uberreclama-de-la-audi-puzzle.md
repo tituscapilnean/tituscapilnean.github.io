@@ -3,7 +3,7 @@ title: "Una pe zi – uberReclama de la Audi – puzzle"
 date: 2009-10-07 19:17:26 +0000
 aliases:
   - "/2009/10/una-pe-zi-uberreclama-de-la-audi-puzzle/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["masini"]
 author: titus_capilnean
 ---

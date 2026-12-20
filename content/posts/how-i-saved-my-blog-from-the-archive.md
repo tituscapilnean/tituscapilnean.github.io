@@ -2,7 +2,7 @@
 title: "How I Saved 17 Years of Blog Posts from a Dead Hosting Account"
 date: 2026-03-16 12:00:00 +0000
 lastmod: 2026-03-16 22:18:43 -0700
-categories: ["Meta", "Technology"]
+categories: ["English", "Meta", "Technology"]
 tags: ["blogging", "ai"]
 author: titus_capilnean
 ---

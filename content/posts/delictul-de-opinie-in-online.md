@@ -4,7 +4,7 @@ date: 2011-11-27 13:57:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/delictul-de-opinie-in-online/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["online"]
 author: titus_capilnean
 ---

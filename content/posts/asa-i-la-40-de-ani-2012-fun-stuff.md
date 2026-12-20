@@ -4,7 +4,7 @@ date: 2013-01-14 09:29:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/asa-i-la-40-de-ani-2012-fun-stuff/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["cinema", "film"]
 author: titus_capilnean
 ---

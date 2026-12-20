@@ -4,7 +4,7 @@ date: 2009-07-30 07:11:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/ieftin-si-de-la-multi-crowdsourcing-mountain-dew/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "campanie", "online", "social-media"]
 author: titus_capilnean
 ---

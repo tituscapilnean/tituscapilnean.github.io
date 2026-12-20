@@ -3,7 +3,7 @@ title: "Studentie, frate (II)"
 date: 2009-04-16 08:16:00 +0000
 aliases:
   - "/2009/04/studentie-frate-ii/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["experiment", "student"]
 author: titus_capilnean
 ---

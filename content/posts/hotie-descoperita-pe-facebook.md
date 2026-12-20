@@ -4,7 +4,7 @@ date: 2009-09-23 16:06:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/hotie-descoperita-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "social-media"]
 author: titus_capilnean
 ---

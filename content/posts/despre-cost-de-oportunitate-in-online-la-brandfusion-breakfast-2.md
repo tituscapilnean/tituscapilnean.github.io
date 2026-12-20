@@ -4,7 +4,7 @@ date: 2013-11-18 20:13:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/11/despre-cost-de-oportunitate-in-online-la-brandfusion-breakfast-2/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["online", "strategie"]
 author: titus_capilnean
 ---

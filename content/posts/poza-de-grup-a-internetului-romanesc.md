@@ -4,7 +4,7 @@ date: 2009-08-20 12:06:42 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/08/poza-de-grup-a-internetului-romanesc/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["online", "social-media"]
 author: titus_capilnean
 ---

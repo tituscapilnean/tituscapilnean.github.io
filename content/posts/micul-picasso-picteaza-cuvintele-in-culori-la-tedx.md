@@ -3,7 +3,7 @@ title: "Micul Picasso picteaza cuvintele in culori la TEDx"
 date: 2009-09-17 08:52:39 +0000
 aliases:
   - "/2009/09/micul-picasso-picteaza-cuvintele-in-culori-la-tedx/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["tedx", "tedxbucharest", "vorbitor"]
 author: titus_capilnean
 ---

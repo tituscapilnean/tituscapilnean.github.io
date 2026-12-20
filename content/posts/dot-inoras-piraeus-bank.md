@@ -3,7 +3,7 @@ title: "DOT inOras @ Piraeus Bank"
 date: 2013-05-28 15:22:31 +0000
 aliases:
   - "/2013/05/dot-inoras-piraeus-bank/"
-categories: ["Relatii Publice", "Social Media"]
+categories: ["Romanian", "Relatii Publice", "Social Media"]
 tags: ["campanie", "facebook"]
 author: titus_capilnean
 ---

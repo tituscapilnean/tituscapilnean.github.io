@@ -4,7 +4,7 @@ date: 2011-03-11 08:00:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/03/miscarea-inteligenta-a-celor-de-la-creative-monkeyz-robotzii/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "facebook", "youtube"]
 author: titus_capilnean
 ---

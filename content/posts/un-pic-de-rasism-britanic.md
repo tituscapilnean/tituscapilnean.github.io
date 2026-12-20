@@ -3,7 +3,7 @@ title: "Un pic de rasism britanic"
 date: 2009-05-15 09:27:00 +0000
 aliases:
   - "/2009/05/un-pic-de-rasism-britanic/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv", "rasism"]
 author: titus_capilnean
 ---

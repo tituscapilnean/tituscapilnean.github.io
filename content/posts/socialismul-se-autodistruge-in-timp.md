@@ -4,7 +4,7 @@ date: 2012-02-03 14:25:24 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2012/02/socialismul-se-autodistruge-in-timp/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["facebook", "politica"]
 author: titus_capilnean
 ---

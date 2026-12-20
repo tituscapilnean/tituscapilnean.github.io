@@ -4,7 +4,7 @@ date: 2012-03-11 08:26:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/03/bucuresti-mall-a-gazduit-azi-20-de-tari-intr-o-singura-zi/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec"]
 author: titus_capilnean
 ---

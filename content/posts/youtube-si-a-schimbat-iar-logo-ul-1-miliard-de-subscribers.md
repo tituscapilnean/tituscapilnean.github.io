@@ -4,7 +4,7 @@ date: 2010-10-29 07:20:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/youtube-si-a-schimbat-iar-logo-ul-1-miliard-de-subscribers/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["youtube"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

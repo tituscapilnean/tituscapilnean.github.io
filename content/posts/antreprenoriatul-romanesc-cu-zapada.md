@@ -3,7 +3,7 @@ title: "Antreprenoriatul romanesc cu zapada"
 date: 2010-01-22 09:57:58 +0000
 aliases:
   - "/2010/01/antreprenoriatul-romanesc-cu-zapada/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["antreprenoriat", "romania", "zapada"]
 author: titus_capilnean
 ---

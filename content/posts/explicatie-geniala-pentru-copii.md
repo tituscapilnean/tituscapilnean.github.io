@@ -3,7 +3,7 @@ title: "Explicatie geniala pentru copii"
 date: 2009-07-08 12:50:00 +0000
 aliases:
   - "/2009/07/explicatie-geniala-pentru-copii/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

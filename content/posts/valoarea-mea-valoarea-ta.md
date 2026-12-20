@@ -4,7 +4,7 @@ date: 2010-11-03 07:18:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/valoarea-mea-valoarea-ta/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blogging"]
 author: titus_capilnean
 ---

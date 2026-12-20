@@ -4,7 +4,7 @@ date: 2010-01-06 15:06:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/chipsuri-pentru-feministe/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

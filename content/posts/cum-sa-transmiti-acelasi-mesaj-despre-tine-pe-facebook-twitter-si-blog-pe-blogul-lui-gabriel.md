@@ -4,7 +4,7 @@ date: 2011-01-17 19:02:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/cum-sa-transmiti-acelasi-mesaj-despre-tine-pe-facebook-twitter-si-blog-pe-blogul-lui-gabriel/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["brand", "facebook", "twitter", "vox-populi"]
 author: titus_capilnean
 ---

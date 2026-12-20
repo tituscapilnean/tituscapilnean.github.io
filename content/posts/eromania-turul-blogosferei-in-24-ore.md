@@ -4,7 +4,7 @@ date: 2010-03-16 18:19:53 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/eromania-turul-blogosferei-in-24-ore/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["guvern", "online", "romania"]
 author: titus_capilnean
 ---

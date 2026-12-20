@@ -4,7 +4,7 @@ date: 2009-08-20 10:01:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/explozii-arme-tari-și-fete-bune-g-i-joe-ascensiunea-cobrei/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["analiza", "film"]
 author: titus_capilnean
 ---

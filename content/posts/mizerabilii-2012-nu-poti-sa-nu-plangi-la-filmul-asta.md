@@ -4,7 +4,7 @@ date: 2013-01-23 13:22:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/mizerabilii-2012-nu-poti-sa-nu-plangi-la-filmul-asta/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film"]
 author: titus_capilnean
 ---

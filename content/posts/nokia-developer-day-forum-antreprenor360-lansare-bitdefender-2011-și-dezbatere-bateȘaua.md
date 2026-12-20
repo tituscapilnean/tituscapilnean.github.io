@@ -5,7 +5,7 @@ lastmod: 2026-11-02 22:29:08 -0800
 url: "/posts/nokia-developer-day-forum-antreprenor360-lansare-bitdefender-2011-și-dezbatere-bateȘaua/"
 aliases:
   - "/2010/09/nokia-developer-day-forum-antreprenor360-lansare-bitdefender-2011-și-dezbatere-bateȘaua/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "dezbatere", "lansare", "nokia"]
 author: titus_capilnean
 ---

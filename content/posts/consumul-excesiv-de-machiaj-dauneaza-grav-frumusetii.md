@@ -4,7 +4,7 @@ date: 2010-04-08 12:47:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/04/consumul-excesiv-de-machiaj-dauneaza-grav-frumusetii/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

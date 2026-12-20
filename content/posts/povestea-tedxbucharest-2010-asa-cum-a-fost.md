@@ -4,7 +4,7 @@ date: 2010-10-18 06:00:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/povestea-tedxbucharest-2010-asa-cum-a-fost/"
-categories: ["Altele de online", "Evenimente"]
+categories: ["Romanian", "Altele de online", "Evenimente"]
 tags: ["2010", "live-blog", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-10-28 15:12:16 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/una-pe-zi-ted-talks-week-restanta-curaj/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

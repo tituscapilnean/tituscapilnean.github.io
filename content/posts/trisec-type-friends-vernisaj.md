@@ -4,7 +4,7 @@ date: 2010-11-20 08:12:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/trisec-type-friends-vernisaj/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["expozitie", "imagine", "prieteni"]
 author: titus_capilnean
 ---

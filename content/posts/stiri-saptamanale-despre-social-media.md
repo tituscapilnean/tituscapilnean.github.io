@@ -4,7 +4,7 @@ date: 2012-10-30 11:41:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/stiri-saptamanale-despre-social-media/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["online"]
 author: titus_capilnean
 ---

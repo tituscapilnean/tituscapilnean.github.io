@@ -4,7 +4,7 @@ date: 2010-10-25 09:57:15 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/10/statistici-facebook-depaseste-1-8-milioane-de-utilizatori-in-romania/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2010", "facebook", "statistici"]
 author: titus_capilnean
 ---

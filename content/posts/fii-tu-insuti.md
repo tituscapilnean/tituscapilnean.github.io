@@ -3,7 +3,7 @@ title: "Fii tu insuti – si pe www"
 date: 2009-09-21 07:40:39 +0000
 aliases:
   - "/2009/09/fii-tu-insuti/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["campanie", "microsoft"]
 author: titus_capilnean
 ---

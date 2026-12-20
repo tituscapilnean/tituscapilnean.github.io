@@ -2,7 +2,7 @@
 title: "Vineri cu Titus și Zoran – episodul 3"
 date: 2025-08-15 13:00:00 +0300
 lastmod: 2026-03-16 21:01:02 -0700
-categories: [Podcast, Romania]
+categories: [Romanian, Podcast, Romania]
 tags: [geopolitica, coruptie, romania, ue, sua]
 author: titus_capilnean
 ---

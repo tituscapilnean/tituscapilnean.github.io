@@ -4,7 +4,7 @@ date: 2012-11-19 15:39:37 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/11/mic-checklist-pentru-materialele-de-promovare/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["ghid"]
 author: titus_capilnean
 ---

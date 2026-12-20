@@ -4,7 +4,7 @@ date: 2009-07-16 15:15:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/branduri-ucise-de-criza-in-2009/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "anunt", "brand"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Austria – povestea a doua zile de documentare"
 date: 2009-10-25 23:15:25 +0000
 aliases:
   - "/2009/10/austria-povestea-a-doua-zile-de-documentare/"
-categories: ["Altele de online", "Turism"]
+categories: ["Romanian", "Altele de online", "Turism"]
 tags: ["austria", "poze", "snow-explosion", "snowboard", "vizita", "weekend"]
 author: titus_capilnean
 ---

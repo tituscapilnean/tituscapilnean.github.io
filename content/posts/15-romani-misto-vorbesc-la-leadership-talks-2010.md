@@ -4,7 +4,7 @@ date: 2010-10-28 14:59:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/15-romani-misto-vorbesc-la-leadership-talks-2010/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "leadership"]
 author: titus_capilnean
 ---

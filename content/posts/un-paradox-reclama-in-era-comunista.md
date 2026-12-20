@@ -4,7 +4,7 @@ date: 2010-05-11 06:29:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/un-paradox-reclama-in-era-comunista/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["expozitie", "istorie"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

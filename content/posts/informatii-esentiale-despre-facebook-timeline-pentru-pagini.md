@@ -3,7 +3,7 @@ title: "Informatii esentiale despre Facebook Timeline pentru pagini"
 date: 2012-03-15 05:08:44 +0000
 aliases:
   - "/2012/03/informatii-esentiale-despre-facebook-timeline-pentru-pagini/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["facebook", "pagini", "timeline"]
 author: titus_capilnean
 ---

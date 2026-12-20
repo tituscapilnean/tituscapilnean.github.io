@@ -4,7 +4,7 @@ date: 2013-12-11 09:45:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/12/facebook-nu-moare-facebook-se-transforma/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanii", "facebook", "idei"]
 author: titus_capilnean
 ---

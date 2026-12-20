@@ -3,7 +3,7 @@ title: "Una pe zi – Tu esti Mircea? Nu."
 date: 2009-07-23 20:23:28 +0000
 aliases:
   - "/2009/07/una-pe-zi-tu-esti-mircea-nu/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["comunicare", "distractiv"]
 author: titus_capilnean
 ---

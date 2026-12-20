@@ -2,7 +2,7 @@
 title: "Vineri cu Titus și Zoran – episodul 12"
 date: 2025-11-07 13:00:00 +0300
 lastmod: 2026-03-16 21:17:50 -0700
-categories: [Podcast, Romania]
+categories: [Romanian, Podcast, Romania]
 tags: [geopolitica, NATO, romania]
 author: titus_capilnean
 ---

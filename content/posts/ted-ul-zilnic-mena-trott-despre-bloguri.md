@@ -3,7 +3,7 @@ title: "TED-ul zilnic – Mena Trott despre bloguri"
 date: 2010-06-10 07:39:27 +0000
 aliases:
   - "/2010/06/ted-ul-zilnic-mena-trott-despre-bloguri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bloguri", "ted-talk"]
 author: titus_capilnean
 ---

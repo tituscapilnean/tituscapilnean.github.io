@@ -4,7 +4,7 @@ date: 2011-05-12 09:17:10 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/sunt-un-egoist-ds3/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["blogger"]
 author: titus_capilnean
 ---

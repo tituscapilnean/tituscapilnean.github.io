@@ -4,7 +4,7 @@ date: 2010-06-25 12:48:21 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/06/am-geanta-noua-de-laptop/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concurs"]
 author: titus_capilnean
 ---

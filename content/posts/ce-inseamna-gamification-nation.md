@@ -4,7 +4,7 @@ date: 2012-02-27 12:17:27 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/ce-inseamna-gamification-nation/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["facebook", "jocuri", "online"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

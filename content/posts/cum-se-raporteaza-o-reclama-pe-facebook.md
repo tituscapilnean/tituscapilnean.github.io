@@ -3,7 +3,7 @@ title: "Cum se raporteaza o reclama pe Facebook"
 date: 2010-08-04 10:13:08 +0000
 aliases:
   - "/2010/08/cum-se-raporteaza-o-reclama-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook"]
 author: titus_capilnean
 ---

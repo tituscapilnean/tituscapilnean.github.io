@@ -3,7 +3,7 @@ title: "Curatenie prin contul de Twitter"
 date: 2009-12-07 12:57:27 +0000
 aliases:
   - "/2009/12/curatenie-prin-contul-de-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["liste", "twitter"]
 author: titus_capilnean
 ---

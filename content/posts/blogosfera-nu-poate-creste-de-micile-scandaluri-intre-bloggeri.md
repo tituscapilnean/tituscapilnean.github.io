@@ -4,7 +4,7 @@ date: 2011-08-03 17:01:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/blogosfera-nu-poate-creste-de-micile-scandaluri-intre-bloggeri/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["blogosfera", "conflict", "piata"]
 author: titus_capilnean
 ---

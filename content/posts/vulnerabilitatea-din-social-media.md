@@ -4,7 +4,7 @@ date: 2009-08-07 06:48:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/vulnerabilitatea-din-social-media/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["anunt", "facebook", "google", "twitter"]
 author: titus_capilnean
 ---

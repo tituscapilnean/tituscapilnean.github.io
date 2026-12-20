@@ -4,7 +4,7 @@ date: 2010-07-09 08:41:00 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/07/social-media-can-be-fun-sofer-de-romania/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["joc", "masina"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-07-28 06:48:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/studiu-de-audienta-pe-twitter/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["analiza", "studiu", "twitter"]
 author: titus_capilnean
 ---

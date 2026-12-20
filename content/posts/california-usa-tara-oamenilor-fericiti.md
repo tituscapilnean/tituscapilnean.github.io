@@ -4,7 +4,7 @@ date: 2013-07-23 07:18:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/california-usa-tara-oamenilor-fericiti/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["calatorii", "mba"]
 author: titus_capilnean
 ---

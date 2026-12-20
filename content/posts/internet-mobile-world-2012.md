@@ -4,7 +4,7 @@ date: 2012-08-27 08:04:38 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/08/internet-mobile-world-2012/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["internet", "mobile", "social-media"]
 author: titus_capilnean
 ---

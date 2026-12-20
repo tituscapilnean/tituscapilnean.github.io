@@ -4,7 +4,7 @@ date: 2013-01-28 06:31:04 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/strategia-virgin-media-wifi-si-metroul-londonez/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["lectie", "media"]
 author: titus_capilnean
 ---

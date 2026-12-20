@@ -4,7 +4,7 @@ date: 2011-09-13 05:00:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/09/how-to-web-2011-bigger-longer-and-uncut/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2011", "antreprenoriat", "conferinta", "how-to-web", "online"]
 author: titus_capilnean
 ---

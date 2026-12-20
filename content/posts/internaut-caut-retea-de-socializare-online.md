@@ -4,7 +4,7 @@ date: 2012-06-06 15:48:25 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2012/06/internaut-caut-retea-de-socializare-online/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "hi5"]
 author: titus_capilnean
 ---

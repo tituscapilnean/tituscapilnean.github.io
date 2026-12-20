@@ -4,7 +4,7 @@ date: 2010-09-20 16:44:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/orange-online-meetup-7-sem-cu-esearchvision-live/"
-categories: ["Evenimente", "Marketing"]
+categories: ["Romanian", "Evenimente", "Marketing"]
 tags: ["online-meetup", "orange"]
 author: titus_capilnean
 ---

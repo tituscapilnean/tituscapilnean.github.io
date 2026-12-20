@@ -4,7 +4,7 @@ date: 2010-02-05 16:00:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/una-pe-zi-parul-din-nas-si-panasonic/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

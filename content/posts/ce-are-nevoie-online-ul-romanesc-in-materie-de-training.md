@@ -4,7 +4,7 @@ date: 2012-09-25 11:20:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/09/ce-are-nevoie-online-ul-romanesc-in-materie-de-training/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2012", "concurs", "training"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Popcorn vulcanic in reclame"
 date: 2010-04-22 13:25:34 +0000
 aliases:
   - "/2010/04/popcorn-vulcanic-in-reclame/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

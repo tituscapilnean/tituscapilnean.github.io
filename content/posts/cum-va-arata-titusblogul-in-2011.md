@@ -4,7 +4,7 @@ date: 2010-12-21 07:40:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/cum-va-arata-titusblogul-in-2011/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2011", "blogging"]
 author: titus_capilnean
 ---

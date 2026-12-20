@@ -3,7 +3,7 @@ title: "1 din 4 business-uri o să aibă de suferit pentru că nu știu digital"
 date: 2013-10-07 15:17:16 +0000
 aliases:
   - "/2013/10/1-din-4-business-uri-o-sa-aiba-de-suferit-pentru-ca-nu-stiu-digital/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["business", "digital", "online", "viitor"]
 author: titus_capilnean
 ---

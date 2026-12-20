@@ -4,7 +4,7 @@ date: 2013-02-25 12:27:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/online-facut-inhouse-vs-online-facut-prin-agentie/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["munca", "online", "rezultate"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-08-25 06:21:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/mcdonalds-are-site-uri-pentru-minoritati/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["mcdonalds", "online", "sua"]
 author: titus_capilnean
 ---

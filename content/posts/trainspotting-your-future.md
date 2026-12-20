@@ -3,7 +3,7 @@ title: "Trainspotting your future"
 date: 2009-06-09 01:26:00 +0000
 aliases:
   - "/2009/06/trainspotting-your-future/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["film", "ganduri", "inedit"]
 author: titus_capilnean
 ---

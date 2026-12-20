@@ -3,7 +3,7 @@ title: "Resident Evil – Rasplata: Actiune si sange 3D"
 date: 2012-09-13 11:33:13 +0000
 aliases:
   - "/2012/09/resident-evil-rasplata-actiune-si-sange-3d/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film", "imax"]
 author: titus_capilnean
 ---

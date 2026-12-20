@@ -3,7 +3,7 @@ title: "Cum se face Social Media in unele locuri"
 date: 2010-09-13 13:56:13 +0000
 aliases:
   - "/2010/09/cum-se-face-social-media-in-unele-locuri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["politica"]
 author: titus_capilnean
 ---

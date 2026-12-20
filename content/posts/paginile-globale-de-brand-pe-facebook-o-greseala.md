@@ -4,7 +4,7 @@ date: 2012-10-22 08:27:11 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/10/paginile-globale-de-brand-pe-facebook-o-greseala/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["branduri", "facebook", "pagini"]
 author: titus_capilnean
 ---

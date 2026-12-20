@@ -4,7 +4,7 @@ date: 2013-01-09 12:42:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/merci-ar-trebui-sa-isi-schimbe-tema-din-reclama/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["asa-nu", "tv"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

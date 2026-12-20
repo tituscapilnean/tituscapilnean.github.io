@@ -4,7 +4,7 @@ date: 2012-04-03 13:26:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/04/cat-ceri-atata-face-axioma-de-business-online-si-offline/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["business", "online"]
 author: titus_capilnean
 ---

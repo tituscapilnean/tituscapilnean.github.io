@@ -3,7 +3,7 @@ title: "Consumul excesiv de TV dauneaza grav copilului tau"
 date: 2011-04-01 07:24:12 +0000
 aliases:
   - "/2011/04/consumul-excesiv-de-tv-dauneaza-grav-copilului-tau/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["campanie", "tv", "zibo"]
 author: titus_capilnean
 ---

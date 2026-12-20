@@ -4,7 +4,7 @@ date: 2011-05-02 12:08:57 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/lunea-viitoare-vorbesc-la-bizcamp-despre-branding-personal-mai-precis-pe-online/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["branding", "invitatie", "training"]
 author: titus_capilnean
 ---

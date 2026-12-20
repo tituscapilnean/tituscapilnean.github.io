@@ -4,7 +4,7 @@ date: 2013-01-18 09:20:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/hyde-park-on-hudson-2012-sa-radem-de-britanici/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["americani", "film"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-03-15 15:45:41 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/03/facebook-se-apropie-de-900-000-de-utilizatori/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "statistici"]
 author: titus_capilnean
 ---

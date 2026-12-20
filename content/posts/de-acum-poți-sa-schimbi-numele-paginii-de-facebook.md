@@ -4,7 +4,7 @@ date: 2010-10-26 11:10:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/de-acum-poți-sa-schimbi-numele-paginii-de-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "schimbare"]
 author: titus_capilnean
 ---

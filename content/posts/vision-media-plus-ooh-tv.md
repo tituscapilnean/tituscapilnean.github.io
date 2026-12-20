@@ -3,7 +3,7 @@ title: "Vision Media Plus – OOH TV"
 date: 2009-04-27 15:16:00 +0000
 aliases:
   - "/2009/04/vision-media-plus-ooh-tv/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "ooh", "rezultate"]
 author: titus_capilnean
 ---

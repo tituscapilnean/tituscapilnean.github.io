@@ -4,7 +4,7 @@ date: 2009-09-02 23:28:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/update-descriere/"
-categories: ["Altele de online", "Evenimente"]
+categories: ["Romanian", "Altele de online", "Evenimente"]
 tags: ["tedxbucharest"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-08-30 20:57:03 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/adevarul-despre-adolescenti-si-twitter/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["analiza", "online", "studiu", "tineri", "twitter"]
 author: titus_capilnean
 ---

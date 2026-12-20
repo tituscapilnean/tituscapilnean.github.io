@@ -3,7 +3,7 @@ title: "Motherland nu e ceea ce ai crede ca e"
 date: 2010-05-11 12:09:29 +0000
 aliases:
   - "/2010/05/motherland-nu-e-ceea-ce-ai-crede-ca-e/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["coca-cola", "distractiv"]
 author: titus_capilnean
 ---

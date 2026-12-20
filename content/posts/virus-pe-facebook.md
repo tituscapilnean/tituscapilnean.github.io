@@ -3,7 +3,7 @@ title: "Virus pe Facebook"
 date: 2009-05-24 17:58:00 +0000
 aliases:
   - "/2009/05/virus-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "virus"]
 author: titus_capilnean
 ---

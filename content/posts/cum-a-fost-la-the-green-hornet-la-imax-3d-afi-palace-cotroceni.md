@@ -4,7 +4,7 @@ date: 2011-01-27 08:19:43 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/01/cum-a-fost-la-the-green-hornet-la-imax-3d-afi-palace-cotroceni/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["bloggeri", "film", "imax", "samsung"]
 author: titus_capilnean
 ---

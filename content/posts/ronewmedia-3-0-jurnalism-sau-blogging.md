@@ -3,7 +3,7 @@ title: "RoNewMedia 3.0 – Jurnalism sau Blogging"
 date: 2009-06-16 04:30:00 +0000
 aliases:
   - "/2009/06/ronewmedia-3-0-jurnalism-sau-blogging/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "live-blog", "new-media", "romania", "social-media"]
 author: titus_capilnean
 ---

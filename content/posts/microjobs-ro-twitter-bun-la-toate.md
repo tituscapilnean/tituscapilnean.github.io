@@ -3,7 +3,7 @@ title: "Microjobs.ro – Twitter bun la toate"
 date: 2009-04-14 09:17:00 +0000
 aliases:
   - "/2009/04/microjobs-ro-twitter-bun-la-toate/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["inedit", "job", "twitter", "util"]
 author: titus_capilnean
 ---

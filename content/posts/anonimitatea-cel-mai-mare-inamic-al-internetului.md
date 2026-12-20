@@ -4,7 +4,7 @@ date: 2011-12-07 09:20:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/12/anonimitatea-cel-mai-mare-inamic-al-internetului/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["rosia-montana"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-11-04 14:14:33 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/cea-mai-tare-zi-pe-partie/"
-categories: ["Publicitate", "Turism"]
+categories: ["Romanian", "Publicitate", "Turism"]
 tags: ["bloggeri", "concurs", "gratis", "ski", "snow-explosion", "snowboard", "vacanta", "zapada"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Top Reclame – Castigatorii Clio 2009"
 date: 2009-05-15 11:50:00 +0000
 aliases:
   - "/2009/05/top-reclame-castigatorii-clio-2009/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["festival", "rezultate"]
 author: titus_capilnean
 ---

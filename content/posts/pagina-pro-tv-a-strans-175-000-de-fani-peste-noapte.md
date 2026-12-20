@@ -4,7 +4,7 @@ date: 2011-11-08 13:16:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/pagina-pro-tv-a-strans-175-000-de-fani-peste-noapte/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["crestere", "facebook", "fani", "spam"]
 author: titus_capilnean
 ---

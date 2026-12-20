@@ -4,7 +4,7 @@ date: 2013-01-03 20:56:48 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/trenduri-pe-2013-in-online-si-reconcilierea-cu-2012/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["2013", "trenduri"]
 author: titus_capilnean
 ---

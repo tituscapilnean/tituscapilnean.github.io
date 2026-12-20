@@ -4,7 +4,7 @@ date: 2013-06-13 12:12:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/06/china-e-mai-putin-comunista-decat-imi-imaginam/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["china", "mba", "scoala"]
 author: titus_capilnean
 ---

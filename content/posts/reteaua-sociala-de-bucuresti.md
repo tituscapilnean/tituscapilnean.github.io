@@ -4,7 +4,7 @@ date: 2010-12-06 13:31:41 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/12/reteaua-sociala-de-bucuresti/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["conferinta", "filmari", "publicitiate", "spoof", "videoclipuri"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-01-07 11:13:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/facebook-3-1-1-pentru-iphone/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Mică vacanță"
 date: 2013-03-04 10:21:54 +0000
 aliases:
   - "/2013/03/mica-vacanta/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

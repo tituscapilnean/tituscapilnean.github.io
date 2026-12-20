@@ -3,7 +3,7 @@ title: "Dragă Google, te rog să faci curat pe serverul pe care e Gmailul meu"
 date: 2013-09-24 09:14:17 +0000
 aliases:
   - "/2013/09/draga-google-te-rog-sa-faci-curat-pe-serverul-pe-care-e-gmailul-meu/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["fail", "google", "mail", "spam"]
 author: titus_capilnean
 ---

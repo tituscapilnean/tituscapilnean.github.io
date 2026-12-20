@@ -4,7 +4,7 @@ date: 2013-03-11 09:16:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/cum-finantezi-un-mba-executive-mba/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["cum-sa", "mba"]
 author: titus_capilnean
 ---

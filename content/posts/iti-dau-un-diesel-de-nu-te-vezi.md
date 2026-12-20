@@ -3,7 +3,7 @@ title: "Iti dau un Diesel de nu te vezi"
 date: 2009-05-05 20:17:00 +0000
 aliases:
   - "/2009/05/iti-dau-un-diesel-de-nu-te-vezi/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

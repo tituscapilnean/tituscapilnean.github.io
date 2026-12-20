@@ -3,7 +3,7 @@ title: "Review 1001jocurionline.ro"
 date: 2009-07-01 11:00:00 +0000
 aliases:
   - "/2009/07/review-1001jocurionline-ro/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "jocuri"]
 author: titus_capilnean
 ---

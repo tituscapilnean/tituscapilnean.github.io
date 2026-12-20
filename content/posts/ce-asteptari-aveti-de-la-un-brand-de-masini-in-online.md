@@ -3,7 +3,7 @@ title: "Ce asteptari aveti de la un brand de masini in online?"
 date: 2011-10-03 07:56:40 +0000
 aliases:
   - "/2011/10/ce-asteptari-aveti-de-la-un-brand-de-masini-in-online/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["branding", "campanie", "masini", "online"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-01-19 09:25:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/alt-mod-de-a-tine-ceaiul/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["inovatie"]
 author: titus_capilnean
 ---

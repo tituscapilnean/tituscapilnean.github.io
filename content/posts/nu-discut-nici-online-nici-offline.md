@@ -3,7 +3,7 @@ title: "Nu discut nici online, nici offline"
 date: 2011-04-17 20:34:05 +0000
 aliases:
   - "/2011/04/nu-discut-nici-online-nici-offline/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["offline", "online"]
 author: titus_capilnean
 ---

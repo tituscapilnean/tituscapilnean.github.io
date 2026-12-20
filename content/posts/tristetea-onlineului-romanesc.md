@@ -3,7 +3,7 @@ title: "Tristețea onlineului românesc"
 date: 2013-12-16 15:27:45 +0000
 aliases:
   - "/2013/12/tristetea-onlineului-romanesc/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2012-05-18 09:55:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/05/general-motors-a-anuntat-taierea-reclamelor-pe-facebook-in-timpul-ipo-ului/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook"]
 author: titus_capilnean
 ---

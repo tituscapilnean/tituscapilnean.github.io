@@ -3,7 +3,7 @@ title: "Razboiul in secolul 21 – Internet si Social Media"
 date: 2012-09-17 08:57:58 +0000
 aliases:
   - "/2012/09/razboiul-in-secolul-21-internet-si-social-media/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["online", "razboi"]
 author: titus_capilnean
 ---

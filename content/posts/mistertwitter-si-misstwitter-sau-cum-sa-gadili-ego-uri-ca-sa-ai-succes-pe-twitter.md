@@ -4,7 +4,7 @@ date: 2011-02-04 08:23:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/mistertwitter-si-misstwitter-sau-cum-sa-gadili-ego-uri-ca-sa-ai-succes-pe-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanii", "ghiduri", "twitter"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-03-24 18:21:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/03/shoot-n-ride-cu-nokia-romania-prin-sinaia-si-la-balea-lac/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["nokia", "offline", "online", "ski", "snowboard"]
 author: titus_capilnean
 ---

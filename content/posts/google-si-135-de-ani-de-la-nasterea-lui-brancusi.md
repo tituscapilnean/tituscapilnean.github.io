@@ -4,7 +4,7 @@ date: 2011-02-19 08:57:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/google-si-135-de-ani-de-la-nasterea-lui-brancusi/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["google", "logo"]
 author: titus_capilnean
 ---

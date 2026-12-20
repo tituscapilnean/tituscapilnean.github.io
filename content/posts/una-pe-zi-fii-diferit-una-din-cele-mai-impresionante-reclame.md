@@ -3,7 +3,7 @@ title: "Una pe zi – Fii diferit – una din cele mai impresionante reclame"
 date: 2009-08-18 12:49:41 +0000
 aliases:
   - "/2009/08/una-pe-zi-fii-diferit-una-din-cele-mai-impresionante-reclame/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["motivational", "video"]
 author: titus_capilnean
 ---

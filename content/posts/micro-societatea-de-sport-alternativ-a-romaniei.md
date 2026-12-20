@@ -4,7 +4,7 @@ date: 2012-07-03 13:06:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/07/micro-societatea-de-sport-alternativ-a-romaniei/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["ski"]
 author: titus_capilnean
 ---

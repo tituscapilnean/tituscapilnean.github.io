@@ -3,7 +3,7 @@ title: "Una pe zi – O lampa personificata"
 date: 2009-11-23 21:54:30 +0000
 aliases:
   - "/2009/11/una-pe-zi-o-lampa-personificata/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["genial"]
 author: titus_capilnean
 ---

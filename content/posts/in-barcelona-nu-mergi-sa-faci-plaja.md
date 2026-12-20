@@ -4,7 +4,7 @@ date: 2011-07-15 08:25:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/in-barcelona-nu-mergi-sa-faci-plaja/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["barcelona", "campanie", "city-break", "paravion"]
 author: titus_capilnean
 ---

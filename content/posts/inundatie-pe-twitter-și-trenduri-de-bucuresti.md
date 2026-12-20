@@ -3,7 +3,7 @@ title: "Inundatie pe Twitter și trenduri de Bucuresti"
 date: 2009-09-22 15:45:50 +0000
 aliases:
   - "/2009/09/inundatie-pe-twitter-și-trenduri-de-bucuresti/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["inedit", "twitter"]
 author: titus_capilnean
 ---

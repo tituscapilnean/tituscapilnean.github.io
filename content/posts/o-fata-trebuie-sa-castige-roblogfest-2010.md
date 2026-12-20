@@ -4,7 +4,7 @@ date: 2010-03-12 12:32:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/o-fata-trebuie-sa-castige-roblogfest-2010/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanie"]
 author: titus_capilnean
 ---

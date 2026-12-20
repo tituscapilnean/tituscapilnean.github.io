@@ -4,7 +4,7 @@ date: 2010-10-27 12:00:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/peste-60-din-cititorii-de-bloguri-au-venituri-peste-de-500-lei-pe-luna/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["bloguri", "romania", "trafic", "utilizatori"]
 author: titus_capilnean
 ---

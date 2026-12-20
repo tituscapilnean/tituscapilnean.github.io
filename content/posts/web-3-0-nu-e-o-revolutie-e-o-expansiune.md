@@ -4,7 +4,7 @@ date: 2012-03-05 07:00:26 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/03/web-3-0-nu-e-o-revolutie-e-o-expansiune/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["concept", "idei"]
 author: titus_capilnean
 ---

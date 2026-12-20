@@ -4,7 +4,7 @@ date: 2010-02-15 15:48:30 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/aberatie-romaneasca-ecotaxa-pe-ecopungi/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["eco", "romania"]
 author: titus_capilnean
 ---

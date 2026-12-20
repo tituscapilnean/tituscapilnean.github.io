@@ -3,7 +3,7 @@ title: "Azi am aflat o chestie tare – cad meteori in SUA"
 date: 2009-10-21 12:36:36 +0000
 aliases:
   - "/2009/10/azi-am-aflat-o-chestie-tare-cad-meteori-in-sua/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["social-media", "stire", "twitter"]
 author: titus_capilnean
 ---

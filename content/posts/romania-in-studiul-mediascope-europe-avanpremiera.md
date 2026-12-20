@@ -3,7 +3,7 @@ title: "România în studiul Mediascope Europe – avanpremieră"
 date: 2012-07-09 15:05:08 +0000
 aliases:
   - "/2012/07/romania-in-studiul-mediascope-europe-avanpremiera/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["online"]
 author: titus_capilnean
 ---

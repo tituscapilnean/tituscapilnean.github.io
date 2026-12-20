@@ -4,7 +4,7 @@ date: 2011-03-04 09:10:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/03/listele-de-facebook-si-cum-poti-profita-de-ele/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["cum-sa-faci", "facebook", "liste", "vox-populi"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-09-29 07:30:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/un-mic-fail-gestionat-frumos/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["fail", "mail", "yahoo"]
 author: titus_capilnean
 ---

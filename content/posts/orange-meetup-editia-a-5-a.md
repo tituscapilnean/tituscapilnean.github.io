@@ -4,7 +4,7 @@ date: 2010-03-09 17:31:22 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/orange-meetup-editia-a-5-a/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["live-blog", "online-meetup", "orange-meetup"]
 author: titus_capilnean
 ---

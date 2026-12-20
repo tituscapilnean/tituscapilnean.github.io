@@ -4,7 +4,7 @@ date: 2012-01-13 12:25:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/cum-te-pregatesti-de-angajare-infografic-in-loc-de-cv/"
-categories: ["Uniunea Europeana"]
+categories: ["Romanian", "Uniunea Europeana"]
 tags: ["angajare", "social-media"]
 author: titus_capilnean
 ---

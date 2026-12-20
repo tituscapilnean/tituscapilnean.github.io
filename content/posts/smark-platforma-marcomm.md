@@ -3,7 +3,7 @@ title: "Smark – platforma marcomm"
 date: 2009-05-07 06:01:00 +0000
 aliases:
   - "/2009/05/smark-platforma-marcomm/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["comunicare", "smark"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Disclosure agreement – E-mail fun"
 date: 2010-10-12 12:25:01 +0000
 aliases:
   - "/2010/10/disclosure-agreement-e-mail-fun/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["email"]
 author: titus_capilnean
 ---

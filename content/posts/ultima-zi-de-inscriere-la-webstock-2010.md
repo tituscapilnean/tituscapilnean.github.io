@@ -4,7 +4,7 @@ date: 2010-09-10 11:21:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/ultima-zi-de-inscriere-la-webstock-2010/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["invitatii"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-09-26 14:48:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/09/cum-sa-te-angajezi-doua-pareri-de-la-top-manageri/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["angajare", "cum-sa", "recrutare"]
 author: titus_capilnean
 ---

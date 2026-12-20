@@ -4,7 +4,7 @@ date: 2012-08-29 08:33:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/08/repere-de-activism-online-in-2012/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["2012", "activism", "online"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Caracal strain"
 date: 2009-09-09 21:14:44 +0000
 aliases:
   - "/2009/09/caracal-strain/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

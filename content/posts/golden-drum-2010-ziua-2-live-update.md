@@ -4,7 +4,7 @@ date: 2010-10-07 14:19:47 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/golden-drum-2010-ziua-2-live-update/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: ["2010", "concluzii", "golden-drum"]
 author: titus_capilnean
 ---

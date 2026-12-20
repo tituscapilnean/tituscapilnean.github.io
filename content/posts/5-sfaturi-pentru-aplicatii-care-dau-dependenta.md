@@ -3,7 +3,7 @@ title: "5 sfaturi pentru aplicatii care dau dependenta"
 date: 2012-05-08 11:05:49 +0000
 aliases:
   - "/2012/05/5-sfaturi-pentru-aplicatii-care-dau-dependenta/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["aplicatie", "ghid", "online", "sfaturi"]
 author: titus_capilnean
 ---

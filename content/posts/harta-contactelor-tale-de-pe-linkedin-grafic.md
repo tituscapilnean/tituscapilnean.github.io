@@ -4,7 +4,7 @@ date: 2011-02-10 08:00:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/harta-contactelor-tale-de-pe-linkedin-grafic/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["harta", "linkedin"]
 author: titus_capilnean
 ---

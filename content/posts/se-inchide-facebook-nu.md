@@ -4,7 +4,7 @@ date: 2011-01-10 12:30:10 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/se-inchide-facebook-nu/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "fals", "stire"]
 author: titus_capilnean
 ---

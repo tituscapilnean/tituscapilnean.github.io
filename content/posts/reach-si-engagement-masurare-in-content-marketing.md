@@ -4,7 +4,7 @@ date: 2013-05-15 07:19:27 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/05/reach-si-engagement-masurare-in-content-marketing/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["content", "marketing", "online"]
 author: titus_capilnean
 ---

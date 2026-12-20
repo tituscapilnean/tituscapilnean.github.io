@@ -4,7 +4,7 @@ date: 2010-12-08 08:00:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/skateistan-unul-din-cele-mai-faine-proiecte-de-antreprenoriat-social/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["campanie", "sociala"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

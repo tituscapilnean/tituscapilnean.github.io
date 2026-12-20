@@ -3,7 +3,7 @@ title: "Ce cauta un Online Communication Manager in companie"
 date: 2011-04-06 09:36:38 +0000
 aliases:
   - "/2011/04/ce-cauta-un-online-communication-manager-in-companie/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["carte", "concurs", "premiu"]
 author: titus_capilnean
 ---

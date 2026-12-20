@@ -3,7 +3,7 @@ title: "Prince of Persia – Sands of Time"
 date: 2010-05-20 07:11:52 +0000
 aliases:
   - "/2010/05/prince-of-persia-sands-of-time-2/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["film"]
 author: titus_capilnean
 ---

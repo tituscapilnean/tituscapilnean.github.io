@@ -4,7 +4,7 @@ date: 2010-09-17 09:42:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/concluzii-de-la-webstock-2010/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concluzii"]
 author: titus_capilnean
 ---

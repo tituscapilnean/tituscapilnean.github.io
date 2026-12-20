@@ -3,7 +3,7 @@ title: "Ciclul de somn"
 date: 2009-05-08 13:00:00 +0000
 aliases:
   - "/2009/05/ciclul-de-somn/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["experiment"]
 author: titus_capilnean
 ---

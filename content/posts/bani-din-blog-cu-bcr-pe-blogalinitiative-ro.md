@@ -4,7 +4,7 @@ date: 2011-06-06 16:54:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/bani-din-blog-cu-bcr-pe-blogalinitiative-ro/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "blogal-intiative", "bloggeri", "bloguri", "campanii", "refinantare"]
 author: titus_capilnean
 ---

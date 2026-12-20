@@ -4,7 +4,7 @@ date: 2013-11-14 16:55:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/11/new-kopel-varza-care-m-a-pus-in-dificultate/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["print"]
 author: titus_capilnean
 ---

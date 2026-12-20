@@ -4,7 +4,7 @@ date: 2010-10-22 10:10:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/starbucks-lanseaza-propriul-digital-network-impreuna-cu-yahoo/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["yahoo"]
 author: titus_capilnean
 ---

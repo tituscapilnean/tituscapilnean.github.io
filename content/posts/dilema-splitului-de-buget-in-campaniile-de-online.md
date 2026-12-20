@@ -4,7 +4,7 @@ date: 2012-10-23 09:25:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/dilema-splitului-de-buget-in-campaniile-de-online/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["campanii", "roi", "social-media"]
 author: titus_capilnean
 ---

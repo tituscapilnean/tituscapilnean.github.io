@@ -4,7 +4,7 @@ date: 2010-12-06 07:00:18 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/12/ce-se-intampla-cu-promotionalele-de-la-evenimente/"
-categories: ["Evenimente", "Marketing"]
+categories: ["Romanian", "Evenimente", "Marketing"]
 tags: ["conferinta", "promotii", "sondaj"]
 author: titus_capilnean
 ---

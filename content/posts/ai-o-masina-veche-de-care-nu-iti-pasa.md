@@ -4,7 +4,7 @@ date: 2010-05-04 23:07:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/ai-o-masina-veche-de-care-nu-iti-pasa/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["festival", "masina"]
 author: titus_capilnean
 ---

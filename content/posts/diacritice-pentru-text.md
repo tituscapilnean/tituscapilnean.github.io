@@ -3,7 +3,7 @@ title: "Diacritice pentru text"
 date: 2009-06-04 18:55:00 +0000
 aliases:
   - "/2009/06/diacritice-pentru-text/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["util"]
 author: titus_capilnean
 ---

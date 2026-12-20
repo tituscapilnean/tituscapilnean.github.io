@@ -3,7 +3,7 @@ title: "Capital – E nevoie de educație financiară atât acasă, cât și în
 date: 2016-05-17 10:43:44 +0000
 aliases:
   - "/2016/05/capital-e-nevoie-de-educatie-financiara-atat-acasa-cat-si-in-diaspora/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["diaspora", "educatie-financiara", "transfergo"]
 author: titus_capilnean
 ---

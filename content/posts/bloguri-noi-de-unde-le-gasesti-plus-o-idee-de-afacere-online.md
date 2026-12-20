@@ -4,7 +4,7 @@ date: 2011-02-11 14:56:32 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2011/02/bloguri-noi-de-unde-le-gasesti-plus-o-idee-de-afacere-online/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["antreprenoriat"]
 author: titus_capilnean
 ---

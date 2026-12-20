@@ -4,7 +4,7 @@ date: 2011-07-02 14:54:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/cel-mai-bun-ghid-pentru-barcelona/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["barcelona", "city-break", "ghid", "paravion"]
 author: titus_capilnean
 ---

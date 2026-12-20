@@ -3,7 +3,7 @@ title: "Una pe zi – Mesajul e explicit aici"
 date: 2009-08-09 09:42:39 +0000
 aliases:
   - "/2009/08/una-pe-zi-mesajul-e-explicit-aici/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["sex", "weekend"]
 author: titus_capilnean
 ---

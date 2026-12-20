@@ -3,7 +3,7 @@ title: "M-as da cu Citroen DS3 prin Bucuresti"
 date: 2011-04-29 05:59:23 +0000
 aliases:
   - "/2011/04/m-as-da-cu-citroen-ds3-prin-bucuresti/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bloggeri", "bucuresti", "concurs"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-05-13 07:49:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/05/uk-si-us-lectii-de-comunicare-politica-pe-online/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["comunicare", "digital", "internet", "online", "politica"]
 author: titus_capilnean
 ---

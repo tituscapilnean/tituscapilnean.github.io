@@ -4,7 +4,7 @@ date: 2011-01-19 09:00:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/cum-se-foloseste-suggest-to-friends-de-pe-facebook-ghid-de-bun-simt/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["cum-sa-faci", "facebook", "ghid"]
 author: titus_capilnean
 ---

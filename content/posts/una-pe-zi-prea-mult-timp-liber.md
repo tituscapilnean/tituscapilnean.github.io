@@ -3,7 +3,7 @@ title: "Una pe zi – Prea mult timp liber"
 date: 2010-06-29 11:18:23 +0000
 aliases:
   - "/2010/06/una-pe-zi-prea-mult-timp-liber/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["telecom"]
 author: titus_capilnean
 ---

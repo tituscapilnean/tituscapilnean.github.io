@@ -3,7 +3,7 @@ title: "35% dintre pacienti au nevoie de un nou tratament in urma interventiilor
 date: 2012-03-06 10:41:18 +0000
 aliases:
   - "/2012/03/35-dintre-pacienti-au-nevoie-de-un-nou-tratament-in-urma-interventiilor-dentare-esuate/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["concurs", "dentestet", "dentist"]
 author: titus_capilnean
 ---

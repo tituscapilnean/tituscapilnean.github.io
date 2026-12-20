@@ -4,7 +4,7 @@ date: 2009-08-13 12:05:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/word-interzis-la-vanzare-in-sua/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["anunt", "international", "microsoft", "stire"]
 author: titus_capilnean
 ---

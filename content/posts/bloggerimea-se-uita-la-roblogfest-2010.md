@@ -4,7 +4,7 @@ date: 2010-02-25 09:12:27 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/bloggerimea-se-uita-la-roblogfest-2010/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bloggeri", "blogosfera", "concurs"]
 author: titus_capilnean
 ---

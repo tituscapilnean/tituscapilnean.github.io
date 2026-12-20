@@ -3,7 +3,7 @@ title: "10 lucruri care scot din sarite un blogger"
 date: 2011-07-05 06:00:07 +0000
 aliases:
   - "/2011/07/10-lucruri-care-scot-din-sarite-un-blogger/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["bloggeri", "oameni", "social-media"]
 author: titus_capilnean
 ---

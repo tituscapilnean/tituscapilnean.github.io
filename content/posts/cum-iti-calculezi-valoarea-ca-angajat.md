@@ -4,7 +4,7 @@ date: 2013-07-02 09:45:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/cum-iti-calculezi-valoarea-ca-angajat/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: []
 author: titus_capilnean
 ---

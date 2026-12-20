@@ -3,7 +3,7 @@ title: "Te ia din WC-ul barului – Romtelecom Midnight"
 date: 2009-06-29 19:00:00 +0000
 aliases:
   - "/2009/06/te-ia-din-wc-ul-barului-romtelecom-midnight/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv", "ooh"]
 author: titus_capilnean
 ---

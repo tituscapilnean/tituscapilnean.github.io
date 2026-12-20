@@ -3,7 +3,7 @@ title: "Cum reincarci online cartela prepay prin PayPal?"
 date: 2011-06-08 14:18:42 +0000
 aliases:
   - "/2011/06/cum-reincarci-online-cartela-prepay-prin-paypal/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-07-01 06:00:24 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/webinarii-de-educatie-financiara-v/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "campanie", "cum-sa", "refinantare", "sfaturi"]
 author: titus_capilnean
 ---

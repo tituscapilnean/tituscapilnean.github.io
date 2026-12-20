@@ -4,7 +4,7 @@ date: 2011-10-05 07:04:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/idei-de-la-iab-forum-2011/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["iab-forum", "online", "romania"]
 author: titus_capilnean
 ---

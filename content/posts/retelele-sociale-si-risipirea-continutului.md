@@ -3,7 +3,7 @@ title: "Rețelele sociale și risipirea conținutului"
 date: 2012-03-27 08:37:44 +0000
 aliases:
   - "/2012/03/retelele-sociale-si-risipirea-continutului/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blog", "continut", "share"]
 author: titus_capilnean
 ---

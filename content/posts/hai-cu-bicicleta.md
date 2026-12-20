@@ -3,7 +3,7 @@ title: "Hai sa te misti cu bicicleta"
 date: 2009-09-30 08:19:32 +0000
 aliases:
   - "/2009/09/hai-cu-bicicleta/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bicicleta", "concurs", "sport"]
 author: titus_capilnean
 ---

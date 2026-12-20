@@ -3,7 +3,7 @@ title: "Fara muzica de 2 zile"
 date: 2010-02-17 14:17:24 +0000
 aliases:
   - "/2010/02/fara-muzica-de-2-zile/"
-categories: ["Cu telefonul"]
+categories: ["Romanian", "Cu telefonul"]
 tags: ["muzica", "personal"]
 author: titus_capilnean
 ---

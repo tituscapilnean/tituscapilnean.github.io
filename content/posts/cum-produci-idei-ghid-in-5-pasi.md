@@ -3,7 +3,7 @@ title: "Cum produci idei – ghid in 5 pasi"
 date: 2012-06-11 15:27:17 +0000
 aliases:
   - "/2012/06/cum-produci-idei-ghid-in-5-pasi/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["idei"]
 author: titus_capilnean
 ---

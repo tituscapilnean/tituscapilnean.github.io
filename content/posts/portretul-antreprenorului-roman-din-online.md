@@ -4,7 +4,7 @@ date: 2010-11-22 12:44:54 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/portretul-antreprenorului-roman-din-online/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "antreprenoriat", "concluzii", "studiu"]
 author: titus_capilnean
 ---

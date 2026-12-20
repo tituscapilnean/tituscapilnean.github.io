@@ -3,7 +3,7 @@ title: "De ce merita sa te porti civilizat pe internet(si nu numai)"
 date: 2010-08-16 10:16:46 +0000
 aliases:
   - "/2010/08/de-ce-merita-sa-te-porti-civilizat-pe-internetsi-nu-numai/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bloguri", "personal"]
 author: titus_capilnean
 ---

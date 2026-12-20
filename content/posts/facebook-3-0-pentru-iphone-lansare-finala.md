@@ -4,7 +4,7 @@ date: 2009-08-28 05:40:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/facebook-3-0-pentru-iphone-lansare-finala/"
-categories: ["Cu telefonul", "Social Media"]
+categories: ["Romanian", "Cu telefonul", "Social Media"]
 tags: ["anunt", "aplicatie", "client", "facebook", "recomandare"]
 author: titus_capilnean
 ---

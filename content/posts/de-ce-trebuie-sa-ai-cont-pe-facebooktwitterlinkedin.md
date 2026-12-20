@@ -4,7 +4,7 @@ date: 2011-02-08 08:20:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/de-ce-trebuie-sa-ai-cont-pe-facebooktwitterlinkedin/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["facebook", "social-media"]
 author: titus_capilnean
 ---

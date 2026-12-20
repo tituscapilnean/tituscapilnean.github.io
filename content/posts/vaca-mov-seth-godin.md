@@ -3,7 +3,7 @@ title: "Vaca mov – Seth Godin"
 date: 2009-05-06 14:58:00 +0000
 aliases:
   - "/2009/05/vaca-mov-seth-godin/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "inedit", "inovatie"]
 author: titus_capilnean
 ---

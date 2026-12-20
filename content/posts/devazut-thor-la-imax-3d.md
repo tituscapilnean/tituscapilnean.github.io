@@ -4,7 +4,7 @@ date: 2011-05-06 09:58:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/devazut-thor-la-imax-3d/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film", "imax", "samsung"]
 author: titus_capilnean
 ---

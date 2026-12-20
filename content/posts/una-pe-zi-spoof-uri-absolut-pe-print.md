@@ -3,7 +3,7 @@ title: "Una pe zi – Spoof-uri Absolut pe print"
 date: 2009-09-14 13:02:53 +0000
 aliases:
   - "/2009/09/una-pe-zi-spoof-uri-absolut-pe-print/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["print", "spoof"]
 author: titus_capilnean
 ---

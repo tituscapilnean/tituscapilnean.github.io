@@ -3,7 +3,7 @@ title: "Connect | FB – live de la Novotel"
 date: 2010-07-16 07:29:46 +0000
 aliases:
   - "/2010/07/connect-fb-live-de-la-novotel/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "facebook"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

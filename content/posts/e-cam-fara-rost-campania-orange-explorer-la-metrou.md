@@ -4,7 +4,7 @@ date: 2012-07-24 09:11:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/07/e-cam-fara-rost-campania-orange-explorer-la-metrou/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["metrou", "orange"]
 author: titus_capilnean
 ---

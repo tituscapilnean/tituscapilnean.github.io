@@ -3,7 +3,7 @@ title: "Sala de Lectura"
 date: 2009-04-26 04:03:00 +0000
 aliases:
   - "/2009/04/sala-de-lectura/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bucuresti", "locuri-de-blog", "recomandare"]
 author: titus_capilnean
 ---

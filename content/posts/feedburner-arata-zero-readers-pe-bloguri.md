@@ -3,7 +3,7 @@ title: "Feedburner arata zero readers pe bloguri"
 date: 2012-09-21 09:23:25 +0000
 aliases:
   - "/2012/09/feedburner-arata-zero-readers-pe-bloguri/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["fail"]
 author: titus_capilnean
 ---

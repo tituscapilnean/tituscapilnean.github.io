@@ -4,7 +4,7 @@ date: 2009-11-16 13:41:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/tedx-bucharest-live-online-videoclipuri/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["filmari", "tedx", "tedxbucharest", "videoclipuri"]
 author: titus_capilnean
 ---

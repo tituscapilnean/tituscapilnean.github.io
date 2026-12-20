@@ -4,7 +4,7 @@ date: 2013-05-07 15:27:07 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2013/05/diferenta-pe-care-o-face-internetul/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["internet"]
 author: titus_capilnean
 ---

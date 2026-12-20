@@ -4,7 +4,7 @@ date: 2013-06-27 09:23:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/06/studiu-jumatate-din-organizatiile-europene-nu-masoara-impactul-social-media/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["social-media", "studiu"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

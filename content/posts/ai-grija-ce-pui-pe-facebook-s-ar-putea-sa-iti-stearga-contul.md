@@ -3,7 +3,7 @@ title: "Ai grija ce pui pe Facebook, s-ar putea sa iti stearga contul!"
 date: 2010-11-18 07:00:21 +0000
 aliases:
   - "/2010/11/ai-grija-ce-pui-pe-facebook-s-ar-putea-sa-iti-stearga-contul/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "web-2.0"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-02-01 08:23:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/community-building-e-un-concept-gresit/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["comunitate", "cum-sa", "social-media", "trenduri"]
 author: titus_capilnean
 ---

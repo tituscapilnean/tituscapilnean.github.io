@@ -3,7 +3,7 @@ title: "Una pe zi – Resident evil cu pizza"
 date: 2010-09-21 15:26:38 +0000
 aliases:
   - "/2010/09/una-pe-zi-resident-evil-cu-pizza/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

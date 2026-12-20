@@ -3,7 +3,7 @@ title: "Promotiile Acum – Live – Cum se câștigă un EFFIE"
 date: 2009-07-09 12:24:00 +0000
 aliases:
   - "/2009/07/promotiile-acum-live-cum-se-caștiga-un-effie/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog", "promotii", "smark"]
 author: titus_capilnean
 ---

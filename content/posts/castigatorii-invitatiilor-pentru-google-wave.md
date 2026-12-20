@@ -3,7 +3,7 @@ title: "Castigatorii invitatiilor pentru Google Wave"
 date: 2009-10-02 15:47:58 +0000
 aliases:
   - "/2009/10/castigatorii-invitatiilor-pentru-google-wave/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["castigatori", "google-wave", "invitatii"]
 author: titus_capilnean
 ---

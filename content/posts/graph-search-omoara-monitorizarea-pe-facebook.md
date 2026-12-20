@@ -4,7 +4,7 @@ date: 2013-07-25 10:40:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/graph-search-omoara-monitorizarea-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

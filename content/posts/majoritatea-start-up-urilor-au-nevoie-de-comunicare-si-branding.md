@@ -4,7 +4,7 @@ date: 2012-10-10 11:47:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/majoritatea-start-up-urilor-au-nevoie-de-comunicare-si-branding/"
-categories: ["Evenimente", "Online Training"]
+categories: ["Romanian", "Evenimente", "Online Training"]
 tags: ["branding", "comunicare", "online"]
 author: titus_capilnean
 ---

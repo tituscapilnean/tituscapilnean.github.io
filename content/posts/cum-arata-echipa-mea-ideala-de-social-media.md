@@ -4,7 +4,7 @@ date: 2011-02-28 20:27:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/cum-arata-echipa-mea-ideala-de-social-media/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["job", "social-media"]
 author: titus_capilnean
 ---

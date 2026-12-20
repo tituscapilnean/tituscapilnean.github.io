@@ -4,7 +4,7 @@ date: 2009-10-11 15:07:56 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/una-pe-zi-monstru-paros-si-ford-ka/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["ford-ka", "monstru-paros", "noaptea-devoratorilor-de-publicitate"]
 author: titus_capilnean
 ---

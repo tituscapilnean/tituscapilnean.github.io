@@ -4,7 +4,7 @@ date: 2011-06-07 10:04:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/de-la-utilizator-de-internet-la-client-cum-faci-trecerea/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["online", "prezentare", "social-media", "training"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

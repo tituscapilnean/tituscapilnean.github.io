@@ -3,7 +3,7 @@ title: "Una pe zi – cu helpdeskuri"
 date: 2009-10-01 15:19:43 +0000
 aliases:
   - "/2009/10/una-pe-zi-cu-helpdeskuri/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

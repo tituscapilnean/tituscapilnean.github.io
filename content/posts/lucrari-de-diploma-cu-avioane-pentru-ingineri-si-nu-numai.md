@@ -4,7 +4,7 @@ date: 2012-12-10 10:07:29 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/12/lucrari-de-diploma-cu-avioane-pentru-ingineri-si-nu-numai/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

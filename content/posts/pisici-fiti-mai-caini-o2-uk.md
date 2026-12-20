@@ -4,7 +4,7 @@ date: 2013-07-09 09:05:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/pisici-fiti-mai-caini-o2-uk/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["campanie", "integrare", "mobil", "uk"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

@@ -3,7 +3,7 @@ title: "Una pe zi – Vodafone si agatatul pe net"
 date: 2009-10-23 14:35:17 +0000
 aliases:
   - "/2009/10/una-pe-zi-vodafone-si-agatatul-pe-net/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["vodafone"]
 author: titus_capilnean
 ---

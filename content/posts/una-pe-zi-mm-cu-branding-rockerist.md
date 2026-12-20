@@ -4,7 +4,7 @@ date: 2009-10-09 10:59:24 +0000
 aliases:
   - "/2009/10/una-pe-zi-mm-cu-branding-rockerist-2/"
   - "/2009/10/una-pe-zi-mm-cu-branding-rockerist/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-07-30 12:40:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/shortlisted-la-digital-communication-awards-2013-cu-rosia-montana/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["rosia-montana"]
 author: titus_capilnean
 ---

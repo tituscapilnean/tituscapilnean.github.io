@@ -3,7 +3,7 @@ title: "Pauza de pranz si pentru canguri"
 date: 2009-09-16 11:46:05 +0000
 aliases:
   - "/2009/09/pauza-de-pranz-si-pentru-canguri/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

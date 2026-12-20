@@ -4,7 +4,7 @@ date: 2010-09-02 08:43:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/idei-de-afaceri-in-vama-veche/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["mare", "vama"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-06-07 08:55:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/06/presa-americana-demasca-programul-prism-serviciile-colecteaza-date-de-pe-net/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["americani", "date"]
 author: titus_capilnean
 ---

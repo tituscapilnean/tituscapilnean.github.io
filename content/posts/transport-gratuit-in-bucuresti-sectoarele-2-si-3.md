@@ -4,7 +4,7 @@ date: 2013-03-27 15:29:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/transport-gratuit-in-bucuresti-sectoarele-2-si-3/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bucuresti", "gratis"]
 author: titus_capilnean
 ---

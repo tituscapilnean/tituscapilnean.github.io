@@ -4,7 +4,7 @@ date: 2013-02-07 08:43:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/cum-fac-un-infografic/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["cum-sa", "infografice"]
 author: titus_capilnean
 ---

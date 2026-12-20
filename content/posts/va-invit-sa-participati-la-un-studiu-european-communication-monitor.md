@@ -4,7 +4,7 @@ date: 2013-03-15 14:24:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/va-invit-sa-participati-la-un-studiu-european-communication-monitor/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["2013", "europa", "invitatie", "studiu"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-06-10 06:49:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/06/cateva-idei-despre-hong-kong/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["mba", "vizita"]
 author: titus_capilnean
 ---

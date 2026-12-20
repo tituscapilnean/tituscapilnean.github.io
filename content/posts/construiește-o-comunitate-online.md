@@ -3,7 +3,7 @@ title: "Construiește o comunitate online"
 date: 2009-06-14 19:30:00 +0000
 aliases:
   - "/2009/06/construiește-o-comunitate-online/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["comunitate", "management", "online"]
 author: titus_capilnean
 ---

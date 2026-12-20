@@ -3,7 +3,7 @@ title: "Una pe zi – O sun pe Mirela, mai ieftin ca Cola"
 date: 2009-09-20 08:33:23 +0000
 aliases:
   - "/2009/09/una-pe-zi-o-sun-pe-mirela-mai-ieftin-ca-cola/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["telecom"]
 author: titus_capilnean
 ---

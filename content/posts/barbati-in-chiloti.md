@@ -3,7 +3,7 @@ title: "Barbati in chiloti"
 date: 2010-02-10 19:09:16 +0000
 aliases:
   - "/2010/02/barbati-in-chiloti/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["campanie", "superbowl"]
 author: titus_capilnean
 ---

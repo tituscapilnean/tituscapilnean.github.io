@@ -3,7 +3,7 @@ title: "1 Octombrie – ultima zi de concurs TEDxBucharest"
 date: 2009-09-28 12:03:44 +0000
 aliases:
   - "/2009/09/1-octombrie-ultima-zi-de-concurs-tedxbucharest/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

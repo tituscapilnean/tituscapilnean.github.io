@@ -4,7 +4,7 @@ date: 2012-11-13 10:15:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/11/cum-arata-ideile-castigatoare/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["creatie", "idei"]
 author: titus_capilnean
 ---

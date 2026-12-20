@@ -4,7 +4,7 @@ date: 2014-02-10 07:02:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/02/world-information-architecture-day-in-romania/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["digital", "eveniment"]
 author: titus_capilnean
 ---

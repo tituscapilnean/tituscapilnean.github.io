@@ -4,7 +4,7 @@ date: 2012-04-26 13:48:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/04/cum-sa-gasesti-locuri-de-iesit-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["cum-sa", "facebook"]
 author: titus_capilnean
 ---

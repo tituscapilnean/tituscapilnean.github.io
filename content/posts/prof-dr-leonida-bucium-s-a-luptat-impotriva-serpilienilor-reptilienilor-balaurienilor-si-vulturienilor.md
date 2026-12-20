@@ -4,7 +4,7 @@ date: 2011-01-05 08:00:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/prof-dr-leonida-bucium-s-a-luptat-impotriva-serpilienilor-reptilienilor-balaurienilor-si-vulturienilor/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanie", "facebook", "viral", "youtube"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Raport Technorati: site-ul e rege când vine vorba de încredere"
 date: 2013-03-26 10:43:54 +0000
 aliases:
   - "/2013/03/raport-technorati-site-ul-e-rege-cand-vine-vorba-de-incredere/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["2012", "digital", "raport"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

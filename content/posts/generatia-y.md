@@ -3,7 +3,7 @@ title: "Generatia Y"
 date: 2009-07-13 05:38:17 +0000
 aliases:
   - "/2009/07/generatia-y/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["job", "management", "tineri"]
 author: titus_capilnean
 ---

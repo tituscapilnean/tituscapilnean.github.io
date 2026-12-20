@@ -4,7 +4,7 @@ date: 2010-05-10 07:11:46 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/05/cateva-sugestii-pentru-lecturi-urbane/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

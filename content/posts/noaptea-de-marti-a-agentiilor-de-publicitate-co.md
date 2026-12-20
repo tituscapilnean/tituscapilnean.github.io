@@ -4,7 +4,7 @@ date: 2010-09-27 07:46:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/noaptea-de-marti-a-agentiilor-de-publicitate-co/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["agentie"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

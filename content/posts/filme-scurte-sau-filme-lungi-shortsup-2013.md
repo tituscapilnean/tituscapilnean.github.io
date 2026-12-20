@@ -4,7 +4,7 @@ date: 2013-05-30 08:59:54 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/05/filme-scurte-sau-filme-lungi-shortsup-2013/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

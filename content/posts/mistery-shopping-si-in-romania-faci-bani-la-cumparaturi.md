@@ -4,7 +4,7 @@ date: 2013-09-10 09:30:18 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/09/mistery-shopping-si-in-romania-faci-bani-la-cumparaturi/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["marketing"]
 author: titus_capilnean
 ---

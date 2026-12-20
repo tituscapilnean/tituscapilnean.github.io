@@ -4,7 +4,7 @@ date: 2010-09-16 06:28:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/webstock-2010-live-update/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["live-blog"]
 author: titus_capilnean
 ---

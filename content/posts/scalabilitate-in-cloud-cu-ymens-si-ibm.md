@@ -4,7 +4,7 @@ date: 2012-11-29 18:46:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/11/scalabilitate-in-cloud-cu-ymens-si-ibm/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: []
 author: titus_capilnean
 ---

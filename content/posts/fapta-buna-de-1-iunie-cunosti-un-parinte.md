@@ -4,7 +4,7 @@ date: 2011-05-11 11:30:04 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/05/fapta-buna-de-1-iunie-cunosti-un-parinte/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["copii", "fapta-buna", "zibo"]
 author: titus_capilnean
 ---

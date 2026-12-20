@@ -3,7 +3,7 @@ title: "4 ingrediente pentru Harlem Shake și alte asemenea virale"
 date: 2013-02-18 08:48:21 +0000
 aliases:
   - "/2013/02/4-ingrediente-pentru-harlem-shake-si-alte-asemenea-virale/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["cum-sa", "viral"]
 author: titus_capilnean
 ---

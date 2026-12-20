@@ -4,7 +4,7 @@ date: 2010-02-18 16:17:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/acum-si-pentru-totdeauna-lipici/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["print"]
 author: titus_capilnean
 ---

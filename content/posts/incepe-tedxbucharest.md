@@ -4,7 +4,7 @@ date: 2009-10-16 06:05:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/10/incepe-tedxbucharest/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

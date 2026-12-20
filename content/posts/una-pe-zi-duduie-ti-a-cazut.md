@@ -3,7 +3,7 @@ title: "Una pe zi – Duduie, ti-a cazut…"
 date: 2009-09-21 12:59:49 +0000
 aliases:
   - "/2009/09/una-pe-zi-duduie-ti-a-cazut/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["video"]
 author: titus_capilnean
 ---

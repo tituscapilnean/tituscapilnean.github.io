@@ -4,7 +4,7 @@ date: 2010-01-26 18:26:30 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/viata-multilayer-dualcore/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["concurs", "personal", "viata"]
 author: titus_capilnean
 ---

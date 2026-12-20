@@ -3,7 +3,7 @@ title: "Berea creativa – Brahma"
 date: 2009-06-05 11:57:00 +0000
 aliases:
   - "/2009/06/berea-creativa-brahma/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bere", "creativ", "distractiv"]
 author: titus_capilnean
 ---

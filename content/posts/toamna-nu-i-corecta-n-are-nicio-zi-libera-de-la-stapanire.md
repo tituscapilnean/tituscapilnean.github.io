@@ -4,7 +4,7 @@ date: 2013-09-05 13:21:02 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/09/toamna-nu-i-corecta-n-are-nicio-zi-libera-de-la-stapanire/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["1-mai", "online"]
 author: titus_capilnean
 ---

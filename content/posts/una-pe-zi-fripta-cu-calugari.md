@@ -3,7 +3,7 @@ title: "Una pe zi – Fripta cu calugari"
 date: 2009-08-23 19:14:48 +0000
 aliases:
   - "/2009/08/una-pe-zi-fripta-cu-calugari/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

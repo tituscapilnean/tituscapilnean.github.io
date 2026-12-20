@@ -4,7 +4,7 @@ date: 2010-09-14 10:25:33 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/mai-scriu-si-prin-alte-parti/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "training"]
 author: titus_capilnean
 ---

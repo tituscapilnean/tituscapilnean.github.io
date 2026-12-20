@@ -4,7 +4,7 @@ date: 2009-11-04 09:04:44 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/11/ronewmedia-vazut-printr-un-hashtag/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["analiza", "hashtag", "ronewmedia", "twitter"]
 author: titus_capilnean
 ---

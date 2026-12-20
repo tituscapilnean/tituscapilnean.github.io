@@ -3,7 +3,7 @@ title: "Social Media Economics"
 date: 2010-05-06 12:17:18 +0000
 aliases:
   - "/2010/05/social-media-economics/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["statistici"]
 author: titus_capilnean
 ---

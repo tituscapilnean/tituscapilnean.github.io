@@ -4,7 +4,7 @@ date: 2009-07-31 15:34:54 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/rotwitter-numere/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "date", "online", "twitter"]
 author: titus_capilnean
 ---

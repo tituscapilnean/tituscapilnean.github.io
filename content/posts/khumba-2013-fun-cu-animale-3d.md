@@ -4,7 +4,7 @@ date: 2013-11-20 12:46:26 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/11/khumba-2013-fun-cu-animale-3d/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["3d", "film"]
 author: titus_capilnean
 ---

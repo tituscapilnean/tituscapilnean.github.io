@@ -4,7 +4,7 @@ date: 2010-10-13 12:10:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/de-ce-tedxbucharest-e-un-eveniment-la-care-trebuie-sa-participi/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

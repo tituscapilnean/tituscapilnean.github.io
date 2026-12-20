@@ -3,7 +3,7 @@ title: "Una pe zi – Cainele versus un Quattro"
 date: 2009-08-27 13:53:36 +0000
 aliases:
   - "/2009/08/una-pe-zi-cainele-versus-un-quattro/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

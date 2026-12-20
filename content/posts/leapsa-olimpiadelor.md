@@ -3,7 +3,7 @@ title: "Leapsa Olimpiadelor"
 date: 2009-04-06 05:40:00 +0000
 aliases:
   - "/2009/04/leapsa-olimpiadelor/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "leapsa", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

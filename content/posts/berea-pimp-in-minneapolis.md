@@ -3,7 +3,7 @@ title: "Berea Pimp – in Minneapolis"
 date: 2009-06-10 20:43:00 +0000
 aliases:
   - "/2009/06/berea-pimp-in-minneapolis/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bere", "distractiv", "sexy"]
 author: titus_capilnean
 ---

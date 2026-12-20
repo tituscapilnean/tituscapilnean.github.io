@@ -4,7 +4,7 @@ date: 2012-04-05 14:51:49 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2012/04/da-praful-jos-de-pe-comunicatul-de-presa/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["idei", "pr"]
 author: titus_capilnean
 ---

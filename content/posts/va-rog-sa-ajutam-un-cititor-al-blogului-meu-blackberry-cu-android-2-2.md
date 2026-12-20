@@ -4,7 +4,7 @@ date: 2011-02-03 13:35:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/va-rog-sa-ajutam-un-cititor-al-blogului-meu-blackberry-cu-android-2-2/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["comunitate"]
 author: titus_capilnean
 ---

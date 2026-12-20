@@ -3,7 +3,7 @@ title: "AdCouture – 4 Mai"
 date: 2009-05-06 05:00:00 +0000
 aliases:
   - "/2009/05/adcouture-4-mai/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "emisiune"]
 author: titus_capilnean
 ---

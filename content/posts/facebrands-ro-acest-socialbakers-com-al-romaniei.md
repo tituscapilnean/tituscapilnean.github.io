@@ -4,7 +4,7 @@ date: 2011-01-06 14:13:33 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/facebrands-ro-acest-socialbakers-com-al-romaniei/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "statistici"]
 author: titus_capilnean
 ---

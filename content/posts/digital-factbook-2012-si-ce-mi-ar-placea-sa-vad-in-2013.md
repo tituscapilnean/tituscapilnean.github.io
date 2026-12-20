@@ -4,7 +4,7 @@ date: 2012-07-10 13:15:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/07/digital-factbook-2012-si-ce-mi-ar-placea-sa-vad-in-2013/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: []
 author: titus_capilnean
 ---

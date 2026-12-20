@@ -4,7 +4,7 @@ date: 2012-01-10 11:44:48 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/ce-ti-doresc-eu-tie-dulce-adserver/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["online", "romania"]
 author: titus_capilnean
 ---

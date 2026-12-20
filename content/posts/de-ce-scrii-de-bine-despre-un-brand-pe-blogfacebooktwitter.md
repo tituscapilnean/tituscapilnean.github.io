@@ -4,7 +4,7 @@ date: 2010-11-01 08:31:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/de-ce-scrii-de-bine-despre-un-brand-pe-blogfacebooktwitter/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["bloguri", "branduri", "facebook", "motive", "twitter"]
 author: titus_capilnean
 ---

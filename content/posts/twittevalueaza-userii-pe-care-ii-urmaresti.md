@@ -4,7 +4,7 @@ date: 2009-07-14 19:28:29 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/twittevalueaza-userii-pe-care-ii-urmaresti/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["comunicare", "dileme", "online", "twitter"]
 author: titus_capilnean
 ---

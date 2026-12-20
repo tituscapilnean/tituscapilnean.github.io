@@ -4,7 +4,7 @@ date: 2009-07-31 09:56:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/explicatie-scurta-al-2-lea-razboi-mondial/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "distractiv", "razboi", "vineri"]
 author: titus_capilnean
 ---

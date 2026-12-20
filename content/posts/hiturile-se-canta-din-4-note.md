@@ -3,7 +3,7 @@ title: "Hiturile se canta din 4 note"
 date: 2010-06-03 10:42:55 +0000
 aliases:
   - "/2010/06/hiturile-se-canta-din-4-note/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

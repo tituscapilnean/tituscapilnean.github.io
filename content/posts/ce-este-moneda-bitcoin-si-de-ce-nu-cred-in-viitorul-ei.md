@@ -4,7 +4,7 @@ date: 2013-08-14 09:08:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/08/ce-este-moneda-bitcoin-si-de-ce-nu-cred-in-viitorul-ei/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["investitii"]
 author: titus_capilnean
 ---

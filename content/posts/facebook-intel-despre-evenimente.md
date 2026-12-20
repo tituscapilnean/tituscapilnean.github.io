@@ -4,7 +4,7 @@ date: 2010-06-08 19:02:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/facebook-intel-despre-evenimente/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["evenimente", "facebook", "liste"]
 author: titus_capilnean
 ---

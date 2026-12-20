@@ -4,7 +4,7 @@ date: 2010-12-22 13:36:54 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/ia-sa-vedem-ce-va-fi-cool-in-2011/"
-categories: ["Marketing", "Publicitate", "Social Media"]
+categories: ["Romanian", "Marketing", "Publicitate", "Social Media"]
 tags: ["2011", "trenduri"]
 author: titus_capilnean
 ---

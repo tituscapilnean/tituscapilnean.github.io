@@ -3,7 +3,7 @@ title: "Cum ar fi trebuit sa arate comunicatul de presa despre RoTLD"
 date: 2010-03-08 10:29:18 +0000
 aliases:
   - "/2010/03/cum-ar-fi-trebuit-sa-arate-comunicatul-de-presa-despre-rotld/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["comunicare"]
 author: titus_capilnean
 ---

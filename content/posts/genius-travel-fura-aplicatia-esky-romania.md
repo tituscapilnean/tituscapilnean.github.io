@@ -4,7 +4,7 @@ date: 2014-03-07 17:18:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/03/genius-travel-fura-aplicatia-esky-romania/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["aplicatie", "furt", "online"]
 author: titus_capilnean
 ---

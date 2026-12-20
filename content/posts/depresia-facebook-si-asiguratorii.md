@@ -4,7 +4,7 @@ date: 2009-11-23 13:18:03 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/depresia-facebook-si-asiguratorii/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "fail", "job", "vacanta"]
 author: titus_capilnean
 ---

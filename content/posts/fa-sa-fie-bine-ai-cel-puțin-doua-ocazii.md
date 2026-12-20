@@ -4,7 +4,7 @@ date: 2010-12-10 06:57:00 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/12/fa-sa-fie-bine-ai-cel-puțin-doua-ocazii/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "craciun"]
 author: titus_capilnean
 ---

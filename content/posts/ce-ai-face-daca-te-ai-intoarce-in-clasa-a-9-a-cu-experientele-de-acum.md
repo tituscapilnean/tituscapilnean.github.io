@@ -3,7 +3,7 @@ title: "Ce ai face dacă te-ai întoarce în clasa a 9-a cu experiențele de acu
 date: 2010-12-19 09:00:54 +0000
 aliases:
   - "/2010/12/ce-ai-face-daca-te-ai-intoarce-in-clasa-a-9-a-cu-experientele-de-acum/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blogging", "leapsa"]
 author: titus_capilnean
 ---

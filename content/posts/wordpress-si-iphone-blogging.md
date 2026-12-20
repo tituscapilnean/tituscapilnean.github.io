@@ -3,7 +3,7 @@ title: "WordPress si iPhone – blogging"
 date: 2009-08-06 09:43:41 +0000
 aliases:
   - "/2009/08/wordpress-si-iphone-blogging/"
-categories: ["Cu telefonul"]
+categories: ["Romanian", "Cu telefonul"]
 tags: ["blogging", "online", "wordpress"]
 author: titus_capilnean
 ---

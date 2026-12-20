@@ -3,7 +3,7 @@ title: "Concursul lui Bobby si LG"
 date: 2009-05-20 15:58:00 +0000
 aliases:
   - "/2009/05/concursul-lui-bobby-si-lg/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concurs", "participare"]
 author: titus_capilnean
 ---

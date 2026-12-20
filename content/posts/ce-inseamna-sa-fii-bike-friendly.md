@@ -4,7 +4,7 @@ date: 2009-08-24 15:35:38 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/08/ce-inseamna-sa-fii-bike-friendly/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["asa-da", "asa-nu", "bucuresti", "cu-bicicleta", "exemplu"]
 author: titus_capilnean
 ---

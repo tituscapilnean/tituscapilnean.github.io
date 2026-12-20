@@ -3,7 +3,7 @@ title: "Noaptea agentiilor la pas motorizat"
 date: 2010-09-29 14:00:26 +0000
 aliases:
   - "/2010/09/noaptea-agentiilor-la-pas-motorizat/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["agentie"]
 author: titus_capilnean
 ---

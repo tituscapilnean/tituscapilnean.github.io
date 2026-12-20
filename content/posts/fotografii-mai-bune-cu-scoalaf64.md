@@ -4,7 +4,7 @@ date: 2012-10-03 06:00:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/fotografii-mai-bune-cu-scoalaf64/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["fotografie", "scoala"]
 author: titus_capilnean
 ---

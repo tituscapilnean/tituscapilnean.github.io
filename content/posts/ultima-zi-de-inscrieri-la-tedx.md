@@ -4,7 +4,7 @@ date: 2009-10-01 08:52:47 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/10/ultima-zi-de-inscrieri-la-tedx/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["concurs", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

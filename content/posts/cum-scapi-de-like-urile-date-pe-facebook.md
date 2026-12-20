@@ -4,7 +4,7 @@ date: 2012-02-19 17:02:24 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/cum-scapi-de-like-urile-date-pe-facebook/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["cum-sa-faci", "facebook", "pagini"]
 author: titus_capilnean
 ---

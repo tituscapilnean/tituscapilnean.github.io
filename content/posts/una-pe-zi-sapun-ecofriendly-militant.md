@@ -4,7 +4,7 @@ date: 2010-01-07 17:55:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/una-pe-zi-sapun-ecofriendly-militant/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

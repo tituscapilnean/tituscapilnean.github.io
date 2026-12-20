@@ -3,7 +3,7 @@ title: "De ce sa nu ii asculti pe cei din jur"
 date: 2009-10-13 07:11:18 +0000
 aliases:
   - "/2009/10/de-ce-sa-nu-ii-asculti-pe-cei-din-jur/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["comics", "ganduri"]
 author: titus_capilnean
 ---

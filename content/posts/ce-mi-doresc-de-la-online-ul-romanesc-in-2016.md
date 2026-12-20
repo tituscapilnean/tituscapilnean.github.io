@@ -4,7 +4,7 @@ date: 2011-06-23 08:16:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/ce-mi-doresc-de-la-online-ul-romanesc-in-2016/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["idei", "leapsa"]
 author: titus_capilnean
 ---

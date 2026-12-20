@@ -3,7 +3,7 @@ title: "Concurs pentru bloggeri"
 date: 2009-10-29 11:30:16 +0000
 aliases:
   - "/2009/10/concurs-pentru-bloggeri/"
-categories: ["Marketing", "Social Media", "Turism"]
+categories: ["Romanian", "Marketing", "Social Media", "Turism"]
 tags: ["blogger", "bloggeri", "concurs", "gratis", "premiu", "snow-explosion", "vacanta"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Cum sa faci o agentie in 5 zile?"
 date: 2010-10-11 08:59:19 +0000
 aliases:
   - "/2010/10/cum-sa-faci-o-agentie-in-5-zile/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["2010", "golden-drum"]
 author: titus_capilnean
 ---

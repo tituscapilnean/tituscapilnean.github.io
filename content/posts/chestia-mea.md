@@ -3,7 +3,7 @@ title: "Chestia mea"
 date: 2009-06-01 03:37:00 +0000
 aliases:
   - "/2009/06/chestia-mea/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["design", "motivational"]
 author: titus_capilnean
 ---

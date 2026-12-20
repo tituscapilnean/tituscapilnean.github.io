@@ -3,7 +3,7 @@ title: "Una pe zi – A luat ceva, nu?"
 date: 2009-08-15 20:34:53 +0000
 aliases:
   - "/2009/08/una-pe-zi-a-luat-ceva-nu/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["spoof"]
 author: titus_capilnean
 ---

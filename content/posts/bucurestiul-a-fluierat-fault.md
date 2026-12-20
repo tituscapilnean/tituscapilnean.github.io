@@ -3,7 +3,7 @@ title: "Bucurestiul a fluierat fault!"
 date: 2009-04-04 13:49:00 +0000
 aliases:
   - "/2009/04/bucurestiul-a-fluierat-fault/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "bucurestiul-fluiera-fault"]
 author: titus_capilnean
 ---

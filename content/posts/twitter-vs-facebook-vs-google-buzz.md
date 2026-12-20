@@ -4,7 +4,7 @@ date: 2010-02-16 08:57:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/twitter-vs-facebook-vs-google-buzz/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["buzz", "facebook", "twitter"]
 author: titus_capilnean
 ---

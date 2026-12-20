@@ -4,7 +4,7 @@ date: 2013-03-14 12:55:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/heineken-a-sarbatorit-140-de-ani-cu-5-camere-interactive/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["heineken", "offline"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-08-04 07:15:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/spam-un-pic-mai-destept/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["anunt", "online", "spam"]
 author: titus_capilnean
 ---

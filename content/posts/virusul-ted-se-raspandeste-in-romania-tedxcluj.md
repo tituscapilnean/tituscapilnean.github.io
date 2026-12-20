@@ -4,7 +4,7 @@ date: 2010-05-07 09:34:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/virusul-ted-se-raspandeste-in-romania-tedxcluj/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["invitatii", "tedx"]
 author: titus_capilnean
 ---

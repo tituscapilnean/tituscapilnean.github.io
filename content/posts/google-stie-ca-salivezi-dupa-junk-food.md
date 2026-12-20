@@ -4,7 +4,7 @@ date: 2012-07-31 12:54:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/07/google-stie-ca-salivezi-dupa-junk-food/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["google", "kfc"]
 author: titus_capilnean
 ---

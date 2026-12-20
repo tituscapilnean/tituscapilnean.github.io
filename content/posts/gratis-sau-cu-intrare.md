@@ -3,7 +3,7 @@ title: "Gratis sau cu intrare?"
 date: 2009-06-07 09:57:00 +0000
 aliases:
   - "/2009/06/gratis-sau-cu-intrare/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["bucuresti"]
 author: titus_capilnean
 ---

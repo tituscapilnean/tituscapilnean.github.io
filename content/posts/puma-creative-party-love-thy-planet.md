@@ -4,7 +4,7 @@ date: 2012-10-26 15:43:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/puma-creative-party-love-thy-planet/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["asa-da", "lansare", "puma", "vox-populi"]
 author: titus_capilnean
 ---

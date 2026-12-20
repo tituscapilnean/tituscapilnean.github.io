@@ -4,7 +4,7 @@ date: 2010-01-14 21:59:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/una-pe-zi-o-fi-pe-bune/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["tigari"]
 author: titus_capilnean
 ---

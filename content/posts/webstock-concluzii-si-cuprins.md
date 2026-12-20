@@ -4,7 +4,7 @@ date: 2009-09-20 11:51:58 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/webstock-concluzii-si-cuprins/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["analiza", "concluzii", "live-blog", "webstock-2009"]
 author: titus_capilnean
 ---

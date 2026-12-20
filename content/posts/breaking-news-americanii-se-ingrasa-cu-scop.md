@@ -4,7 +4,7 @@ date: 2010-03-04 17:07:02 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/breaking-news-americanii-se-ingrasa-cu-scop/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["comics", "distractiv"]
 author: titus_capilnean
 ---

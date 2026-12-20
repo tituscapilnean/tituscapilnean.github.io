@@ -4,7 +4,7 @@ date: 2011-05-27 14:52:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/bcr-transparenta-si-ong-urile/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bcr", "bloggeri", "csr"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Una pe zi – Cel mai ciudat (b)ingle"
 date: 2009-08-06 09:17:19 +0000
 aliases:
   - "/2009/08/una-pe-zi-cel-mai-prost-gingle/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bing"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Cum sa NU faci anunturi de angajare in publicitate"
 date: 2011-09-12 13:06:05 +0000
 aliases:
   - "/2011/09/cum-sa-nu-faci-anunturi-de-angajare-in-publicitate/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["agentii", "asa-nu", "job", "romania"]
 author: titus_capilnean
 ---

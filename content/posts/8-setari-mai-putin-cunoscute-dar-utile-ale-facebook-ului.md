@@ -3,7 +3,7 @@ title: "8 setari mai putin cunoscute, dar utile, ale Facebook-ului"
 date: 2011-01-28 08:28:30 +0000
 aliases:
   - "/2011/01/8-setari-mai-putin-cunoscute-dar-utile-ale-facebook-ului/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["facebook", "vox-populi"]
 author: titus_capilnean
 ---

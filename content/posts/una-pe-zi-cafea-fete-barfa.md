@@ -3,7 +3,7 @@ title: "Una pe zi – Cafea + Fete = barfa"
 date: 2009-09-27 12:11:29 +0000
 aliases:
   - "/2009/09/una-pe-zi-cafea-fete-barfa/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["cafea"]
 author: titus_capilnean
 ---

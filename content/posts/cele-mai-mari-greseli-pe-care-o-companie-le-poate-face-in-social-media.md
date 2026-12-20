@@ -4,7 +4,7 @@ date: 2011-01-18 11:36:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/cele-mai-mari-greseli-pe-care-o-companie-le-poate-face-in-social-media/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["fail", "social-media", "strategie"]
 author: titus_capilnean
 ---

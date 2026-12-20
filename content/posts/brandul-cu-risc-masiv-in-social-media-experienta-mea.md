@@ -4,7 +4,7 @@ date: 2011-08-04 12:52:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/brandul-cu-risc-masiv-in-social-media-experienta-mea/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["brand", "online", "social-media"]
 author: titus_capilnean
 ---

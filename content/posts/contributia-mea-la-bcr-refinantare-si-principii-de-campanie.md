@@ -4,7 +4,7 @@ date: 2011-07-03 15:05:22 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/contributia-mea-la-bcr-refinantare-si-principii-de-campanie/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "blogal-intiative", "campanie", "idei", "refinantare"]
 author: titus_capilnean
 ---

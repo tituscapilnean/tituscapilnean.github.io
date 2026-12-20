@@ -4,7 +4,7 @@ date: 2011-03-14 07:28:33 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/03/cum-se-face-un-sistem-de-raportare-pentru-social-media-i-de-ce-masori/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["cum-sa-faci", "raport", "social-media"]
 author: titus_capilnean
 ---

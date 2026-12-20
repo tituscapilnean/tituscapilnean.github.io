@@ -3,7 +3,7 @@ title: "De dimineata – Tine pasul cu mine"
 date: 2010-02-04 07:42:26 +0000
 aliases:
   - "/2010/02/de-dimineata-tine-pasul-cu-mine/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["in-loc-de-cafea", "muzica", "personale"]
 author: titus_capilnean
 ---

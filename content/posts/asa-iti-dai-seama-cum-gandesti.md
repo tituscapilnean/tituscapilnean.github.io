@@ -4,7 +4,7 @@ date: 2009-08-10 08:30:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/asa-iti-dai-seama-cum-gandesti/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["distractiv", "video", "weekend"]
 author: titus_capilnean
 ---

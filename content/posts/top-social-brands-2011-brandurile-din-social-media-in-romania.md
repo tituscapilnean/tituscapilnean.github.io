@@ -4,7 +4,7 @@ date: 2011-04-19 14:54:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/04/top-social-brands-2011-brandurile-din-social-media-in-romania/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2011", "branduri", "romania", "top"]
 author: titus_capilnean
 ---

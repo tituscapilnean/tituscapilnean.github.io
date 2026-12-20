@@ -36,7 +36,6 @@ fingerprintAlgorithm = "sha256"
   showRelatedContent = true
   relatedContentLimit = 3
   showTaxonomies = true
-  sharingLinks = ["twitter", "linkedin", "threads"]
 
 [list]
   showSummary = true

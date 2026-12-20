@@ -4,7 +4,7 @@ date: 2009-09-10 04:08:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/tedxbucharest-16-octombrie-mare-concurs/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "concurs", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

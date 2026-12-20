@@ -3,7 +3,7 @@ title: "Una pe zi – Cum esti in cuplu"
 date: 2009-11-12 21:48:17 +0000
 aliases:
   - "/2009/11/una-pe-zi-cum-esti-in-cuplu/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["oameni"]
 author: titus_capilnean
 ---

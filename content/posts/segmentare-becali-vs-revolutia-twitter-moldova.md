@@ -3,7 +3,7 @@ title: "Segmentare – Becali vs. Revolutia Twitter Moldova"
 date: 2009-04-08 16:30:00 +0000
 aliases:
   - "/2009/04/segmentare-becali-vs-revolutia-twitter-moldova/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["revolutie", "tv", "twitter"]
 author: titus_capilnean
 ---

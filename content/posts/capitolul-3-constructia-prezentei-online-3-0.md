@@ -4,7 +4,7 @@ date: 2020-06-08 05:14:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2020/06/capitolul-3-constructia-prezentei-online-3-0/"
-categories: ["PR 3.0"]
+categories: ["Romanian", "PR 3.0"]
 tags: []
 author: titus_capilnean
 ---

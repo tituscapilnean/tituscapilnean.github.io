@@ -3,7 +3,7 @@ title: "Una pe zi – Caine – peste sau Peste – caine?"
 date: 2010-10-11 17:00:43 +0000
 aliases:
   - "/2010/10/una-pe-zi-caine-peste-sau-peste-caine/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

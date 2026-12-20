@@ -4,7 +4,7 @@ date: 2012-11-09 10:01:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/11/advertising-personalizat-pe-tv-mai-multi-bani-pentru-trusturi/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["idei"]
 author: titus_capilnean
 ---

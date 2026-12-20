@@ -3,7 +3,7 @@ title: "Ocolul în jurul lumii prin AIESEC București"
 date: 2009-06-29 20:04:00 +0000
 aliases:
   - "/2009/06/ocolul-in-jurul-lumii-prin-aiesec-bucurești/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "recrutare"]
 author: titus_capilnean
 ---

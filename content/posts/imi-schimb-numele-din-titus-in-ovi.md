@@ -4,7 +4,7 @@ date: 2010-08-16 14:36:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/08/imi-schimb-numele-din-titus-in-ovi/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["goana", "nokia", "ovi"]
 author: titus_capilnean
 ---

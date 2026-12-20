@@ -3,7 +3,7 @@ title: "Coborare virtuala pe Valea Dorului"
 date: 2010-02-16 14:02:28 +0000
 aliases:
   - "/2010/02/coborare-virtuala-pe-valea-dorului/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["personal", "snowboard", "weekend"]
 author: titus_capilnean
 ---

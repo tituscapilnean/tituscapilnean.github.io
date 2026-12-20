@@ -4,7 +4,7 @@ date: 2011-05-10 16:49:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/petrecerea-puma-si-after-hours-athlete/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["campanie", "party", "puma"]
 author: titus_capilnean
 ---

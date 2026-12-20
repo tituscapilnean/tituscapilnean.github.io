@@ -3,7 +3,7 @@ title: "Un succes – Sustainability Day"
 date: 2009-04-02 13:33:00 +0000
 aliases:
   - "/2009/04/un-succes-sustainability-day/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "analiza", "rezultate"]
 author: titus_capilnean
 ---

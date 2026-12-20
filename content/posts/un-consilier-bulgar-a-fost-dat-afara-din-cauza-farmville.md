@@ -4,7 +4,7 @@ date: 2010-03-31 09:18:45 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/03/un-consilier-bulgar-a-fost-dat-afara-din-cauza-farmville/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["farmville", "job", "jocuri"]
 author: titus_capilnean
 ---

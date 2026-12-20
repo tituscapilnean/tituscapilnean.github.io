@@ -3,7 +3,7 @@ title: "Mi-am luat iphone cu categorie noua"
 date: 2009-08-06 04:31:39 +0000
 aliases:
   - "/2009/08/mi-am-luat-iphone-cu-categorie-noua/"
-categories: ["Cu telefonul"]
+categories: ["Romanian", "Cu telefonul"]
 tags: []
 author: titus_capilnean
 ---

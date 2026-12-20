@@ -4,7 +4,7 @@ date: 2011-01-25 08:30:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/11-conferinte-din-2011-pentru-un-om-de-online/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2011", "conferinta", "recomandare"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Digital toilet humor – Bref pe Youtube"
 date: 2013-02-06 11:21:32 +0000
 aliases:
   - "/2013/02/digital-toilet-humor-bref-pe-youtube/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["video", "youtube"]
 author: titus_capilnean
 ---

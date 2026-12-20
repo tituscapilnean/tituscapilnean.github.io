@@ -4,7 +4,7 @@ date: 2010-05-10 19:04:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/hai-la-iarmaroc-2010-21-23-mai/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2010", "festival", "iarmaroc"]
 author: titus_capilnean
 ---

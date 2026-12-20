@@ -3,7 +3,7 @@ title: "300 – Rise of an Empire – Much blood, such blood, wow."
 date: 2014-03-06 17:25:00 +0000
 aliases:
   - "/2014/03/300-rise-of-an-empire-much-blood-such-blood-wow/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["3d", "cinema-city", "film", "imax"]
 author: titus_capilnean
 ---

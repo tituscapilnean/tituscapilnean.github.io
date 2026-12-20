@@ -4,7 +4,7 @@ date: 2011-08-01 13:36:03 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/teapa-cu-goldendeals-ro-si-sindtour-ro/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["asa-nu", "romania", "teapa"]
 author: titus_capilnean
 ---

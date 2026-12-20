@@ -3,7 +3,7 @@ title: "Vai de capu' meu"
 date: 2009-06-03 17:13:00 +0000
 aliases:
   - "/2009/06/vai-de-capu-meu-2/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

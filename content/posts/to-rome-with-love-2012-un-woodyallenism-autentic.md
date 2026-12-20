@@ -4,7 +4,7 @@ date: 2012-09-04 12:13:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/09/to-rome-with-love-2012-un-woodyallenism-autentic/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["comedie", "film"]
 author: titus_capilnean
 ---

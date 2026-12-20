@@ -3,7 +3,7 @@ title: "Trombonisme"
 date: 2010-03-14 10:54:24 +0000
 aliases:
   - "/2010/03/trombonisme/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concurs", "viral", "vodafone"]
 author: titus_capilnean
 ---

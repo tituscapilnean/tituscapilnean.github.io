@@ -4,7 +4,7 @@ date: 2013-01-29 09:21:57 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/lincoln-2012-lectia-de-politica-americana/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film", "politica", "vox-populi"]
 author: titus_capilnean
 ---

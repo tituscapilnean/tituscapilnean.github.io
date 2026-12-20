@@ -4,7 +4,7 @@ date: 2010-11-11 07:41:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/ronewmedia-5-ziua-2-review/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["ronewmedia", "vox-populi"]
 author: titus_capilnean
 ---

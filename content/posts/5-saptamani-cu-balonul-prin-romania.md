@@ -3,7 +3,7 @@ title: "5 saptamani cu balonul prin Romania"
 date: 2010-08-31 12:36:10 +0000
 aliases:
   - "/2010/08/5-saptamani-cu-balonul-prin-romania/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["campanie", "orange"]
 author: titus_capilnean
 ---

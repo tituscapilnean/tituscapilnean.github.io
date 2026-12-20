@@ -3,7 +3,7 @@ title: "2009: Cum arata internetul in cifre"
 date: 2010-04-14 14:38:47 +0000
 aliases:
   - "/2010/04/2009-cum-arata-internetul-in-cifre/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2009", "cifre"]
 author: titus_capilnean
 ---

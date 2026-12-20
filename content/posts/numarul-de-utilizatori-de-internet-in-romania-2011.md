@@ -4,7 +4,7 @@ date: 2012-02-20 21:26:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/numarul-de-utilizatori-de-internet-in-romania-2011/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["2011", "internet", "romania", "utilizatori"]
 author: titus_capilnean
 ---

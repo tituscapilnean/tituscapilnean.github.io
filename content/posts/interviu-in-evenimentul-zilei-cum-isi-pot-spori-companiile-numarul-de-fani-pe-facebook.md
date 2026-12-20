@@ -4,7 +4,7 @@ date: 2011-07-13 13:04:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/interviu-in-evenimentul-zilei-cum-isi-pot-spori-companiile-numarul-de-fani-pe-facebook/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["facebook", "intrebari"]
 author: titus_capilnean
 ---

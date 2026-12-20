@@ -4,7 +4,7 @@ date: 2010-11-04 12:04:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/facebook-the-final-fronteer-pagina-de-friendship/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook"]
 author: titus_capilnean
 ---

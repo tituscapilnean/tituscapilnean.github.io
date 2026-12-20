@@ -3,7 +3,7 @@ title: "Stomacul si portofelul dau sfaturi"
 date: 2009-06-02 11:42:00 +0000
 aliases:
   - "/2009/06/stomacul-si-portofelul-dau-sfaturi/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "distractiv"]
 author: titus_capilnean
 ---

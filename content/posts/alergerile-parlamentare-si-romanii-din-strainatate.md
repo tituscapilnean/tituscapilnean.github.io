@@ -3,7 +3,7 @@ title: "Alergerile parlamentare din 2020 si romanii din strainatate"
 date: 2020-09-09 19:30:47 +0000
 aliases:
   - "/2020/09/alergerile-parlamentare-si-romanii-din-strainatate/"
-categories: ["Politica"]
+categories: ["Romanian", "Politica"]
 tags: []
 author: titus_capilnean
 ---

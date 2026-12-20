@@ -4,7 +4,7 @@ date: 2010-06-22 15:41:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/un-chips-statea-pe-canapea-cu-un-snacks/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

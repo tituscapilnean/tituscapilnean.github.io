@@ -4,7 +4,7 @@ date: 2010-03-17 07:34:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/trupa-de-5-din-apartament-isi-doreste-lcd/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["concurs"]
 author: titus_capilnean
 ---

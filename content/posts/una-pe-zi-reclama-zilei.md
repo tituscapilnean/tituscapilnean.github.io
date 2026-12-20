@@ -3,7 +3,7 @@ title: "Una pe zi – Simplu, protejeaza-te"
 date: 2009-07-03 05:10:00 +0000
 aliases:
   - "/2009/07/una-pe-zi-reclama-zilei/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

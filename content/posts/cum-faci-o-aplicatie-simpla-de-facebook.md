@@ -3,7 +3,7 @@ title: "Cum faci o aplicație simplă de Facebook"
 date: 2012-04-23 06:37:19 +0000
 aliases:
   - "/2012/04/cum-faci-o-aplicatie-simpla-de-facebook/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["aplicatie", "cum-sa-faci", "facebook"]
 author: titus_capilnean
 ---

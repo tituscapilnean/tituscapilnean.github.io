@@ -4,7 +4,7 @@ date: 2010-08-03 15:15:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/08/una-pe-zi-un-ooh-care-n-ar-merge-la-noi/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["ooh"]
 author: titus_capilnean
 ---

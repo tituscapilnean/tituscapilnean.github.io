@@ -4,7 +4,7 @@ date: 2013-02-26 13:49:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/facebook-incearca-sa-devina-si-social-crm/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["facebook", "offline"]
 author: titus_capilnean
 ---

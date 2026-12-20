@@ -4,7 +4,7 @@ date: 2009-09-27 09:08:41 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/continutul-e-rege/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["experiment", "facebook", "promovare", "social-media", "trafic", "twitter"]
 author: titus_capilnean
 ---

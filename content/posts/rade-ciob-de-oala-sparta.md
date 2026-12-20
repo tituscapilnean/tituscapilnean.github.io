@@ -4,7 +4,7 @@ date: 2010-08-30 17:50:58 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/08/rade-ciob-de-oala-sparta/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concurs", "goana", "nokia", "ovi"]
 author: titus_capilnean
 ---

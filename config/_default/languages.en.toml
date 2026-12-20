@@ -7,12 +7,12 @@ title = "Titus Capilnean"
   displayName = "EN"
   isoCode = "en"
   dateFormat = "Jan 2, 2006"
-  description = "I lead go-to-market for identity and AI-driven products, helping developers integrate seamless, privacy-first authentication. I build demand engines that turn content into revenue and work hands-on across data, cloud, and code. I collaborate with founders and teams at the edge of identity, AI, and growth—shaping what’s next in digital trust, security, and GTM execution."
+  description = "Titus Capilnean writes about AI-first marketing, growth, startups and identity, in English and Romanian. Head of Product Marketing at E2B."
 
 [params.author]
   name = "Titus Capilnean"
   image = "img/avatar.jpeg"
-  headline = "Marketing, Go-To-Market & Developer Relations | AI | Identity"
+  headline = "Marketing and growth. Building AI-first marketing teams."
   links = [
     { x-twitter = "https://twitter.com/titus_k" },
     { github = "https://github.com/tituscapilnean" },

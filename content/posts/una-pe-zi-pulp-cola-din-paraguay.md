@@ -3,7 +3,7 @@ title: "Una pe zi – Pulp Cola, din Paraguay"
 date: 2009-12-08 21:02:20 +0000
 aliases:
   - "/2009/12/una-pe-zi-pulp-cola-din-paraguay/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["america"]
 author: titus_capilnean
 ---

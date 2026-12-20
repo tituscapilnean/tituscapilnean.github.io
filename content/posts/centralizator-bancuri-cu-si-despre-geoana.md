@@ -4,7 +4,7 @@ date: 2009-12-10 11:32:14 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2009/12/centralizator-bancuri-cu-si-despre-geoana/"
-categories: ["Altele de online", "Social Media"]
+categories: ["Romanian", "Altele de online", "Social Media"]
 tags: ["alegeri", "distractiv", "politica", "social-media"]
 author: titus_capilnean
 ---

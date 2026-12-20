@@ -3,7 +3,7 @@ title: "Cum influențează Timeline interacțiunea pe pagini"
 date: 2012-04-02 15:12:39 +0000
 aliases:
   - "/2012/04/cum-influenteaza-timeline-interactiunea-pe-pagini/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["continut", "facebook", "ghid", "timeline"]
 author: titus_capilnean
 ---

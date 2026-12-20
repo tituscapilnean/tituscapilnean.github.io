@@ -4,7 +4,7 @@ date: 2011-04-23 11:04:28 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/04/una-pe-zi-reclama-vintage-la-aquafresh/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["pauza-de-publicitate"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-06-29 11:36:42 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2011/06/pagina-noua-intrebari-si-raspunsuri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["intrebari"]
 author: titus_capilnean
 ---

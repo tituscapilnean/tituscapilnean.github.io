@@ -4,7 +4,7 @@ date: 2011-06-09 11:16:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/povestea-unui-client-fericit-face-cat-100-reviewuri-ipotetice/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "bloggeri", "campanie", "idei", "refinantare"]
 author: titus_capilnean
 ---

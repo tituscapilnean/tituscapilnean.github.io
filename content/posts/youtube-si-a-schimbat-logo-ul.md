@@ -4,7 +4,7 @@ date: 2010-10-21 07:25:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/youtube-si-a-schimbat-logo-ul/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["logo", "youtube"]
 author: titus_capilnean
 ---

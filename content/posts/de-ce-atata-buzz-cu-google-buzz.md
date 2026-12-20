@@ -3,7 +3,7 @@ title: "De ce atata buzz cu Google Buzz"
 date: 2010-02-11 13:27:28 +0000
 aliases:
   - "/2010/02/de-ce-atata-buzz-cu-google-buzz/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["fail", "google", "retele", "social-media"]
 author: titus_capilnean
 ---

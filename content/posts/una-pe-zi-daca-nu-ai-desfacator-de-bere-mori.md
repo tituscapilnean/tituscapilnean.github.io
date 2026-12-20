@@ -3,7 +3,7 @@ title: "Una pe zi – Dacă nu ai desfăcător de bere, mori"
 date: 2009-08-19 16:04:52 +0000
 aliases:
   - "/2009/08/una-pe-zi-daca-nu-ai-desfacator-de-bere-mori/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bere", "distractiv"]
 author: titus_capilnean
 ---

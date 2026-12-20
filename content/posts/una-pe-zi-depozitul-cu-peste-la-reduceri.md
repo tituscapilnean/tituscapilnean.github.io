@@ -3,7 +3,7 @@ title: "Una pe zi – depozitul cu peste la reduceri"
 date: 2010-01-05 20:53:44 +0000
 aliases:
   - "/2010/01/una-pe-zi-depozitul-cu-peste-la-reduceri/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

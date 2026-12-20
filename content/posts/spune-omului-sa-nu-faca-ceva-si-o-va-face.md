@@ -4,7 +4,7 @@ date: 2010-03-11 16:01:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/spune-omului-sa-nu-faca-ceva-si-o-va-face/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["inedit"]
 author: titus_capilnean
 ---

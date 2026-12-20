@@ -4,7 +4,7 @@ date: 2011-02-19 16:42:01 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/02/numarul-4-si-filmele-serial/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["blogger", "film", "imax", "samsung"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2012-03-02 10:53:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/03/conferintele-de-comunicare-in-romania-ce-le-lipseste/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["feedback", "online", "romania"]
 author: titus_capilnean
 ---

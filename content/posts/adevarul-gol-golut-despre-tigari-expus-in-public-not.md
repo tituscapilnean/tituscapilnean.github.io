@@ -4,7 +4,7 @@ date: 2010-02-04 21:02:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/adevarul-gol-golut-despre-tigari-expus-in-public-not/"
-categories: ["Marketing", "Publicitate"]
+categories: ["Romanian", "Marketing", "Publicitate"]
 tags: ["dileme", "tigari"]
 author: titus_capilnean
 ---

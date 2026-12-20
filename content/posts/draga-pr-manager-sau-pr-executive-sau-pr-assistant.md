@@ -4,7 +4,7 @@ date: 2010-10-22 13:04:01 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/draga-pr-manager-sau-pr-executive-sau-pr-assistant/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["lectie", "vox-populi"]
 author: titus_capilnean
 ---

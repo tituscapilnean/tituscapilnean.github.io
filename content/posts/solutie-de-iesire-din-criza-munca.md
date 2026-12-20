@@ -3,7 +3,7 @@ title: "Soluție de ieșire din criză: munca"
 date: 2012-06-07 12:42:06 +0000
 aliases:
   - "/2012/06/solutie-de-iesire-din-criza-munca/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["munca", "politica"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2012-09-28 09:28:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/09/omg-yahoo-si-a-facut-site-de-mondenitati/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["online", "retele", "yahoo"]
 author: titus_capilnean
 ---

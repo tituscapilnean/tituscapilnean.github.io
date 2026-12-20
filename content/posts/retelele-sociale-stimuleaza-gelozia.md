@@ -4,7 +4,7 @@ date: 2009-08-18 07:00:22 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/retelele-sociale-stimuleaza-gelozia/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "inedit", "social-media"]
 author: titus_capilnean
 ---

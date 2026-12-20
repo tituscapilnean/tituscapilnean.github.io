@@ -4,7 +4,7 @@ date: 2010-03-25 13:26:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/cu-si-despre-margarina-de-la-pr-forum/"
-categories: ["Evenimente", "Marketing"]
+categories: ["Romanian", "Evenimente", "Marketing"]
 tags: ["creativitate"]
 author: titus_capilnean
 ---

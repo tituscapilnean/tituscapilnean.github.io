@@ -3,7 +3,7 @@ title: "Cu mingea in geam ca in copilarie"
 date: 2009-05-28 05:06:00 +0000
 aliases:
   - "/2009/05/cu-mingea-in-geam-ca-in-copilarie/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

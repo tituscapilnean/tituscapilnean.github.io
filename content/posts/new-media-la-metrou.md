@@ -3,7 +3,7 @@ title: "New Media la Metrou"
 date: 2009-04-30 16:34:00 +0000
 aliases:
   - "/2009/04/new-media-la-metrou/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "inedit", "metrou", "new-media", "ooh"]
 author: titus_capilnean
 ---

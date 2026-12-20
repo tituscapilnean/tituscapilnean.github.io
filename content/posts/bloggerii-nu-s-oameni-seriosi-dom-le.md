@@ -4,7 +4,7 @@ date: 2011-02-15 10:22:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/bloggerii-nu-s-oameni-seriosi-dom-le/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bloggeri", "comedie"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-01-24 08:00:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/shortsup-2011-hall-of-fame-cu-chilotii-jos/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["film"]
 author: titus_capilnean
 ---

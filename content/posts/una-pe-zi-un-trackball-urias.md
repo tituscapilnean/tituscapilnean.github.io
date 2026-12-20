@@ -3,7 +3,7 @@ title: "Una pe zi – Un trackball urias"
 date: 2010-09-30 14:47:22 +0000
 aliases:
   - "/2010/09/una-pe-zi-un-trackball-urias/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

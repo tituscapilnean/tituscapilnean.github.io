@@ -4,7 +4,7 @@ date: 2011-11-18 06:00:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/topul-real-al-brandurilor-romanesti-pe-facebook/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["branduri", "facebook", "romania", "top"]
 author: titus_capilnean
 ---

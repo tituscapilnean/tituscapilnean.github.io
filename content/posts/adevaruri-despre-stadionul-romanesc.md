@@ -3,7 +3,7 @@ title: "Adevaruri despre stadionul romanesc"
 date: 2009-09-10 10:26:32 +0000
 aliases:
   - "/2009/09/adevaruri-despre-stadionul-romanesc/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: []
 author: titus_capilnean
 ---

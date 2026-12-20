@@ -3,7 +3,7 @@ title: "2 zile pana la Powercamp"
 date: 2009-09-21 04:11:59 +0000
 aliases:
   - "/2009/09/zile-pana-la-powercamp/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: []
 author: titus_capilnean
 ---

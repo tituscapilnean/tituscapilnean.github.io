@@ -3,7 +3,7 @@ title: "Search-ul care te cunoaste"
 date: 2009-06-09 12:48:00 +0000
 aliases:
   - "/2009/06/search-ul-care-te-cunoaste/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["online", "search-engine"]
 author: titus_capilnean
 ---

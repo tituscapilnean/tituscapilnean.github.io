@@ -4,7 +4,7 @@ date: 2012-12-13 09:26:33 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/12/factura-la-romani-e-un-lux/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["intamplari"]
 author: titus_capilnean
 ---

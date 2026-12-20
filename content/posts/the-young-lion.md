@@ -3,7 +3,7 @@ title: "The Young Lion"
 date: 2009-05-04 04:10:00 +0000
 aliases:
   - "/2009/05/the-young-lion/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["cannes-lions", "cariera", "concurs", "print"]
 author: titus_capilnean
 ---

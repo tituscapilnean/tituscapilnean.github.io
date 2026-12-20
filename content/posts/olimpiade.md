@@ -3,7 +3,7 @@ title: "Olimpiade"
 date: 2009-04-02 15:51:00 +0000
 aliases:
   - "/2009/04/olimpiade/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

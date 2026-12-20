@@ -3,7 +3,7 @@ title: "15% din utilizatorii de iPhone ar renunta la sex ca sa nu fie departe de
 date: 2012-09-06 10:34:10 +0000
 aliases:
   - "/2012/09/15-din-utilizatorii-de-iphone-ar-renunta-la-sex-ca-sa-nu-fie-departe-de-mobil-un-weekend/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["infografice", "piata"]
 author: titus_capilnean
 ---

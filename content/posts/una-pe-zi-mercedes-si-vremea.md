@@ -3,7 +3,7 @@ title: "Una pe zi – Mercedes si vremea"
 date: 2009-08-11 07:57:29 +0000
 aliases:
   - "/2009/08/una-pe-zi-mercedes-si-vremea/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["masini", "sex"]
 author: titus_capilnean
 ---

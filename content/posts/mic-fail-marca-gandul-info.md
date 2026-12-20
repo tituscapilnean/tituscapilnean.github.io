@@ -4,7 +4,7 @@ date: 2012-08-24 10:44:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/08/mic-fail-marca-gandul-info/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "fail"]
 author: titus_capilnean
 ---

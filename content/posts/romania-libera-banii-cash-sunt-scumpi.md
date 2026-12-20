@@ -3,7 +3,7 @@ title: "România Liberă – Banii cash sunt scumpi"
 date: 2016-05-12 11:31:35 +0000
 aliases:
   - "/2016/05/romania-libera-banii-cash-sunt-scumpi/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["diaspora", "digital", "transfergo"]
 author: titus_capilnean
 ---

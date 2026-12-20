@@ -3,7 +3,7 @@ title: "Oi si LED"
 date: 2009-04-27 04:00:00 +0000
 aliases:
   - "/2009/04/oi-si-led/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv", "inedit", "samsung"]
 author: titus_capilnean
 ---

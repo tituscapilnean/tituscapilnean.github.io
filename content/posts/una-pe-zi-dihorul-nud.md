@@ -3,7 +3,7 @@ title: "Una pe zi – Dihorul nud"
 date: 2009-09-28 15:08:12 +0000
 aliases:
   - "/2009/09/una-pe-zi-dihorul-nud/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bere", "budweiser"]
 author: titus_capilnean
 ---

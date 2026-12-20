@@ -4,7 +4,7 @@ date: 2009-11-30 09:45:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/cum-iti-dai-seama-ca-esti-consultant/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

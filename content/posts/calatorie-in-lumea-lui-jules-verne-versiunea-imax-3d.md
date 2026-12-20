@@ -4,7 +4,7 @@ date: 2012-02-08 21:41:24 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/02/calatorie-in-lumea-lui-jules-verne-versiunea-imax-3d/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film", "imax", "samsung"]
 author: titus_capilnean
 ---

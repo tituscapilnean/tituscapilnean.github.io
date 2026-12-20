@@ -4,7 +4,7 @@ date: 2011-02-07 08:20:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/cum-am-ajutat-un-ong-studentesc-sa-invete-social-media/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["campanie", "exemplu", "facebook", "training", "twitter", "youtube"]
 author: titus_capilnean
 ---

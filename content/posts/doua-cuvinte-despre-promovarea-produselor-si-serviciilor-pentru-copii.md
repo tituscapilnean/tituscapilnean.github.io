@@ -4,7 +4,7 @@ date: 2011-06-17 12:41:57 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/doua-cuvinte-despre-promovarea-produselor-si-serviciilor-pentru-copii/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanie", "concurs", "online", "social-media", "zibo"]
 author: titus_capilnean
 ---

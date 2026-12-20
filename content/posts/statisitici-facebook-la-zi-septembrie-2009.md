@@ -4,7 +4,7 @@ date: 2009-09-07 06:37:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/statisitici-facebook-la-zi-septembrie-2009/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["facebook", "romania", "statistica", "utilizatori"]
 author: titus_capilnean
 ---

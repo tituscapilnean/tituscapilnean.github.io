@@ -4,7 +4,7 @@ date: 2009-08-10 15:51:48 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/mare-3-0-pe-plajele-ursus-din-mamaia/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bere", "mare"]
 author: titus_capilnean
 ---

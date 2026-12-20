@@ -4,7 +4,7 @@ date: 2012-10-12 10:56:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/publicitatea-se-schimba-clientul-nu-prea-iab-forum-2012/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2012", "iab-forum", "publicitiate", "viitor"]
 author: titus_capilnean
 ---

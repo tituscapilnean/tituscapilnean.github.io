@@ -4,7 +4,7 @@ date: 2010-10-02 16:56:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/golden-drum-2010-vazut-prin-blog/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: ["conferinta", "golden-drum"]
 author: titus_capilnean
 ---

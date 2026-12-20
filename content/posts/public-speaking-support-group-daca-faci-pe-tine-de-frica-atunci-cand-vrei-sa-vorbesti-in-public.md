@@ -4,7 +4,7 @@ date: 2010-11-15 15:35:26 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/11/public-speaking-support-group-daca-faci-pe-tine-de-frica-atunci-cand-vrei-sa-vorbesti-in-public/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["prezentare", "vorbitori"]
 author: titus_capilnean
 ---

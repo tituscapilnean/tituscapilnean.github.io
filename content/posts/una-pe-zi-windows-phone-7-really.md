@@ -3,7 +3,7 @@ title: "Una pe zi – Windows Phone 7 Really…"
 date: 2010-10-12 14:59:47 +0000
 aliases:
   - "/2010/10/una-pe-zi-windows-phone-7-really/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["mobil"]
 author: titus_capilnean
 ---

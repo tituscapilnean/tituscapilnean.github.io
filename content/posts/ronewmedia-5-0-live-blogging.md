@@ -4,7 +4,7 @@ date: 2010-11-09 08:06:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/ronewmedia-5-0-live-blogging/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["live-blog", "ronewmedia"]
 author: titus_capilnean
 ---

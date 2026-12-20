@@ -3,7 +3,7 @@ title: "Una pe zi – cea mai tare reclama la prezervative"
 date: 2009-08-08 16:31:25 +0000
 aliases:
   - "/2009/08/una-pe-zi-cea-mai-tare-reclama-la-prezervative/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["sex"]
 author: titus_capilnean
 ---

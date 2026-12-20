@@ -4,7 +4,7 @@ date: 2010-05-12 08:38:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/blogger-oficial-la-mobile-marketing-conference/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "live-blog", "mobile-marketing"]
 author: titus_capilnean
 ---

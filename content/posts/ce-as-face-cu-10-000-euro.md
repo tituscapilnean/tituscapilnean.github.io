@@ -3,7 +3,7 @@ title: "Ce as face cu 10.000 euro"
 date: 2010-02-10 14:01:49 +0000
 aliases:
   - "/2010/02/ce-as-face-cu-10-000-euro/"
-categories: ["Altele de online", "Publicitate"]
+categories: ["Romanian", "Altele de online", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

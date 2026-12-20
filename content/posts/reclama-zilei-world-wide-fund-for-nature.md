@@ -4,7 +4,7 @@ date: 2010-02-09 13:57:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/02/reclama-zilei-world-wide-fund-for-nature/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["eco", "social"]
 author: titus_capilnean
 ---

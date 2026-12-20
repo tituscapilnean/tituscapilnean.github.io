@@ -3,7 +3,7 @@ title: "Una pe zi – Cosmar pe strada Ulmilor – the viral"
 date: 2009-09-29 13:46:04 +0000
 aliases:
   - "/2009/09/una-pe-zi-cosmar-pe-strada-ulmilor-the-viral/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["film", "social-media", "viral"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2012-10-04 09:56:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/premiu-international-campania-de-pr-pentru-exploatarea-aurului-de-la-rosia-montana/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bloggeri", "campanie", "premiu", "rosia-montana"]
 author: titus_capilnean
 ---

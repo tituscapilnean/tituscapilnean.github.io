@@ -4,7 +4,7 @@ date: 2009-09-25 04:39:42 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/poza-hosteri-ro/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "hosting", "poza", "romania"]
 author: titus_capilnean
 ---

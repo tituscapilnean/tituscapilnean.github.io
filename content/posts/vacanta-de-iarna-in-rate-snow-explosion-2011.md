@@ -4,7 +4,7 @@ date: 2010-12-03 07:30:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/vacanta-de-iarna-in-rate-snow-explosion-2011/"
-categories: ["Evenimente", "Publicitate", "Turism"]
+categories: ["Romanian", "Evenimente", "Publicitate", "Turism"]
 tags: ["ski", "snow-explosion", "snowboard", "vacanta", "zapada"]
 author: titus_capilnean
 ---

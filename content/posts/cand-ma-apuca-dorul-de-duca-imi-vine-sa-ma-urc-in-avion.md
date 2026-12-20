@@ -4,7 +4,7 @@ date: 2011-09-13 16:00:55 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/09/cand-ma-apuca-dorul-de-duca-imi-vine-sa-ma-urc-in-avion/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["campanie", "paravion"]
 author: titus_capilnean
 ---

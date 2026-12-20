@@ -3,7 +3,7 @@ title: "Ce te perturba pe net"
 date: 2009-09-10 05:04:00 +0000
 aliases:
   - "/2009/09/ce-te-perturba-pe-net/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["arta", "poza", "social-media"]
 author: titus_capilnean
 ---

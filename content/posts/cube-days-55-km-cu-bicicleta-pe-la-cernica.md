@@ -4,7 +4,7 @@ date: 2010-06-07 21:45:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/cube-days-55-km-cu-bicicleta-pe-la-cernica/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bicicleta", "responsabilitate", "weekend"]
 author: titus_capilnean
 ---

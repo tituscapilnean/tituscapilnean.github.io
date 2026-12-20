@@ -3,7 +3,7 @@ title: "Una pe zi – Toata lumea il vrea pe Jack"
 date: 2009-08-25 10:22:09 +0000
 aliases:
   - "/2009/08/una-pe-zi-toata-lumea-il-vrea-pe-jack/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

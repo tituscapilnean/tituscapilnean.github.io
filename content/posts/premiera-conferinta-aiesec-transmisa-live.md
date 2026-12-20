@@ -3,7 +3,7 @@ title: "Premiera: Conferinta AIESEC transmisa Live"
 date: 2009-11-28 08:30:34 +0000
 aliases:
   - "/2009/11/premiera-conferinta-aiesec-transmisa-live/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "conferinta"]
 author: titus_capilnean
 ---

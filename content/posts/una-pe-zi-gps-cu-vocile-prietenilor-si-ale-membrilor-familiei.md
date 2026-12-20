@@ -3,7 +3,7 @@ title: "Una pe zi – GPS cu vocile prietenilor si ale membrilor familiei"
 date: 2010-09-02 14:45:43 +0000
 aliases:
   - "/2010/09/una-pe-zi-gps-cu-vocile-prietenilor-si-ale-membrilor-familiei/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["nokia"]
 author: titus_capilnean
 ---

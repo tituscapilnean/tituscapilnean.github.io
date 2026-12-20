@@ -4,7 +4,7 @@ date: 2009-09-03 08:06:16 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/cum-a-fost-la-online-meetup/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["online-meetup", "orange-concept-store"]
 author: titus_capilnean
 ---

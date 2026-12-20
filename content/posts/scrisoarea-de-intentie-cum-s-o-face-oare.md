@@ -4,7 +4,7 @@ date: 2011-07-21 15:42:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/scrisoarea-de-intentie-cum-s-o-face-oare/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["concurs", "job", "sfaturi"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "9 cățeluși - un anunț inedit"
 date: 2009-06-01 12:00:00 +0000
 aliases:
   - "/2009/06/9-cațeluși-un-anunț-inedit/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

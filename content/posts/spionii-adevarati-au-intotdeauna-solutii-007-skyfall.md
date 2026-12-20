@@ -4,7 +4,7 @@ date: 2012-10-26 08:43:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/spionii-adevarati-au-intotdeauna-solutii-007-skyfall/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["heineken", "lansare", "vox-populi"]
 author: titus_capilnean
 ---

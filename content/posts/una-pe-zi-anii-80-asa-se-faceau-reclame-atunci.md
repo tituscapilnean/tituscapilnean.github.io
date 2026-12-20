@@ -3,7 +3,7 @@ title: "Una pe zi – Anii 80, asa se faceau reclame atunci"
 date: 2009-08-14 11:57:45 +0000
 aliases:
   - "/2009/08/una-pe-zi-anii-80-asa-se-faceau-reclame-atunci/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["istorie", "vineri"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Una pe zi – Genocidul zilnic al părului"
 date: 2009-08-17 19:25:17 +0000
 aliases:
   - "/2009/08/una-pe-zi-genocidul-zilnic-al-parului/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

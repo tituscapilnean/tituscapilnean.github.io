@@ -4,7 +4,7 @@ date: 2013-04-12 15:08:44 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2013/04/conferinta-gfk-menage-a-digital-online-and-offline/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["2013", "date", "online", "statistici"]
 author: titus_capilnean
 # EMBED_ISSUES: 3 embed(s) need review

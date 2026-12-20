@@ -4,7 +4,7 @@ date: 2013-01-22 10:13:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/fa-social-media-dar-fa-o-cu-cap/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: []
 author: titus_capilnean
 ---

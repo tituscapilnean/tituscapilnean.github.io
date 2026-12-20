@@ -4,7 +4,7 @@ date: 2013-05-17 08:43:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/05/gastronomist-ro-lansare-cu-poze-dulciuri-vin-si-voie-buna/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["content", "lansare", "marketing"]
 author: titus_capilnean
 ---

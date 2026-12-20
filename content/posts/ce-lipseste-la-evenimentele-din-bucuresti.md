@@ -3,7 +3,7 @@ title: "Ce lipseste la evenimentele din Bucuresti"
 date: 2009-11-13 06:22:32 +0000
 aliases:
   - "/2009/11/ce-lipseste-la-evenimentele-din-bucuresti/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "comunicare", "evenimente"]
 author: titus_capilnean
 ---

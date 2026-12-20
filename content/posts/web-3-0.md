@@ -3,7 +3,7 @@ title: "Web 3.0"
 date: 2009-04-26 08:00:00 +0000
 aliases:
   - "/2009/04/web-3-0/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "distractiv"]
 author: titus_capilnean
 ---

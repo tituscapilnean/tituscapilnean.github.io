@@ -4,7 +4,7 @@ date: 2010-03-05 07:01:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/tedxbucharest-2009-campania-de-comunicare/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["evaluare", "tedxbucharest"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-09-15 21:23:47 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/facebook-sare-de-300-000-de-utilizatori-romani/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "romania", "statistica"]
 author: titus_capilnean
 ---

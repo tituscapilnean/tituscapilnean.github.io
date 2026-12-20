@@ -4,7 +4,7 @@ date: 2013-04-22 13:49:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/04/sofat-alcool-fail/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["responsabilitate"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Una pe zi – Cat iti ia sa fii gata?"
 date: 2009-11-10 19:47:23 +0000
 aliases:
   - "/2009/11/una-pe-zi-cat-iti-ia-sa-fii-gata/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["lectie", "viata"]
 author: titus_capilnean
 ---

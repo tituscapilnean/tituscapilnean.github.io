@@ -3,7 +3,7 @@ title: "Ma plimb pe alte bloguri"
 date: 2009-09-17 13:48:25 +0000
 aliases:
   - "/2009/09/ma-plimb-pe-alte-bloguri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["rss", "seo", "vox-populi"]
 author: titus_capilnean
 ---

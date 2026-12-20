@@ -4,7 +4,7 @@ date: 2011-08-17 13:28:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/invitatii-google-plus/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["ghid", "invitatii", "online"]
 author: titus_capilnean
 ---

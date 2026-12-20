@@ -3,7 +3,7 @@ title: "CAPTCHA dubios"
 date: 2009-10-07 11:23:22 +0000
 aliases:
   - "/2009/10/captcha-dubios/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["distractiv", "fail", "social-media"]
 author: titus_capilnean
 ---

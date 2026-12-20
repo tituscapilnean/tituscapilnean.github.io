@@ -3,7 +3,7 @@ title: "Ambitii de primavara"
 date: 2009-04-12 07:02:00 +0000
 aliases:
   - "/2009/04/ambitii-de-primavara/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "analiza", "conferinta"]
 author: titus_capilnean
 ---

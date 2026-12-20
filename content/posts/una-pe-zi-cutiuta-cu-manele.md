@@ -3,7 +3,7 @@ title: "Una pe zi – Cutiuta cu manele"
 date: 2009-08-26 10:29:04 +0000
 aliases:
   - "/2009/08/una-pe-zi-cutiuta-cu-manele/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv", "romania", "twitter"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Una pe zi – Si melcii viseaza"
 date: 2009-09-17 17:47:17 +0000
 aliases:
   - "/2009/09/una-pe-zi-si-melcii-viseaza/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["masina"]
 author: titus_capilnean
 ---

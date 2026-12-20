@@ -3,7 +3,7 @@ title: "Una pe zi – Sandwich de carne cu carne, intre carne"
 date: 2009-08-28 12:31:48 +0000
 aliases:
   - "/2009/08/una-pe-zi-sandwich-de-carne-cu-carne-intre-carne/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["inedit", "kfc"]
 author: titus_capilnean
 ---

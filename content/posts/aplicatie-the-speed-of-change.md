@@ -4,7 +4,7 @@ date: 2012-09-10 12:12:46 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/09/aplicatie-the-speed-of-change/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2012", "cifre", "date", "eveniment", "online", "piata"]
 author: titus_capilnean
 ---

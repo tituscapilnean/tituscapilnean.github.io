@@ -3,7 +3,7 @@ title: "5 tipuri de strategii de comunicare online"
 date: 2012-08-28 07:08:59 +0000
 aliases:
   - "/2012/08/5-tipuri-de-strategii-de-comunicare-online/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["concept", "online", "strategie"]
 author: titus_capilnean
 ---

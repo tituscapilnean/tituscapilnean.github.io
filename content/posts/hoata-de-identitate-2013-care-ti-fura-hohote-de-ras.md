@@ -4,7 +4,7 @@ date: 2013-02-06 16:30:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/hoata-de-identitate-2013-care-ti-fura-hohote-de-ras/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["cinema-city", "film", "furt"]
 author: titus_capilnean
 ---

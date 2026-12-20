@@ -3,7 +3,7 @@ title: "Istoria internetului romanesc prin oameni"
 date: 2009-10-29 21:29:20 +0000
 aliases:
   - "/2009/10/istoria-internetului-romanesc-prin-oameni/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["iab", "oameni", "online", "romania"]
 author: titus_capilnean
 ---

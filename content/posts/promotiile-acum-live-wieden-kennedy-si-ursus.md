@@ -3,7 +3,7 @@ title: "Promotiile Acum – Live – Wieden + Kennedy si Ursus"
 date: 2009-07-09 08:34:00 +0000
 aliases:
   - "/2009/07/promotiile-acum-live-wieden-kennedy-si-ursus/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog", "promotii", "smark"]
 author: titus_capilnean
 ---

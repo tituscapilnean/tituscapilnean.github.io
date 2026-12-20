@@ -3,7 +3,7 @@ title: "Spam Miscarea Legionara"
 date: 2009-06-03 06:56:00 +0000
 aliases:
   - "/2009/06/spam-miscarea-legionara/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["mail", "spam"]
 author: titus_capilnean
 ---

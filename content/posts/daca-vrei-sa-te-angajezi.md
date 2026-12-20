@@ -3,7 +3,7 @@ title: "Daca vrei sa te angajezi"
 date: 2010-09-23 08:33:39 +0000
 aliases:
   - "/2010/09/daca-vrei-sa-te-angajezi/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["recrutare"]
 author: titus_capilnean
 ---

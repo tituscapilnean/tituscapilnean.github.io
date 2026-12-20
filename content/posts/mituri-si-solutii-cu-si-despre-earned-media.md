@@ -4,7 +4,7 @@ date: 2011-01-10 08:00:11 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/01/mituri-si-solutii-cu-si-despre-earned-media/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["comunicare", "media", "strategie"]
 author: titus_capilnean
 ---

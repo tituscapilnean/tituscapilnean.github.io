@@ -4,7 +4,7 @@ date: 2010-06-09 12:35:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/raspunsul-twitter-la-atacurile-de-phishing-t-co/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

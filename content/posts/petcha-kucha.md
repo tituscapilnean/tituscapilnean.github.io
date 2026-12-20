@@ -3,7 +3,7 @@ title: "Petcha Kucha"
 date: 2009-05-15 11:15:00 +0000
 aliases:
   - "/2009/05/petcha-kucha/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["comunicare", "inedit", "prezentare"]
 author: titus_capilnean
 ---

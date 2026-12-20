@@ -3,7 +3,7 @@ title: "Articolele pe mail"
 date: 2010-05-11 19:56:53 +0000
 aliases:
   - "/2010/05/articolele-pe-mail/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

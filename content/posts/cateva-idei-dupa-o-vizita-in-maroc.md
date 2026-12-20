@@ -4,7 +4,7 @@ date: 2013-11-12 13:09:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/11/cateva-idei-dupa-o-vizita-in-maroc/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["calatorii"]
 author: titus_capilnean
 ---

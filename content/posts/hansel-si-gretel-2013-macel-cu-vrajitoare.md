@@ -4,7 +4,7 @@ date: 2013-01-30 16:33:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/hansel-si-gretel-2013-macel-cu-vrajitoare/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film"]
 author: titus_capilnean
 ---

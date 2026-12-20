@@ -4,7 +4,7 @@ date: 2011-05-04 14:40:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/facebook-scapa-de-vechile-grupuri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "promovare", "schimbari"]
 author: titus_capilnean
 ---

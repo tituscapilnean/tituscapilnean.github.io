@@ -4,7 +4,7 @@ date: 2013-03-02 10:38:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/teapa-pe-facebook-cu-bucur-cosmin/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["fals", "fani", "teapa"]
 author: titus_capilnean
 ---

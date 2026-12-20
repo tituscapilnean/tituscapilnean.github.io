@@ -3,7 +3,7 @@ title: "Te uiti la fime deocheate?"
 date: 2009-05-31 12:09:00 +0000
 aliases:
   - "/2009/05/te-uiti-la/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanie", "distractiv"]
 author: titus_capilnean
 ---

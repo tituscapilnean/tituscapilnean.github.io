@@ -1,7 +1,7 @@
 ---
 title: "Your marketing is boring and it’s killing the business"
 date: 2019-12-03 00:00:00 +0000
-categories: [Advertising Strategy]
+categories: [English, Advertising Strategy]
 tags: [marketing, business]
 author: Titus
 ---

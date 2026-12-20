@@ -3,7 +3,7 @@ title: "4 moduri in care Social Media a schimbat mentalitati"
 date: 2009-09-23 06:00:32 +0000
 aliases:
   - "/2009/09/4-moduri-in-care-social-media-a-schimbat-mentalitati/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["business", "comunicare", "nou", "schimbare", "social-media", "web-2.0"]
 author: titus_capilnean
 ---

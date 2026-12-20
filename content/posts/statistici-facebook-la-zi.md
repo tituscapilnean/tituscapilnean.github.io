@@ -4,7 +4,7 @@ date: 2009-08-04 20:46:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/statistici-facebook-la-zi/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["analiza", "facebook", "online", "statistica", "studiu"]
 author: titus_capilnean
 ---

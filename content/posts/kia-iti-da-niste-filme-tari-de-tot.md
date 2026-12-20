@@ -3,7 +3,7 @@ title: "Kia iti da niste filme tari de tot"
 date: 2010-06-21 15:59:01 +0000
 aliases:
   - "/2010/06/kia-iti-da-niste-filme-tari-de-tot/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

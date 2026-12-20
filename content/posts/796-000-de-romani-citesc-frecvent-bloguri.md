@@ -3,7 +3,7 @@ title: "796.000 de romani citesc frecvent bloguri"
 date: 2011-06-24 07:48:26 +0000
 aliases:
   - "/2011/06/796-000-de-romani-citesc-frecvent-bloguri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bloguri", "romania", "statistici"]
 author: titus_capilnean
 ---

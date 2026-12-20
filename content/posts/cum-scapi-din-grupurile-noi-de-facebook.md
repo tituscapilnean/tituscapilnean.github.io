@@ -4,7 +4,7 @@ date: 2010-11-17 07:00:18 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/cum-scapi-din-grupurile-noi-de-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["cum-sa-faci", "facebook"]
 author: titus_capilnean
 ---

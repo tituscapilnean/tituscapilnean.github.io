@@ -3,7 +3,7 @@ title: "Brandurile au foarte multe de învățat de la artiști"
 date: 2012-04-01 00:37:57 +0000
 aliases:
   - "/2012/04/brandurile-au-foarte-multe-de-invatat-de-la-artisti/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["branduri", "online"]
 author: titus_capilnean
 ---

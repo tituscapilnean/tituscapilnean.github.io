@@ -4,7 +4,7 @@ date: 2009-09-05 11:58:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/hat-ti-am-luat-brandul/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["bucuresti", "kfc"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-11-10 06:39:11 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/11/transferul-de-la-o-facultate-la-alta-ultimul-episod/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["ase", "facultate", "schimbare", "transfer"]
 author: titus_capilnean
 ---

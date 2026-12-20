@@ -4,7 +4,7 @@ date: 2010-07-29 11:00:36 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/diseara-e-grand-spoof-2010/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["adfel", "grand-spoof"]
 author: titus_capilnean
 ---

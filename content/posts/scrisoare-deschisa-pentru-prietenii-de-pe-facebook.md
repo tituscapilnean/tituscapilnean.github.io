@@ -3,7 +3,7 @@ title: "Scrisoare deschisa pentru prietenii de pe Facebook"
 date: 2011-08-08 12:16:07 +0000
 aliases:
   - "/2011/08/scrisoare-deschisa-pentru-prietenii-de-pe-facebook/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["comunicare", "facebook"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

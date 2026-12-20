@@ -3,7 +3,7 @@ title: "Evenimentul de networking al lunii Noiembrie"
 date: 2009-11-11 15:58:36 +0000
 aliases:
   - "/2009/11/evenimentul-de-networking-al-lunii-noiembrie/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: ["afiliat", "promovare", "zilele-biz"]
 author: titus_capilnean
 ---

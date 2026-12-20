@@ -4,7 +4,7 @@ date: 2010-10-14 15:18:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/una-pe-zi-viral-cu-bruce-lee/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["golden-drum"]
 author: titus_capilnean
 ---

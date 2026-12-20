@@ -4,7 +4,7 @@ date: 2013-12-17 12:05:38 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/12/slideology-cateva-idei-pentru-o-prezentare-mai-buna/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["carte", "cum-sa"]
 author: titus_capilnean
 ---

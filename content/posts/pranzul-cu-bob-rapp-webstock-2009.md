@@ -3,7 +3,7 @@ title: "Pranzul cu Bob Rapp – Webstock 2009"
 date: 2009-09-22 04:37:50 +0000
 aliases:
   - "/2009/09/pranzul-cu-bob-rapp-webstock-2009/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["samsung", "vodafone", "webstock-2009"]
 author: titus_capilnean
 ---

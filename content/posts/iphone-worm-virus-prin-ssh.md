@@ -3,7 +3,7 @@ title: "iPhone Worm – virus prin SSH"
 date: 2009-11-09 09:27:31 +0000
 aliases:
   - "/2009/11/iphone-worm-virus-prin-ssh/"
-categories: ["Cu telefonul"]
+categories: ["Romanian", "Cu telefonul"]
 tags: ["virus"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Facebook se schimba – username si url personalizat"
 date: 2009-06-10 14:05:00 +0000
 aliases:
   - "/2009/06/facebook-se-schimba-username-si-url-personalizat/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "schimbari", "social-media"]
 author: titus_capilnean
 ---

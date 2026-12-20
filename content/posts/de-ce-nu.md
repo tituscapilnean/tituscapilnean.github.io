@@ -3,7 +3,7 @@ title: "De ce nu"
 date: 2009-11-23 20:54:20 +0000
 aliases:
   - "/2009/11/de-ce-nu/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["reguli", "sfaturi", "viata"]
 author: titus_capilnean
 ---

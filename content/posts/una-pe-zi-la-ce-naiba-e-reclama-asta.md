@@ -4,7 +4,7 @@ date: 2009-08-05 11:35:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/una-pe-zi-la-ce-naiba-e-reclama-asta/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["inedit"]
 author: titus_capilnean
 ---

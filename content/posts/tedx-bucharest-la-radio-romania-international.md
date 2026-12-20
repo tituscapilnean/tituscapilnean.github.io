@@ -4,7 +4,7 @@ date: 2009-10-27 11:49:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/10/tedx-bucharest-la-radio-romania-international/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

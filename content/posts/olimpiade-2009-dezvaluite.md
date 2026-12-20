@@ -3,7 +3,7 @@ title: "Olimpiade 2009 Dezvaluite"
 date: 2009-05-20 06:37:00 +0000
 aliases:
   - "/2009/05/olimpiade-2009-dezvaluite/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

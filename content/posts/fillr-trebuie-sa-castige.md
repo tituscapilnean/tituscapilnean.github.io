@@ -3,7 +3,7 @@ title: "Fillr a fost desemnat castigator (edit)"
 date: 2011-07-04 07:39:14 +0000
 aliases:
   - "/2011/07/fillr-trebuie-sa-castige/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["concurs", "nokia"]
 author: titus_capilnean
 ---

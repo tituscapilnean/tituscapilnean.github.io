@@ -3,7 +3,7 @@ title: "Promotiile Acum – Live – Ce vor femeile?"
 date: 2009-07-09 12:38:00 +0000
 aliases:
   - "/2009/07/promotiile-acum-live-ce-vor-femeile/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog", "promotii", "smark"]
 author: titus_capilnean
 ---

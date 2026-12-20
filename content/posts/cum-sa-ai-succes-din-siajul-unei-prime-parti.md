@@ -3,7 +3,7 @@ title: "Cum sa ai succes din siajul unei prime parti"
 date: 2010-04-28 06:46:48 +0000
 aliases:
   - "/2010/04/cum-sa-ai-succes-din-siajul-unei-prime-parti/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["film"]
 author: titus_capilnean
 ---

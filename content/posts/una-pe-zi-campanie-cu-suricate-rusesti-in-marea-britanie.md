@@ -3,7 +3,7 @@ title: "Una pe zi – Campanie cu suricate rusesti in Marea Britanie"
 date: 2010-11-01 20:34:10 +0000
 aliases:
   - "/2010/11/una-pe-zi-campanie-cu-suricate-rusesti-in-marea-britanie/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

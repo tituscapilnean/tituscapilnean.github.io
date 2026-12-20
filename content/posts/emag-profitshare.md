@@ -3,7 +3,7 @@ title: "EMag ProfitShare"
 date: 2009-06-02 07:31:00 +0000
 aliases:
   - "/2009/06/emag-profitshare/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["afiliat"]
 author: titus_capilnean
 ---

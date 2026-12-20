@@ -4,7 +4,7 @@ date: 2020-06-08 03:55:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2020/06/capitolul-2-relatiile-publice-online-ca-instrument-de-influentare/"
-categories: ["PR 3.0"]
+categories: ["Romanian", "PR 3.0"]
 tags: []
 author: titus_capilnean
 ---

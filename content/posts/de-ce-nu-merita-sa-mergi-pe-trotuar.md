@@ -4,7 +4,7 @@ date: 2009-09-13 17:33:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/de-ce-nu-merita-sa-mergi-pe-trotuar/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bucuresti", "cu-bicicleta"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Snapshots – functionalitate noua"
 date: 2009-10-27 14:35:22 +0000
 aliases:
   - "/2009/10/snapshots-functionalitate-noua/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["nou", "schimbare"]
 author: titus_capilnean
 ---

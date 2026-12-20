@@ -3,7 +3,7 @@ title: "Una pe zi – O reclama Firefox Vintage 1.5"
 date: 2010-07-06 15:02:00 +0000
 aliases:
   - "/2010/07/una-pe-zi-o-reclama-firefox-vintage-1-5/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["firefox"]
 author: titus_capilnean
 ---

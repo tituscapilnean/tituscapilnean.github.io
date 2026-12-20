@@ -4,7 +4,7 @@ date: 2012-11-06 08:38:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/11/cum-se-masoara-roi-ul-in-comunicare/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["comunicare", "conferinta", "roi"]
 author: titus_capilnean
 ---

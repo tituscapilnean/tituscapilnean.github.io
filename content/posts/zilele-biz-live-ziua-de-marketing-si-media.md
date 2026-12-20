@@ -4,7 +4,7 @@ date: 2009-11-27 07:45:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/zilele-biz-live-ziua-de-marketing-si-media/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["comunicare", "conferinta", "media", "piata", "zilele-biz"]
 author: titus_capilnean
 ---

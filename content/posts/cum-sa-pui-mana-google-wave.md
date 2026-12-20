@@ -4,7 +4,7 @@ date: 2009-10-01 11:18:05 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/10/cum-sa-pui-mana-google-wave/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["google-wave", "invitatii", "social-media", "stire"]
 author: titus_capilnean
 ---

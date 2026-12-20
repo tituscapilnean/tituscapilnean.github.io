@@ -3,7 +3,7 @@ title: "Daca browserele web ar fi femei – ar arata asa"
 date: 2009-09-20 16:23:08 +0000
 aliases:
   - "/2009/09/daca-browserele-web-ar-fi-femei-ar-arata-asa/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "femei", "firefox", "google"]
 author: titus_capilnean
 ---

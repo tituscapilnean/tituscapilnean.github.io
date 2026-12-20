@@ -4,7 +4,7 @@ date: 2010-03-05 20:58:35 +0000
 aliases:
   - "/2010/03/chile-lost-and-found-si-twitter-2/"
   - "/2010/03/chile-lost-and-found-si-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

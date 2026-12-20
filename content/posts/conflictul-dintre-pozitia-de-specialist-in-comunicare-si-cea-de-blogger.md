@@ -3,7 +3,7 @@ title: "Conflictul dintre pozitia de specialist in comunicare si cea de blogger"
 date: 2011-08-11 12:31:39 +0000
 aliases:
   - "/2011/08/conflictul-dintre-pozitia-de-specialist-in-comunicare-si-cea-de-blogger/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["comunicare", "conflict", "idei"]
 author: titus_capilnean
 ---

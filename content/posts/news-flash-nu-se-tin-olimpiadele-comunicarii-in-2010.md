@@ -4,7 +4,7 @@ date: 2010-03-29 12:52:15 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/news-flash-nu-se-tin-olimpiadele-comunicarii-in-2010/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["olimpiadele-comunicarii", "stire"]
 author: titus_capilnean
 ---

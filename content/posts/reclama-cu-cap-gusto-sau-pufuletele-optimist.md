@@ -3,7 +3,7 @@ title: "Reclama cu cap – Gusto sau pufuletele optimist"
 date: 2009-07-02 14:46:00 +0000
 aliases:
   - "/2009/07/reclama-cu-cap-gusto-sau-pufuletele-optimist/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv", "video"]
 author: titus_capilnean
 ---

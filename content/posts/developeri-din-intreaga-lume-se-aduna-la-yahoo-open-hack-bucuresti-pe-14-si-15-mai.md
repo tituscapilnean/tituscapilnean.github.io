@@ -3,7 +3,7 @@ title: "Developeri din intreaga lume se aduna la Yahoo Open Hack Bucuresti, pe 1
 date: 2011-04-08 08:44:17 +0000
 aliases:
   - "/2011/04/developeri-din-intreaga-lume-se-aduna-la-yahoo-open-hack-bucuresti-pe-14-si-15-mai/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "yahoo"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

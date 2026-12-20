@@ -3,7 +3,7 @@ title: "Una pe zi – Viteza iepurelui cu reactie"
 date: 2009-11-30 13:45:39 +0000
 aliases:
   - "/2009/11/una-pe-zi-viteza-iepurelui-cu-reactie/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

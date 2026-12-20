@@ -4,7 +4,7 @@ date: 2011-07-26 09:47:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/ce-bloggeri-faini-are-clujul-si-alba-iulia/"
-categories: ["Evenimente", "Turism"]
+categories: ["Romanian", "Evenimente", "Turism"]
 tags: ["bloggeri", "online", "rosia-montana", "vizita"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-11-25 13:59:28 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/11/pisici-in-cizme-motani-incaltati-pisici-peste-tot/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film", "imax", "samsung"]
 author: titus_capilnean
 ---

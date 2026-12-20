@@ -4,7 +4,7 @@ date: 2012-01-06 11:43:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/politica-2-0-alegerile-din-statele-unite/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["2012", "alegeri", "politica", "romania"]
 author: titus_capilnean
 ---

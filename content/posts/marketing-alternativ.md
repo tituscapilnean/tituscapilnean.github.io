@@ -3,7 +3,7 @@ title: "Marketing alternativ"
 date: 2009-05-21 06:48:00 +0000
 aliases:
   - "/2009/05/marketing-alternativ/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv", "ooh", "unirii"]
 author: titus_capilnean
 ---

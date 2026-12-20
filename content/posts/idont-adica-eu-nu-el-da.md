@@ -3,7 +3,7 @@ title: "iDont – adica eu nu, el da"
 date: 2009-10-19 12:11:56 +0000
 aliases:
   - "/2009/10/idont-adica-eu-nu-el-da/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["apple", "motorola"]
 author: titus_capilnean
 ---

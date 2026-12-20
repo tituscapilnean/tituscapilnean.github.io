@@ -3,7 +3,7 @@ title: "New English presence"
 date: 2014-05-13 15:32:57 +0000
 aliases:
   - "/2014/05/new-english-presence/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: []
 author: titus_capilnean
 ---

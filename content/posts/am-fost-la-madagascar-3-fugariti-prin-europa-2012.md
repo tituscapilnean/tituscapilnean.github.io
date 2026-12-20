@@ -4,7 +4,7 @@ date: 2012-06-11 08:08:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/06/am-fost-la-madagascar-3-fugariti-prin-europa-2012/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-03-15 09:26:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/03/cura-de-dez-internetizare-leapsa-chinezeasca/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["leapsa", "online"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-11-23 11:10:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/11/concluzia-proasta-cu-marketingul-de-tara/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["branding", "business"]
 author: titus_capilnean
 ---

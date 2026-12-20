@@ -3,7 +3,7 @@ title: "Prima zi la job"
 date: 2009-05-25 18:57:00 +0000
 aliases:
   - "/2009/05/prima-zi-la-job/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["job", "online"]
 author: titus_capilnean
 ---

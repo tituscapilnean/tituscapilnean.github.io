@@ -3,7 +3,7 @@ title: "Una pe zi – KFC cu o reclama prost gandita"
 date: 2010-01-11 14:46:48 +0000
 aliases:
   - "/2010/01/una-pe-zi-kfc-cu-o-reclama-prost-gandita/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["kfc", "rasism"]
 author: titus_capilnean
 ---

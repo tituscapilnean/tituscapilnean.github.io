@@ -3,7 +3,7 @@ title: "De ce calitatea e mai importantă pe blog, pe termen lung, chiar dacă n
 date: 2010-11-11 12:00:56 +0000
 aliases:
   - "/2010/11/de-ce-calitatea-e-mai-importanta-pe-blog-pe-termen-lung-chiar-daca-nu-pare/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blogging"]
 author: titus_capilnean
 ---

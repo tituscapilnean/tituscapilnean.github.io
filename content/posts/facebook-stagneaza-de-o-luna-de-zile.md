@@ -4,7 +4,7 @@ date: 2010-06-22 10:19:14 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/06/facebook-stagneaza-de-o-luna-de-zile/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["utilizatori"]
 author: titus_capilnean
 ---

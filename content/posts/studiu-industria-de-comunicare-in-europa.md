@@ -3,7 +3,7 @@ title: "Studiu: Industria de comunicare în Europa (2012)"
 date: 2012-07-19 07:55:24 +0000
 aliases:
   - "/2012/07/studiu-industria-de-comunicare-in-europa/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["europa", "pr", "studiu"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

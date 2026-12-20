@@ -4,7 +4,7 @@ date: 2010-07-21 16:25:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/orange-online-meetup-live-e-mail-marketing/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog", "online-meetup", "orange"]
 author: titus_capilnean
 ---

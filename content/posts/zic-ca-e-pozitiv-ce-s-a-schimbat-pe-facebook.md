@@ -3,7 +3,7 @@ title: "Zic ca e pozitiv ce s-a schimbat pe Facebook"
 date: 2009-10-26 12:57:25 +0000
 aliases:
   - "/2009/10/zic-ca-e-pozitiv-ce-s-a-schimbat-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "schimbari", "social-media"]
 author: titus_capilnean
 ---

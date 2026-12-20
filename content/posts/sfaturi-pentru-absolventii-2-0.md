@@ -3,7 +3,7 @@ title: "Sfaturi pentru absolventii 2.0"
 date: 2010-12-07 14:00:15 +0000
 aliases:
   - "/2010/12/sfaturi-pentru-absolventii-2-0/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["angajare", "joburi"]
 author: titus_capilnean
 ---

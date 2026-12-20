@@ -3,7 +3,7 @@ title: "Rade-ti parul cu Gillette – te invata ei"
 date: 2009-05-28 16:01:00 +0000
 aliases:
   - "/2009/05/rade-ti-parul-cu-gillette-te-invata-ei/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

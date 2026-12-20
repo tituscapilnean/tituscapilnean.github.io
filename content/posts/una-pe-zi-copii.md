@@ -3,7 +3,7 @@ title: "Una pe zi – Entuziasmul copiilor"
 date: 2010-01-25 16:12:46 +0000
 aliases:
   - "/2010/01/una-pe-zi-copii/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["sociala", "uk"]
 author: titus_capilnean
 ---

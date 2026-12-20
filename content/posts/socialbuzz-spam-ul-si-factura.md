@@ -4,7 +4,7 @@ date: 2012-01-05 09:48:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/01/socialbuzz-spam-ul-si-factura/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["romania", "spam"]
 author: titus_capilnean
 ---

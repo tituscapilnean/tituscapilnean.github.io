@@ -4,7 +4,7 @@ date: 2010-03-22 23:14:53 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2010/03/scrisoare-deschisa-catre-metrorex-biciclete-la-metrou/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bicicleta", "metrou"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-10-08 10:30:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/10/mckinsey-doua-idei-despre-capital-digital/"
-categories: ["Business & Investitii"]
+categories: ["Romanian", "Business & Investitii"]
 tags: ["digital", "viitor"]
 author: titus_capilnean
 ---

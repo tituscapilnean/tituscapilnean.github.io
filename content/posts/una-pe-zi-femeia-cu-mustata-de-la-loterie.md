@@ -3,7 +3,7 @@ title: "Una pe zi – Femeia cu mustata de la Loterie"
 date: 2009-08-20 14:57:51 +0000
 aliases:
   - "/2009/08/una-pe-zi-femeia-cu-mustata-de-la-loterie/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["distractiv"]
 author: titus_capilnean
 ---

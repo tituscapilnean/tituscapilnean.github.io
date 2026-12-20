@@ -4,7 +4,7 @@ date: 2012-05-21 10:20:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/05/nu-dati-banii-pe-prostii-luati-voturi-de-la-copii/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "fail", "politica"]
 author: titus_capilnean
 ---

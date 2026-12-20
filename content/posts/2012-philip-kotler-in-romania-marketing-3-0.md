@@ -3,7 +3,7 @@ title: "(2012) Philip Kotler in Romania – Marketing 3.0"
 date: 2012-06-18 11:10:53 +0000
 aliases:
   - "/2012/06/2012-philip-kotler-in-romania-marketing-3-0/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "training"]
 author: titus_capilnean
 ---

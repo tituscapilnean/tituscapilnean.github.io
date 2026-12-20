@@ -3,7 +3,7 @@ title: "DigiCafe – joi, 23 Aprilie"
 date: 2009-04-21 12:31:00 +0000
 aliases:
   - "/2009/04/digicafe-joi-23-aprilie/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "online"]
 author: titus_capilnean
 ---

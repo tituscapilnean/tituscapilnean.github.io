@@ -3,7 +3,7 @@ title: "Effie – Castigatorii 2009"
 date: 2009-05-31 23:05:00 +0000
 aliases:
   - "/2009/05/effie-castigatorii-2009/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["rezultate"]
 author: titus_capilnean
 ---

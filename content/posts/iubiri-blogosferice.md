@@ -4,7 +4,7 @@ date: 2010-07-06 11:54:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/iubiri-blogosferice/"
-categories: ["Altele de online", "Social Media"]
+categories: ["Romanian", "Altele de online", "Social Media"]
 tags: ["distractiv", "femei", "wordpress"]
 author: titus_capilnean
 ---

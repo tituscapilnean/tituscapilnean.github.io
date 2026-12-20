@@ -3,7 +3,7 @@ title: "Facem o pădure"
 date: 2009-07-22 10:54:17 +0000
 aliases:
   - "/2009/07/facem-o-padure/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["anunt", "campanie", "responsabilitate"]
 author: titus_capilnean
 ---

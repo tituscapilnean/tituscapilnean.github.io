@@ -4,7 +4,7 @@ date: 2010-07-23 15:01:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/mare-7-0/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["mare"]
 author: titus_capilnean
 ---

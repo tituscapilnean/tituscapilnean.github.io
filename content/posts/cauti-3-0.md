@@ -3,7 +3,7 @@ title: "Cauti 3.0"
 date: 2009-05-20 04:09:00 +0000
 aliases:
   - "/2009/05/cauti-3-0/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "google", "search-engine"]
 author: titus_capilnean
 ---

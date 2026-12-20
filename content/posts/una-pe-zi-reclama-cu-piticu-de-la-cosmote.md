@@ -4,7 +4,7 @@ date: 2010-12-23 14:00:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/una-pe-zi-reclama-cu-piticu-de-la-cosmote/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bloggeri"]
 author: titus_capilnean
 ---

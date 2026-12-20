@@ -3,7 +3,7 @@ title: "PostWeekend"
 date: 2009-10-19 07:10:32 +0000
 aliases:
   - "/2009/10/postweekend/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: []
 author: titus_capilnean
 ---

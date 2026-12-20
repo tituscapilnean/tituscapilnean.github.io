@@ -3,7 +3,7 @@ title: "1 Mai muncitoresc vamaiot"
 date: 2010-04-28 20:38:46 +0000
 aliases:
   - "/2010/04/1-mai-muncitoresc-vamaiot/"
-categories: ["Altele de online", "Social Media"]
+categories: ["Romanian", "Altele de online", "Social Media"]
 tags: ["1-mai", "mare", "tweetmeet", "vama"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

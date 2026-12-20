@@ -3,7 +3,7 @@ title: "Playboy webcam casting"
 date: 2010-04-21 14:47:56 +0000
 aliases:
   - "/2010/04/playboy-webcam-casting/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["online"]
 author: titus_capilnean
 ---

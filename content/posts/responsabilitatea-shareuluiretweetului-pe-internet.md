@@ -4,7 +4,7 @@ date: 2013-02-11 10:34:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/responsabilitatea-shareuluiretweetului-pe-internet/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: ["online", "responsabilitate", "share"]
 author: titus_capilnean
 ---

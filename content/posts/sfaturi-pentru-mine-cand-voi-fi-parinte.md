@@ -4,7 +4,7 @@ date: 2010-10-31 16:33:39 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2010/10/sfaturi-pentru-mine-cand-voi-fi-parinte/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["copii", "personal"]
 author: titus_capilnean
 ---

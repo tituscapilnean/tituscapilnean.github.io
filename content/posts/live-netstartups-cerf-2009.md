@@ -3,7 +3,7 @@ title: "Live @ NetStartups – CERF 2009"
 date: 2009-06-04 13:39:00 +0000
 aliases:
   - "/2009/06/live-netstartups-cerf-2009/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["live-blog", "startup"]
 author: titus_capilnean
 ---

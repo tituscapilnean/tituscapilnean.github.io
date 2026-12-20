@@ -4,7 +4,7 @@ date: 2013-07-03 11:25:30 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2013/07/facebook-renunta-la-limitarea-de-20-pentru-cover-photo/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "reguli"]
 author: titus_capilnean
 ---

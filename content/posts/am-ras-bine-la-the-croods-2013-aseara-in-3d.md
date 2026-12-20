@@ -4,7 +4,7 @@ date: 2013-03-20 13:07:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/am-ras-bine-la-the-croods-2013-aseara-in-3d/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["3d", "cinema-city", "film"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2009-09-02 07:17:11 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2009/09/publicitate-care-o-simti/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["creativ", "media", "ooh"]
 author: titus_capilnean
 ---

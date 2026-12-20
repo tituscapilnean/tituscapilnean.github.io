@@ -4,7 +4,7 @@ date: 2009-09-14 11:19:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/comunicarea-cu-clientu-complicat/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "client", "comunicare"]
 author: titus_capilnean
 ---

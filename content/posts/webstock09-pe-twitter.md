@@ -4,7 +4,7 @@ date: 2009-09-21 20:42:03 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/09/webstock09-pe-twitter/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["twitter", "webstock-2009"]
 author: titus_capilnean
 ---

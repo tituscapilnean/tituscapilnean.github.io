@@ -3,7 +3,7 @@ title: "Una pe zi – Remake cu frigiderul"
 date: 2009-07-30 20:55:19 +0000
 aliases:
   - "/2009/07/una-pe-zi-remake-cu-frigiderul/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["bere"]
 author: titus_capilnean
 ---

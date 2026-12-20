@@ -3,7 +3,7 @@ title: "Niste concursuri faine de care nu stie multa lume"
 date: 2010-01-27 07:42:49 +0000
 aliases:
   - "/2010/01/niste-concursuri-faine-de-care-nu-stie-multa-lume/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["concursuri", "europa"]
 author: titus_capilnean
 ---

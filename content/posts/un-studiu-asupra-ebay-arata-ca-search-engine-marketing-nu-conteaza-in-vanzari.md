@@ -4,7 +4,7 @@ date: 2013-03-13 09:18:06 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/un-studiu-asupra-ebay-arata-ca-search-engine-marketing-nu-conteaza-in-vanzari/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["seo", "studiu"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

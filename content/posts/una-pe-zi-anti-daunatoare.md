@@ -4,7 +4,7 @@ date: 2009-07-27 20:13:30 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/una-pe-zi-anti-daunatoare/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

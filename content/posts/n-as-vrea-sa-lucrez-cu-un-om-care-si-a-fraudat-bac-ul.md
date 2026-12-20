@@ -4,7 +4,7 @@ date: 2013-07-05 09:11:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/07/n-as-vrea-sa-lucrez-cu-un-om-care-si-a-fraudat-bac-ul/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["2013"]
 author: titus_capilnean
 ---

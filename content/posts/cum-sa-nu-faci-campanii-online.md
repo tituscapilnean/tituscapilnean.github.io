@@ -4,7 +4,7 @@ date: 2012-10-09 08:54:33 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/10/cum-sa-nu-faci-campanii-online/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["asa-nu", "campanii", "cum-sa", "online"]
 author: titus_capilnean
 ---

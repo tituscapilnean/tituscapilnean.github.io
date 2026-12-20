@@ -3,7 +3,7 @@ title: "Digital Marketing World 2009"
 date: 2009-04-03 07:42:00 +0000
 aliases:
   - "/2009/04/digital-marketing-world-2009/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "inedit", "online"]
 author: titus_capilnean
 ---

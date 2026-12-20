@@ -4,7 +4,7 @@ date: 2010-04-02 08:42:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/04/maimuta-de-pe-facebook-are-peste-60-000-de-fani/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["distractiv", "facebook"]
 author: titus_capilnean
 ---

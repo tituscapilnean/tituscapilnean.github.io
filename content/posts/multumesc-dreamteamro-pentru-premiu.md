@@ -4,7 +4,7 @@ date: 2011-02-21 08:39:30 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/02/multumesc-dreamteamro-pentru-premiu/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["articol"]
 author: titus_capilnean
 ---

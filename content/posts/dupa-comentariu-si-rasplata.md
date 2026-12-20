@@ -3,7 +3,7 @@ title: "Dupa comentariu si rasplata"
 date: 2009-09-13 19:34:19 +0000
 aliases:
   - "/2009/09/dupa-comentariu-si-rasplata/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["wordpress"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "MiniTweetMeet sau de ce imi place social media"
 date: 2009-11-03 22:52:57 +0000
 aliases:
   - "/2009/11/minitweetmeet-sau-de-ce-imi-place-social-media/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["oameni", "tweetmeet", "twitter", "viata"]
 author: titus_capilnean
 ---

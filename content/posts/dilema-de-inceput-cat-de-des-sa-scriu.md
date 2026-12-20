@@ -3,7 +3,7 @@ title: "Dilema de inceput – cat de des sa scriu"
 date: 2011-01-14 07:00:18 +0000
 aliases:
   - "/2011/01/dilema-de-inceput-cat-de-des-sa-scriu/"
-categories: ["Sondaje și Studii"]
+categories: ["Romanian", "Sondaje și Studii"]
 tags: ["dileme", "sondaj"]
 author: titus_capilnean
 ---

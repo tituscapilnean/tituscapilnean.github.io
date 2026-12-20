@@ -4,7 +4,7 @@ date: 2010-06-01 22:04:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/internetics-hot-spot-1-pretul-e-cel-mai-tare-argument-de-buy/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: []
 author: titus_capilnean
 ---

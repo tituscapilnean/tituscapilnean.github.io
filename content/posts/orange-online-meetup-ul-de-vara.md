@@ -3,7 +3,7 @@ title: "Orange Online MeetUp-ul de vara"
 date: 2010-07-21 11:46:08 +0000
 aliases:
   - "/2010/07/orange-online-meetup-ul-de-vara/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["online-meetup", "orange"]
 author: titus_capilnean
 ---

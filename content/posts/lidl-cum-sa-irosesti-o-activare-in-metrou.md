@@ -4,7 +4,7 @@ date: 2014-02-05 14:35:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/02/lidl-cum-sa-irosesti-o-activare-in-metrou/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["concept", "fail", "qr-code"]
 author: titus_capilnean
 ---

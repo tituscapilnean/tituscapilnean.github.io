@@ -3,7 +3,7 @@ title: "Una pe zi – de criza cu Coca Cola"
 date: 2010-06-24 15:48:50 +0000
 aliases:
   - "/2010/06/una-pe-zi-de-criza-cu-coca-cola/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["superbowl"]
 author: titus_capilnean
 ---

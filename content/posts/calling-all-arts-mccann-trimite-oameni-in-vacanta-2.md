@@ -4,7 +4,7 @@ date: 2010-07-23 09:09:44 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/07/calling-all-arts-mccann-trimite-oameni-in-vacanta-2/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["joburi"]
 author: titus_capilnean
 ---

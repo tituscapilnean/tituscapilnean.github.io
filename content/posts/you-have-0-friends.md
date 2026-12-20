@@ -4,7 +4,7 @@ date: 2010-04-09 07:14:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/04/you-have-0-friends/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook"]
 author: titus_capilnean
 ---

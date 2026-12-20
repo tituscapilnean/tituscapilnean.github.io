@@ -3,7 +3,7 @@ title: "Una pe zi – Pentru dimineata, la micul dejun"
 date: 2010-01-04 17:22:47 +0000
 aliases:
   - "/2010/01/una-pe-zi-pentru-dimineata-la-micul-dejun/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["2010", "superbowl"]
 author: titus_capilnean
 ---

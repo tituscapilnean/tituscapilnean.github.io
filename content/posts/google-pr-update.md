@@ -3,7 +3,7 @@ title: "Google PR Update"
 date: 2009-11-02 12:09:56 +0000
 aliases:
   - "/2009/11/google-pr-update/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2009", "google"]
 author: titus_capilnean
 ---

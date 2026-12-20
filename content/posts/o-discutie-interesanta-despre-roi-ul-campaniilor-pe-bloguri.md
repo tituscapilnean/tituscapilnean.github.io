@@ -3,7 +3,7 @@ title: "O discutie interesanta despre ROI-ul campaniilor pe bloguri"
 date: 2011-05-20 06:00:24 +0000
 aliases:
   - "/2011/05/o-discutie-interesanta-despre-roi-ul-campaniilor-pe-bloguri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["bloguri", "campanie", "evaluare", "online", "raport"]
 author: titus_capilnean
 ---

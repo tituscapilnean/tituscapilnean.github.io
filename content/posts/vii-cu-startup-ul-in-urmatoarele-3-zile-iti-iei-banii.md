@@ -4,7 +4,7 @@ date: 2011-10-17 16:51:03 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/10/vii-cu-startup-ul-in-urmatoarele-3-zile-iti-iei-banii/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["how-to-web", "romania", "startup", "venture-capital"]
 author: titus_capilnean
 ---

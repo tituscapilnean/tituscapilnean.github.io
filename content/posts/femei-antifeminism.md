@@ -3,7 +3,7 @@ title: "Femei antifeminism"
 date: 2010-02-05 12:13:14 +0000
 aliases:
   - "/2010/02/femei-antifeminism/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["personal"]
 author: titus_capilnean
 ---

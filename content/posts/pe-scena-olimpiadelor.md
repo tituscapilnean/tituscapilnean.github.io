@@ -3,7 +3,7 @@ title: "Pe scena olimpiadelor"
 date: 2009-05-25 21:10:00 +0000
 aliases:
   - "/2009/05/pe-scena-olimpiadelor/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

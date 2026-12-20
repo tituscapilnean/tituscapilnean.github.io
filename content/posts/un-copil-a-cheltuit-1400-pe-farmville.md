@@ -3,7 +3,7 @@ title: "Un copil a cheltuit $1400 pe Farmville"
 date: 2010-04-08 16:50:38 +0000
 aliases:
   - "/2010/04/un-copil-a-cheltuit-1400-pe-farmville/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["copii", "facebook", "farmville"]
 author: titus_capilnean
 ---

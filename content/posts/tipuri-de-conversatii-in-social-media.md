@@ -3,7 +3,7 @@ title: "Tipuri de conversații în social media"
 date: 2012-04-05 11:19:56 +0000
 aliases:
   - "/2012/04/tipuri-de-conversatii-in-social-media/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["social-media"]
 author: titus_capilnean
 ---

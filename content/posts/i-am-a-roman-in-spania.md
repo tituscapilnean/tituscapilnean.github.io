@@ -3,7 +3,7 @@ title: "I am a “Roman in Spania”"
 date: 2009-05-26 05:17:00 +0000
 aliases:
   - "/2009/05/i-am-a-roman-in-spania/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["aiesec", "campanie", "guvern", "print"]
 author: titus_capilnean
 ---

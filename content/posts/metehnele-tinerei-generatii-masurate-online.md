@@ -3,7 +3,7 @@ title: "Metehnele tinerei generații – măsurate online"
 date: 2012-06-08 10:37:45 +0000
 aliases:
   - "/2012/06/metehnele-tinerei-generatii-masurate-online/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["online", "studiu", "tineri"]
 author: titus_capilnean
 ---

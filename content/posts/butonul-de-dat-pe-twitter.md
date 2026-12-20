@@ -4,7 +4,7 @@ date: 2010-01-26 06:14:50 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/butonul-de-dat-pe-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["share", "twitter"]
 author: titus_capilnean
 ---

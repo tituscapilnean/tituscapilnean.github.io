@@ -3,7 +3,7 @@ title: "Leapsa: 10 motive pentru Olimpiadele Comunicarii – Multumiri"
 date: 2009-04-15 03:44:00 +0000
 aliases:
   - "/2009/04/leapsa-10-motive-pentru-olimpiadele-comunicarii-multumiri/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "leapsa", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

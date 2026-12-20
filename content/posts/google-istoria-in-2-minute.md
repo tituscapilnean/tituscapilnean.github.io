@@ -3,7 +3,7 @@ title: "Google – Istoria in 2 minute"
 date: 2009-10-31 14:40:13 +0000
 aliases:
   - "/2009/10/google-istoria-in-2-minute/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["google", "istorie", "web-2.0"]
 author: titus_capilnean
 ---

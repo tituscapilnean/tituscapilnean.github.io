@@ -4,7 +4,7 @@ date: 2011-07-29 10:39:13 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/cel-mai-bun-sofer-din-grand-prix-ul-blogosferei/"
-categories: ["Evenimente", "Publicitate"]
+categories: ["Romanian", "Evenimente", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

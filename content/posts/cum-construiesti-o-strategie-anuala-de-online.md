@@ -4,7 +4,7 @@ date: 2011-01-03 09:09:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/01/cum-construiesti-o-strategie-anuala-de-online/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["online", "social-media", "strategie"]
 author: titus_capilnean
 ---

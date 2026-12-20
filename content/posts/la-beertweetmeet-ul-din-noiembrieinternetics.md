@@ -3,7 +3,7 @@ title: "La #beertweetmeet-ul din Noiembrie/Internetics"
 date: 2009-11-12 12:32:41 +0000
 aliases:
   - "/2009/11/la-beertweetmeet-ul-din-noiembrieinternetics/"
-categories: ["Altele de online", "Evenimente", "Social Media"]
+categories: ["Romanian", "Altele de online", "Evenimente", "Social Media"]
 tags: ["social-media", "twitter"]
 author: titus_capilnean
 ---

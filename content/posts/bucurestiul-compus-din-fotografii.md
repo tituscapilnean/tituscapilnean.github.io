@@ -4,7 +4,7 @@ date: 2010-05-17 19:53:34 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/bucurestiul-compus-din-fotografii/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "fotografie"]
 author: titus_capilnean
 ---

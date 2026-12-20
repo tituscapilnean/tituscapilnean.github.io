@@ -3,7 +3,7 @@ title: "13 idei noi, 18 minute fiecare"
 date: 2009-09-23 09:36:27 +0000
 aliases:
   - "/2009/09/13-idei-noi-18-minute-fiecare/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["concurs", "despre", "tedx", "tedxbucharest", "vorbitori"]
 author: titus_capilnean
 ---

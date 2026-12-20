@@ -3,7 +3,7 @@ title: "Cu cine (nu) ma vad la evenimentul BCR #refinantare?"
 date: 2011-07-14 09:49:35 +0000
 aliases:
   - "/2011/07/cu-cine-ma-vad-la-evenimentul-bcr-refinantare/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["bcr", "blogal-intiative", "campanie", "refinantare"]
 author: titus_capilnean
 ---

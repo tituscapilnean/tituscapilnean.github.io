@@ -3,7 +3,7 @@ title: "Una pe zi – Sprite disperat"
 date: 2009-07-06 20:00:00 +0000
 aliases:
   - "/2009/07/una-pe-zi-pauza-de-reclame/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

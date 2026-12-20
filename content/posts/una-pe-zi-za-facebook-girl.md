@@ -3,7 +3,7 @@ title: "Una pe zi – za Facebook Girl"
 date: 2009-09-15 14:16:05 +0000
 aliases:
   - "/2009/09/una-pe-zi-za-facebook-girl/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["spoof"]
 author: titus_capilnean
 ---

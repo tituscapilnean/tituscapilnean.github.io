@@ -3,7 +3,7 @@ title: "TEDxBucharest 2010 – live HD & TwitterWall"
 date: 2010-10-15 07:35:55 +0000
 aliases:
   - "/2010/10/tedxbucharest-2010-live-hd-twitterwall/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2010", "tedxbucharest"]
 author: titus_capilnean
 ---

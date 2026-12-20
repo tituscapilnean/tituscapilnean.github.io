@@ -3,7 +3,7 @@ title: "Risipa si gunoi la Universitate"
 date: 2009-10-05 23:20:50 +0000
 aliases:
   - "/2009/10/risipa-si-gunoi-la-universitate/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["bucuresti", "carte", "fail", "mizerie"]
 author: titus_capilnean
 ---

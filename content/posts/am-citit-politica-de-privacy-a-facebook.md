@@ -4,7 +4,7 @@ date: 2010-05-18 12:07:00 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/am-citit-politica-de-privacy-a-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook"]
 author: titus_capilnean
 ---

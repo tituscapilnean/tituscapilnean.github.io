@@ -4,7 +4,7 @@ date: 2010-05-12 19:41:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/web-4-0-e-departe/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["viitor", "web-2.0"]
 author: titus_capilnean
 ---

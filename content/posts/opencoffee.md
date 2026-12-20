@@ -3,7 +3,7 @@ title: "Opencoffee"
 date: 2009-09-10 14:11:05 +0000
 aliases:
   - "/2009/09/opencoffee/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["online", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

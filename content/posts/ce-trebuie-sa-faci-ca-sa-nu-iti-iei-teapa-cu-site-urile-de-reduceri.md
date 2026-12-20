@@ -4,7 +4,7 @@ date: 2011-09-18 21:04:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/09/ce-trebuie-sa-faci-ca-sa-nu-iti-iei-teapa-cu-site-urile-de-reduceri/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["groupon", "teapa"]
 author: titus_capilnean
 ---

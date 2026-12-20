@@ -4,7 +4,7 @@ date: 2010-08-27 08:31:30 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/08/asa-a-aratat-protestul-de-azi-de-la-guvern/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["poze", "revolutie"]
 author: titus_capilnean
 ---

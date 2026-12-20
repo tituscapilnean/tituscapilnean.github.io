@@ -4,7 +4,7 @@ date: 2012-12-14 09:50:37 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2012/12/maps-pe-iphone-google-se-intoarce/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["apple", "fun", "google"]
 author: titus_capilnean
 ---

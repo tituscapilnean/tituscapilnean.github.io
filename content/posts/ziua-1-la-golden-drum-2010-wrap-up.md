@@ -4,7 +4,7 @@ date: 2010-10-06 21:25:20 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/ziua-1-la-golden-drum-2010-wrap-up/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["2010", "golden-drum"]
 author: titus_capilnean
 ---

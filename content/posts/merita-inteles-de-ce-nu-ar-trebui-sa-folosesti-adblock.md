@@ -3,7 +3,7 @@ title: "Merita inteles de ce nu ar trebui sa folosesti AdBlock"
 date: 2011-01-05 10:37:38 +0000
 aliases:
   - "/2011/01/merita-inteles-de-ce-nu-ar-trebui-sa-folosesti-adblock/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["munca"]
 author: titus_capilnean
 ---

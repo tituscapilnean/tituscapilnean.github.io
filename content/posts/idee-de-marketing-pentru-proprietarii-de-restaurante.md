@@ -4,7 +4,7 @@ date: 2010-09-28 12:32:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/09/idee-de-marketing-pentru-proprietarii-de-restaurante/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["nokia", "web-2.0"]
 author: titus_capilnean
 ---

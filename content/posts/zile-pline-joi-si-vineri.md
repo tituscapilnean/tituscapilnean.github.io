@@ -3,7 +3,7 @@ title: "Zile pline – joi si vineri"
 date: 2009-10-15 09:02:10 +0000
 aliases:
   - "/2009/10/zile-pline-joi-si-vineri/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["comics"]
 author: titus_capilnean
 ---

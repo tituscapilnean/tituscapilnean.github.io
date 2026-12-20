@@ -3,7 +3,7 @@ title: "Zoozoo Vodafone"
 date: 2009-05-22 02:14:00 +0000
 aliases:
   - "/2009/05/zoozoo-vodafone/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["distractiv", "vodafone"]
 author: titus_capilnean
 ---

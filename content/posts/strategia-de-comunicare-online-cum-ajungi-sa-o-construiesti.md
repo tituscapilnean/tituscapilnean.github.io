@@ -4,7 +4,7 @@ date: 2011-05-17 10:06:44 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2011/05/strategia-de-comunicare-online-cum-ajungi-sa-o-construiesti/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["aiesec", "conferinta", "online", "strategie", "training"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

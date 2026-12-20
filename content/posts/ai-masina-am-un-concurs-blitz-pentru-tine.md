@@ -4,7 +4,7 @@ date: 2011-07-28 05:07:57 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/ai-masina-am-un-concurs-blitz-pentru-tine/"
-categories: ["Evenimente", "Marketing"]
+categories: ["Romanian", "Evenimente", "Marketing"]
 tags: ["concurs", "masina", "premiu"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-03-21 13:37:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/dragi-recruiteri-endorsement-ul-de-pe-linkedin-e-o-prostie/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["linkedin", "recrutare"]
 author: titus_capilnean
 ---

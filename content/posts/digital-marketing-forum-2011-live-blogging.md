@@ -4,7 +4,7 @@ date: 2011-02-22 07:34:38 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/digital-marketing-forum-2011-live-blogging/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["conferinta", "live-blog", "online"]
 author: titus_capilnean
 ---

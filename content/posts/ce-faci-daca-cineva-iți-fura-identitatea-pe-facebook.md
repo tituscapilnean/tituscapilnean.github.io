@@ -4,7 +4,7 @@ date: 2010-11-29 13:17:09 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/ce-faci-daca-cineva-iți-fura-identitatea-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "furt"]
 author: titus_capilnean
 ---

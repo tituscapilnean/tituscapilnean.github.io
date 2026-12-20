@@ -3,7 +3,7 @@ title: "Facebook profita de Twitter"
 date: 2009-08-21 08:20:45 +0000
 aliases:
   - "/2009/08/facebook-profita-de-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["anunt", "facebook", "social-media", "twitter"]
 author: titus_capilnean
 ---

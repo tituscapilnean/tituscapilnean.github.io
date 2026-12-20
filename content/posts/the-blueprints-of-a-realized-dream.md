@@ -4,7 +4,7 @@ date: 2009-10-12 13:32:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/10/the-blueprints-of-a-realized-dream/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["despre", "stire", "tedx", "tedxbucharest"]
 author: titus_capilnean
 ---

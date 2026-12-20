@@ -4,7 +4,7 @@ date: 2009-08-19 12:16:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/poza-de-grup-a-internetului-social-media/"
-categories: ["Altele de online", "Social Media"]
+categories: ["Romanian", "Altele de online", "Social Media"]
 tags: ["online", "poza", "social-media"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "4 pasi pentru o prezenta solida in Social Media"
 date: 2011-02-01 12:00:00 +0000
 aliases:
   - "/2011/02/4-pasi-pentru-o-prezenta-solida-in-social-media/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: []
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2020-06-07 21:07:09 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2020/06/capitolul-1-relatiile-publice-fundamente-si-teorii/"
-categories: ["PR 3.0"]
+categories: ["Romanian", "PR 3.0"]
 tags: []
 author: titus_capilnean
 ---

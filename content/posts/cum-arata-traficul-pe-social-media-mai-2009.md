@@ -3,7 +3,7 @@ title: "Cum arată traficul pe Social Media – Mai 2009"
 date: 2009-06-23 04:42:00 +0000
 aliases:
   - "/2009/06/cum-arata-traficul-pe-social-media-mai-2009/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "social-media", "trafic"]
 author: titus_capilnean
 ---

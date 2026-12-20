@@ -3,7 +3,7 @@ title: "Căutare semantică pe Google și ce înseamnă asta pentru SEOiști"
 date: 2012-03-27 11:50:29 +0000
 aliases:
   - "/2012/03/cautare-semantica-pe-google-si-ce-inseamna-asta-pentru-seoisti/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["google", "seo"]
 author: titus_capilnean
 ---

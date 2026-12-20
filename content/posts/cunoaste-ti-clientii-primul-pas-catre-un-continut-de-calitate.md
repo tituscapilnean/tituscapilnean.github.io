@@ -4,7 +4,7 @@ date: 2011-02-18 08:25:19 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2011/02/cunoaste-ti-clientii-primul-pas-catre-un-continut-de-calitate/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["client", "continut", "cum-sa", "vox-populi"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2014-04-09 08:05:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2014/04/sfaturi-de-calatorie-pe-blogul-isro-solutions/"
-categories: ["Turism"]
+categories: ["Romanian", "Turism"]
 tags: ["calatorii"]
 author: titus_capilnean
 ---

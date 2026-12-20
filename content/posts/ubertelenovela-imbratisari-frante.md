@@ -3,7 +3,7 @@ title: "uberTelenovela Imbratisari frante"
 date: 2009-09-16 21:03:10 +0000
 aliases:
   - "/2009/09/ubertelenovela-imbratisari-frante/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["analiza", "film", "recenzie"]
 author: titus_capilnean
 ---

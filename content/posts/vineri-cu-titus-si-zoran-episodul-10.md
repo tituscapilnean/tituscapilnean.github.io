@@ -2,7 +2,7 @@
 title: "Vineri cu Titus și Zoran – episodul 10"
 date: 2025-10-10 13:00:00 +0300
 lastmod: 2026-03-16 21:17:50 -0700
-categories: [Podcast, Romania]
+categories: [Romanian, Podcast, Romania]
 tags: [diaspora, romania, societate, oportunitate]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-11-08 10:02:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/brainstorming-pe-twitter-rebrandlife/"
-categories: ["Publicitate", "Social Media"]
+categories: ["Romanian", "Publicitate", "Social Media"]
 tags: ["twitter"]
 author: titus_capilnean
 ---

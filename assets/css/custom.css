@@ -73,3 +73,36 @@ main article > header img.rounded-full,
 .heading-anchor::before {
   content: '#';
 }
+
+/* All posts / English / Română */
+.language-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.language-switch a {
+  padding: 0.25rem 0.9rem;
+  border: 1px solid rgb(var(--color-neutral-300));
+  border-radius: 999px;
+  color: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dark .language-switch a {
+  border-color: rgb(var(--color-neutral-600));
+}
+
+.language-switch a:hover {
+  border-color: rgb(var(--color-primary-500));
+}
+
+.language-switch a[aria-current],
+.dark .language-switch a[aria-current] {
+  border-color: transparent;
+  background: var(--brand-gradient);
+  color: #16181c;
+}

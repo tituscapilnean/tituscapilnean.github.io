@@ -4,7 +4,7 @@ date: 2010-10-19 16:40:21 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/10/una-pe-zi-pe-aceeasi-lungime-de-unda/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["online", "vodafone"]
 author: titus_capilnean
 ---

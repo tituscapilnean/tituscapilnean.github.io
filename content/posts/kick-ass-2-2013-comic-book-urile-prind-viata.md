@@ -4,7 +4,7 @@ date: 2013-08-13 12:51:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/08/kick-ass-2-2013-comic-book-urile-prind-viata/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["comedie", "comics", "film"]
 author: titus_capilnean
 ---

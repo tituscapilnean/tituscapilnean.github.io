@@ -4,7 +4,7 @@ date: 2013-03-28 14:33:32 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/03/analizeaza-ti-urmaritorii-de-pe-twitter-cu-followerwonk/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["influenta", "twitter"]
 author: titus_capilnean
 ---

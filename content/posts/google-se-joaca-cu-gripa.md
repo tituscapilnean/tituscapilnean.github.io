@@ -3,7 +3,7 @@ title: "Google se joaca cu gripa"
 date: 2009-10-09 09:24:00 +0000
 aliases:
   - "/2009/10/google-se-joaca-cu-gripa/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["google", "inedit", "social-media", "trenduri"]
 author: titus_capilnean
 ---

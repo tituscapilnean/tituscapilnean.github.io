@@ -4,7 +4,7 @@ date: 2011-02-11 08:00:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/02/lectie-scurta-despre-seo-si-twitter/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["campanii", "google", "integrare", "seo", "social-media", "vox-populi"]
 author: titus_capilnean
 ---

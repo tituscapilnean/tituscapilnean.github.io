@@ -2,7 +2,7 @@
 title: "Vineri cu Titus și Zoran – episodul 15"
 date: 2026-01-02 13:00:00 +0300
 lastmod: 2026-03-16 21:17:50 -0700
-categories: [Podcast, Romania]
+categories: [Romanian, Podcast, Romania]
 tags: ["2026", romania]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-11-19 12:47:49 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/11/scurt-exercitiu-de-matematica-pentru-publicitarii-romani/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["international"]
 author: titus_capilnean
 ---

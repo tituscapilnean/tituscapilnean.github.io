@@ -3,7 +3,7 @@ title: "Noapte in Herastrau – distractii de nunta si muzica funk"
 date: 2009-08-23 10:51:31 +0000
 aliases:
   - "/2009/08/noapte-in-herastrau-distractii-de-nunta-si-muzica-funk/"
-categories: ["Altele de online", "Evenimente"]
+categories: ["Romanian", "Altele de online", "Evenimente"]
 tags: ["distractiv", "muzica", "prieteni", "weekend"]
 author: titus_capilnean
 ---

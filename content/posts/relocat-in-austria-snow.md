@@ -3,7 +3,7 @@ title: "Relocat in Austria – Snow"
 date: 2009-10-25 07:01:46 +0000
 aliases:
   - "/2009/10/relocat-in-austria-snow/"
-categories: ["Evenimente", "Turism"]
+categories: ["Romanian", "Evenimente", "Turism"]
 tags: ["austria", "decembrie", "snow-explosion", "snowboard", "zapada"]
 author: titus_capilnean
 ---

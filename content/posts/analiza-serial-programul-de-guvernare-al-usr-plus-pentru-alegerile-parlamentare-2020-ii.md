@@ -4,7 +4,7 @@ date: 2020-11-02 04:26:24 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2020/11/analiza-serial-programul-de-guvernare-al-usr-plus-pentru-alegerile-parlamentare-2020-ii/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: []
 author: titus_capilnean
 ---

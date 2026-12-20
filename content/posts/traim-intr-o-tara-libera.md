@@ -4,7 +4,7 @@ date: 2010-03-26 13:08:08 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/traim-intr-o-tara-libera/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["china", "google"]
 author: titus_capilnean
 ---

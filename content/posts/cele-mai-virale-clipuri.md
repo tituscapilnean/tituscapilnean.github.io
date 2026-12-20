@@ -3,7 +3,7 @@ title: "Cele mai virale clipuri"
 date: 2009-06-29 07:21:00 +0000
 aliases:
   - "/2009/06/cele-mai-virale-clipuri/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["top", "viral"]
 author: titus_capilnean
 ---

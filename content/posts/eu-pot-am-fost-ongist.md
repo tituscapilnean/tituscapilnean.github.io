@@ -4,7 +4,7 @@ date: 2009-10-14 09:13:27 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/10/eu-pot-am-fost-ongist/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["aiesec", "bucuresti", "recrutare"]
 author: titus_capilnean
 ---

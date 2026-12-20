@@ -4,7 +4,7 @@ date: 2012-12-18 14:15:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/12/frica-de-necunoscut-cookies-si-parlamentarii-europeni/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["iab", "ue"]
 author: titus_capilnean
 ---

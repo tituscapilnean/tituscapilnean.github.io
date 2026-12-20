@@ -4,7 +4,7 @@ date: 2011-07-27 08:00:03 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/07/super-8-la-movieplex-bucuresti/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["film", "vox-populi"]
 author: titus_capilnean
 ---

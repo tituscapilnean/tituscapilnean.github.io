@@ -3,7 +3,7 @@ title: "Examen de publicitate"
 date: 2009-07-16 05:37:32 +0000
 aliases:
   - "/2009/07/examen-de-publicitate/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["concurs", "premiu", "print", "video"]
 author: titus_capilnean
 ---

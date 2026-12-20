@@ -4,7 +4,7 @@ date: 2012-02-14 12:05:48 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/02/pune-umarul-la-reconstructia-breslei-de-relatii-publice-in-romania/"
-categories: ["Relatii Publice"]
+categories: ["Romanian", "Relatii Publice"]
 tags: []
 author: titus_capilnean
 ---

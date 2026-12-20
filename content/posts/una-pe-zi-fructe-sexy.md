@@ -3,7 +3,7 @@ title: "Una pe zi – Fructe sexy"
 date: 2010-09-15 15:11:00 +0000
 aliases:
   - "/2010/09/una-pe-zi-fructe-sexy/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: []
 author: titus_capilnean
 ---

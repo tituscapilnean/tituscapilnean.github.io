@@ -4,7 +4,7 @@ date: 2011-04-20 11:25:17 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/04/problema-e-la-departamentul-de-marketing-si-comunicare/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "media", "online", "social-media"]
 author: titus_capilnean
 ---

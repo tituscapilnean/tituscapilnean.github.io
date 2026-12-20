@@ -3,7 +3,7 @@ title: "[Spoof] Campania – Romania, the land of choice via HappyFish"
 date: 2009-06-15 18:25:00 +0000
 aliases:
   - "/2009/06/spoof-campania-romania-the-land-of-choice-via-happyfish/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["campanie", "romania", "spoof"]
 author: titus_capilnean
 ---

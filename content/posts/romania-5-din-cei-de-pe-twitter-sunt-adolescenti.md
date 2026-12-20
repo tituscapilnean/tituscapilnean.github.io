@@ -4,7 +4,7 @@ date: 2009-08-05 19:04:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/romania-5-din-cei-de-pe-twitter-sunt-adolescenti/"
-categories: ["Marketing", "Social Media"]
+categories: ["Romanian", "Marketing", "Social Media"]
 tags: ["analiza", "online", "social-media", "statistica", "twitter"]
 author: titus_capilnean
 ---

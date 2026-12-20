@@ -3,7 +3,7 @@ title: "Gara de Arta"
 date: 2009-05-13 17:18:00 +0000
 aliases:
   - "/2009/05/gara-de-arta/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["arta", "campanie", "metrou"]
 author: titus_capilnean
 ---

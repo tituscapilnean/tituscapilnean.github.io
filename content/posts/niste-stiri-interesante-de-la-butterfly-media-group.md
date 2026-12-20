@@ -4,7 +4,7 @@ date: 2012-12-04 16:17:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/12/niste-stiri-interesante-de-la-butterfly-media-group/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["international", "romania", "social-media"]
 author: titus_capilnean
 ---

@@ -6,6 +6,7 @@
 {{ else }}
   <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">Page {{ $paginator.PageNumber }}</h1>
 {{ end }}
+{{ partial "language-switch.html" . }}
 <section class="home-posts space-y-10 w-full">
   {{ range $paginator.Pages }}
     {{ partial "article-link/simple.html" . }}

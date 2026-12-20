@@ -4,7 +4,7 @@ date: 2010-05-31 16:32:14 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/05/orange-online-meetup-6-live-blogging/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["live-blog", "orange-concept-store", "orange-meetup"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2013-04-16 07:52:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/04/nu-da-report-la-orice-tampenie-irelevanta-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2013", "facebook"]
 author: titus_capilnean
 ---

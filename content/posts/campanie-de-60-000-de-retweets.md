@@ -4,7 +4,7 @@ date: 2009-12-07 10:55:47 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/12/campanie-de-60-000-de-retweets/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["apple", "campanie", "exemplu", "twitter"]
 author: titus_capilnean
 ---

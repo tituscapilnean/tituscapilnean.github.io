@@ -4,7 +4,7 @@ date: 2009-07-29 20:16:25 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/07/marea-2-0-ziua-3/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "job", "mare"]
 author: titus_capilnean
 ---

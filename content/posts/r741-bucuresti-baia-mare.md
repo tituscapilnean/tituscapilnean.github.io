@@ -3,7 +3,7 @@ title: "R741 – Bucuresti – Baia Mare"
 date: 2009-04-17 03:00:00 +0000
 aliases:
   - "/2009/04/r741-bucuresti-baia-mare/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["locuri-de-blog"]
 author: titus_capilnean
 ---

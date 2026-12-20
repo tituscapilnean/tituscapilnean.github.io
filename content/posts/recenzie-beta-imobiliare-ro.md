@@ -3,7 +3,7 @@ title: "Studentul inchiriaza, Tanarul cumpara de pe beta.imobiliare.ro"
 date: 2009-07-29 03:46:09 +0000
 aliases:
   - "/2009/07/recenzie-beta-imobiliare-ro/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["analiza", "campanie", "online"]
 author: titus_capilnean
 ---

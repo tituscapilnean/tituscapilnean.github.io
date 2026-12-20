@@ -3,7 +3,7 @@ title: "E ok, ca blogger, sa refuzi invitatii la evenimente"
 date: 2011-04-28 05:56:07 +0000
 aliases:
   - "/2011/04/e-ok-ca-blogger-sa-refuzi-invitatii-la-evenimente/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["blogger", "invitatii"]
 author: titus_capilnean
 ---

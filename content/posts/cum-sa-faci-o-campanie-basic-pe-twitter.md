@@ -3,7 +3,7 @@ title: "Cum sa faci o campanie basic pe Twitter"
 date: 2011-01-11 08:00:38 +0000
 aliases:
   - "/2011/01/cum-sa-faci-o-campanie-basic-pe-twitter/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanii", "cum-sa-faci", "ghiduri", "twitter"]
 author: titus_capilnean
 ---

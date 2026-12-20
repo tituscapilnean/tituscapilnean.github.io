@@ -3,7 +3,7 @@ title: "Manifest – cei 10% ”N-ai tupeu”"
 date: 2009-07-01 11:41:00 +0000
 aliases:
   - "/2009/07/manifest-cei-10-”n-ai-tupeu”/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["viral"]
 author: titus_capilnean
 ---

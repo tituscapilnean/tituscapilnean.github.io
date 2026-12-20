@@ -4,7 +4,7 @@ date: 2011-06-21 06:33:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/idei-de-la-marketing-360-live-blogging/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["comunicare", "idei", "live-blog", "online"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-11-15 07:00:34 +0000
 lastmod: 2026-03-16 21:58:53 -0700
 aliases:
   - "/2010/11/cum-sa-faci-o-campanie-basic-pe-facebook/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["campanii", "cum-sa-faci", "facebook", "ghiduri"]
 author: titus_capilnean
 ---

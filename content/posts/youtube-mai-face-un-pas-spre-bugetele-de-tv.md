@@ -3,7 +3,7 @@ title: "Youtube mai face un pas spre bugetele de TV"
 date: 2012-04-02 09:52:31 +0000
 aliases:
   - "/2012/04/youtube-mai-face-un-pas-spre-bugetele-de-tv/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["ads", "tv", "youtube"]
 author: titus_capilnean
 ---

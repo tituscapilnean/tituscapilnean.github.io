@@ -4,7 +4,7 @@ date: 2009-08-17 08:54:56 +0000
 lastmod: 2026-11-02 22:45:33 -0800
 aliases:
   - "/2009/08/social-media-este-activitatea-nr-1-pe-net/"
-categories: ["Evenimente", "Social Media"]
+categories: ["Romanian", "Evenimente", "Social Media"]
 tags: ["anunt", "comunicare", "inedit", "online", "social-media", "video"]
 author: titus_capilnean
 ---

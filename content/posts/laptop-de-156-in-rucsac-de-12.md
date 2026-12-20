@@ -4,7 +4,7 @@ date: 2010-06-05 21:41:51 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/laptop-de-156-in-rucsac-de-12/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["concurs"]
 author: titus_capilnean
 ---

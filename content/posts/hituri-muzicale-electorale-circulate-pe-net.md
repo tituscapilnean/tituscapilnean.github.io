@@ -4,7 +4,7 @@ date: 2009-12-11 11:17:38 +0000
 lastmod: 2026-03-16 22:10:12 -0700
 aliases:
   - "/2009/12/hituri-muzicale-electorale-circulate-pe-net/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["basescu", "geoana", "muzica", "social-media", "teapa"]
 author: titus_capilnean
 ---

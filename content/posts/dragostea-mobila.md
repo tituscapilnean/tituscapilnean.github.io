@@ -3,7 +3,7 @@ title: "Dragostea mobila"
 date: 2009-05-05 04:00:00 +0000
 aliases:
   - "/2009/05/dragostea-mobila/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["comunicare", "orange", "vodafone"]
 author: titus_capilnean
 ---

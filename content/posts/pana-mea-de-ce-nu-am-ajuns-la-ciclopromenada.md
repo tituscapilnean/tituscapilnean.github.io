@@ -3,7 +3,7 @@ title: "Pana mea / de ce nu am ajuns la Ciclopromenada"
 date: 2009-08-22 15:41:44 +0000
 aliases:
   - "/2009/08/pana-mea-de-ce-nu-am-ajuns-la-ciclopromenada/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["bucuresti", "cu-bicicleta", "inedit", "romania"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2010-12-21 12:01:40 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/aplicatie-noua-pentru-nokia-cititorul-de-titusblog-net/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["aplicatie", "nokia", "ovi"]
 author: titus_capilnean
 ---

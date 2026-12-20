@@ -3,7 +3,7 @@ title: "În care dintre personaje te recunoști?"
 date: 2010-02-28 21:40:36 +0000
 aliases:
   - "/2010/02/in-care-dintre-personaje-te-recunoști/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["samsung", "viral", "youtube"]
 author: titus_capilnean
 ---

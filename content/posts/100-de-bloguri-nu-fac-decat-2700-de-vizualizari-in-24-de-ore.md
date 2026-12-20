@@ -3,7 +3,7 @@ title: "100 de bloguri nu fac decât 2700 de vizualizări în 24 de ore"
 date: 2012-07-17 10:14:02 +0000
 aliases:
   - "/2012/07/100-de-bloguri-nu-fac-decat-2700-de-vizualizari-in-24-de-ore/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["blogosfera", "campanii", "lansare"]
 author: titus_capilnean
 ---

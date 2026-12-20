@@ -4,7 +4,7 @@ date: 2012-08-20 11:38:31 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2012/08/skilluri-noi-pentru-specialistul-de-marcom/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["caracteristici", "online", "recrutare"]
 author: titus_capilnean
 ---

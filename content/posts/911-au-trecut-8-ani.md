@@ -4,7 +4,7 @@ date: 2009-09-11 10:17:39 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/911-au-trecut-8-ani/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["americani", "social-media", "sua"]
 author: titus_capilnean
 ---

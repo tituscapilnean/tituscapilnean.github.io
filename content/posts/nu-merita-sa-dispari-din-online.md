@@ -4,7 +4,7 @@ date: 2010-01-14 19:59:04 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/01/nu-merita-sa-dispari-din-online/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["social-media"]
 author: titus_capilnean
 ---

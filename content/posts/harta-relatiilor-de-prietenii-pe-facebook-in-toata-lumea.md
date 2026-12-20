@@ -4,7 +4,7 @@ date: 2010-12-14 09:04:11 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/12/harta-relatiilor-de-prietenii-pe-facebook-in-toata-lumea/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "harta"]
 author: titus_capilnean
 ---

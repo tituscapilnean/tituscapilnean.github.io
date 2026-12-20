@@ -4,7 +4,7 @@ date: 2010-06-02 11:21:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/06/iphone-3g-care-nu-mai-merge/"
-categories: ["Cu telefonul"]
+categories: ["Romanian", "Cu telefonul"]
 tags: []
 author: titus_capilnean
 ---

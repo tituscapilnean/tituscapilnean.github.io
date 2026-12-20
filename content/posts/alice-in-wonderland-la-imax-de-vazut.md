@@ -3,7 +3,7 @@ title: "Alice in Wonderland la IMAX – de vazut"
 date: 2010-03-04 13:51:00 +0000
 aliases:
   - "/2010/03/alice-in-wonderland-la-imax-de-vazut/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["imax", "samsung"]
 author: titus_capilnean
 ---

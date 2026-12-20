@@ -3,7 +3,7 @@ title: "Ad-Couture – Luni, 13 Aprilie"
 date: 2009-04-13 18:00:00 +0000
 aliases:
   - "/2009/04/ad-couture-luni-13-aprilie/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "emisiune", "live-blog"]
 author: titus_capilnean
 ---

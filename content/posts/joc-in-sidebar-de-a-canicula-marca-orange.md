@@ -4,7 +4,7 @@ date: 2009-08-17 11:15:12 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/joc-in-sidebar-de-a-canicula-marca-orange/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["blogosfera", "joc", "online", "orange"]
 author: titus_capilnean
 ---

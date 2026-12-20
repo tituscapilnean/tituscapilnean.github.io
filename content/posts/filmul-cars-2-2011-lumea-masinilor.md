@@ -4,7 +4,7 @@ date: 2011-08-05 10:45:19 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/08/filmul-cars-2-2011-lumea-masinilor/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["bloggeri", "film", "imax", "samsung"]
 author: titus_capilnean
 ---

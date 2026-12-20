@@ -3,7 +3,7 @@ title: "Una pe zi – Angajeaza-te in agentie"
 date: 2009-07-21 17:48:24 +0000
 aliases:
   - "/2009/07/una-pe-zi-angajeaza-te-in-agentie/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["agentie", "angajare", "cariera"]
 author: titus_capilnean
 ---

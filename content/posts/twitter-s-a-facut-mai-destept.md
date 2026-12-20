@@ -4,7 +4,7 @@ date: 2009-11-16 15:59:57 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/11/twitter-s-a-facut-mai-destept/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["inedit", "schimbare", "social-media", "twitter"]
 author: titus_capilnean
 ---

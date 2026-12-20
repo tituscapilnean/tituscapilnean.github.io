@@ -3,7 +3,7 @@ title: "Cateva cuvinte despre RoFacebook Survey 2010"
 date: 2010-07-26 11:53:36 +0000
 aliases:
   - "/2010/07/cateva-cuvinte-despre-rofacebook-survey-2010/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["analiza", "facebook", "studiu"]
 author: titus_capilnean
 ---

@@ -4,7 +4,7 @@ date: 2011-04-07 15:48:52 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/04/marketing-prin-sms-cum-ar-trebui-facut-din-perspectiva-consumatorului/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["asa-da", "asa-nu", "idei"]
 author: titus_capilnean
 ---

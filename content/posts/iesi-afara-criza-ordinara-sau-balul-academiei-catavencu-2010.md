@@ -4,7 +4,7 @@ date: 2010-11-24 12:40:42 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/11/iesi-afara-criza-ordinara-sau-balul-academiei-catavencu-2010/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["online", "personal"]
 author: titus_capilnean
 ---

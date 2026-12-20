@@ -4,7 +4,7 @@ date: 2010-03-29 16:44:56 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/03/ursul-hipster-și-roblogfester-ul/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["castigatori"]
 author: titus_capilnean
 ---

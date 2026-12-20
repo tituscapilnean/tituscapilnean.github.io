@@ -3,7 +3,7 @@ title: "Nu-ti sterge profilul de Facebook, ai grija ce publici pe el"
 date: 2011-04-27 08:31:59 +0000
 aliases:
   - "/2011/04/nu-ti-sterge-profilul-de-facebook-ai-grija-ce-publici-pe-el/"
-categories: ["Online Training"]
+categories: ["Romanian", "Online Training"]
 tags: ["brand", "facebook", "job", "personal", "vox-populi"]
 author: titus_capilnean
 ---

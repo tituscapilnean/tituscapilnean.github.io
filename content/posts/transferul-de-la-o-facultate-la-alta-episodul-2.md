@@ -4,7 +4,7 @@ date: 2009-08-04 15:13:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/08/transferul-de-la-o-facultate-la-alta-episodul-2/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["ase", "facultate", "transfer"]
 author: titus_capilnean
 ---

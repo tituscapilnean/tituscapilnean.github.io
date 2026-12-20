@@ -4,7 +4,7 @@ date: 2010-08-13 13:57:23 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2010/08/nu-e-bine-sa-intarzii-am-fugit-dupa-ovi/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["goana", "ovi"]
 author: titus_capilnean
 ---

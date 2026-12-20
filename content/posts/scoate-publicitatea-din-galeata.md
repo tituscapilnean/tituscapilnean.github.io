@@ -3,7 +3,7 @@ title: "Scoate publicitatea din galeata"
 date: 2009-08-12 06:39:40 +0000
 aliases:
   - "/2009/08/scoate-publicitatea-din-galeata/"
-categories: ["Marketing", "Publicitate"]
+categories: ["Romanian", "Marketing", "Publicitate"]
 tags: ["analiza", "inedit", "inovatie", "nou", "schimbare"]
 author: titus_capilnean
 ---

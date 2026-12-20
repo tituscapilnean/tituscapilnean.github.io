@@ -4,7 +4,7 @@ date: 2013-02-20 09:55:35 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/02/flight-2013-zborul-sau-dont-drink-and-fly/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["2013", "film"]
 author: titus_capilnean
 ---

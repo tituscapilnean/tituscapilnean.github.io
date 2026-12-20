@@ -3,7 +3,7 @@ title: "Trend pentru 2014 – mobile rich media"
 date: 2013-12-27 13:21:14 +0000
 aliases:
   - "/2013/12/trend-pentru-2014-mobile-rich-media/"
-categories: ["Marketing"]
+categories: ["Romanian", "Marketing"]
 tags: ["campanii", "mobile"]
 author: titus_capilnean
 ---

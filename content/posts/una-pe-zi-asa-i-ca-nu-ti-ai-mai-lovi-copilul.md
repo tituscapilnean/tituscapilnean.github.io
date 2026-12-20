@@ -3,7 +3,7 @@ title: "Una pe zi – Asa-i ca nu ti-ai mai lovi copilul?"
 date: 2010-10-04 14:57:35 +0000
 aliases:
   - "/2010/10/una-pe-zi-asa-i-ca-nu-ti-ai-mai-lovi-copilul/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["sociala"]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Olimpiade 2009 – Castigatorii"
 date: 2009-05-23 14:51:00 +0000
 aliases:
   - "/2009/05/olimpiade-2009-castigatorii/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["cariera", "olimpiadele-comunicarii", "premiu"]
 author: titus_capilnean
 ---

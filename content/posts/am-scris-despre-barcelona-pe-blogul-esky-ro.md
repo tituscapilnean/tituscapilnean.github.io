@@ -3,7 +3,7 @@ title: "Am scris despre Barcelona pe blogul eSky.ro"
 date: 2014-10-01 15:38:45 +0000
 aliases:
   - "/2014/10/am-scris-despre-barcelona-pe-blogul-esky-ro/"
-categories: ["Altele de online"]
+categories: ["Romanian", "Altele de online"]
 tags: ["barcelona", "blog"]
 author: titus_capilnean
 ---

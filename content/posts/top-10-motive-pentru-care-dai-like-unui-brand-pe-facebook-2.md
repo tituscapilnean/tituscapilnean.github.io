@@ -3,7 +3,7 @@ title: "Top 10 motive pentru care dai Like unui brand pe Facebook"
 date: 2010-12-20 07:20:33 +0000
 aliases:
   - "/2010/12/top-10-motive-pentru-care-dai-like-unui-brand-pe-facebook-2/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "sondaj", "studiu"]
 author: titus_capilnean
 ---

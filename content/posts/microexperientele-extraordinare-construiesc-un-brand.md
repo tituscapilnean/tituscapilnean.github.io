@@ -4,7 +4,7 @@ date: 2013-04-11 09:22:43 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/04/microexperientele-extraordinare-construiesc-un-brand/"
-categories: ["Marketing", "Online Training"]
+categories: ["Romanian", "Marketing", "Online Training"]
 tags: ["aiesec", "branding", "training"]
 author: titus_capilnean
 # EMBED_ISSUES: 1 embed(s) need review

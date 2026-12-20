@@ -3,7 +3,7 @@ title: "Una pe zi – Tetris cu bloggeri"
 date: 2009-10-22 13:01:59 +0000
 aliases:
   - "/2009/10/una-pe-zi-tetris-cu-bloggeri/"
-categories: ["Istoria reclamelor bune"]
+categories: ["Romanian", "Istoria reclamelor bune"]
 tags: ["arhi", "bloggeri", "joc", "video"]
 author: titus_capilnean
 ---

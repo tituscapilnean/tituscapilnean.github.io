@@ -4,7 +4,7 @@ date: 2011-05-13 10:00:45 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/un-preview-pentru-kung-fu-panda-2-și-sneak-preview-pentru-puss-in-boots/"
-categories: ["Filme Bucuresti"]
+categories: ["Romanian", "Filme Bucuresti"]
 tags: ["film", "imax", "samsung"]
 author: titus_capilnean
 ---

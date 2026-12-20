@@ -4,7 +4,7 @@ date: 2011-05-03 07:45:16 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/05/facebook-a-schimbat-top-news-ca-sa-faca-mai-multi-bani/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["facebook", "schimbari"]
 author: titus_capilnean
 ---

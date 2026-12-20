@@ -3,7 +3,7 @@ title: "Aura lui David Beckham la Motorola"
 date: 2009-04-18 12:31:00 +0000
 aliases:
   - "/2009/04/aura-lui-david-beckham-la-motorola/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "motorola"]
 author: titus_capilnean
 ---

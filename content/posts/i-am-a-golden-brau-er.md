@@ -3,7 +3,7 @@ title: "I am a Golden Brau-er"
 date: 2009-05-24 17:24:00 +0000
 aliases:
   - "/2009/05/i-am-a-golden-brau-er/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "bere", "campanie", "print"]
 author: titus_capilnean
 ---

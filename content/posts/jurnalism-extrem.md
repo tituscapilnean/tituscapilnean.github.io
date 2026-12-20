@@ -3,7 +3,7 @@ title: "Jurnalism extrem"
 date: 2009-04-10 10:20:00 +0000
 aliases:
   - "/2009/04/jurnalism-extrem/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["revolutie", "twitter"]
 author: titus_capilnean
 ---

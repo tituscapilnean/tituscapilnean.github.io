@@ -4,7 +4,7 @@ date: 2011-06-22 10:30:33 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2011/06/linkedin-in-limba-romana-si-ad-uri-targetate-pentru-romania/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["linkedin", "romania"]
 author: titus_capilnean
 ---

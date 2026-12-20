@@ -4,7 +4,7 @@ date: 2013-01-24 09:54:41 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2013/01/ce-se-intampla-in-piata-de-online/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["agentii", "joburi", "online", "piata"]
 author: titus_capilnean
 ---

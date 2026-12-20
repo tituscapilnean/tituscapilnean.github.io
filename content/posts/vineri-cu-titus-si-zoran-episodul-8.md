@@ -2,7 +2,7 @@
 title: "Vineri cu Titus și Zoran – episodul 8"
 date: 2025-09-26 13:00:00 +0300
 lastmod: 2026-03-16 21:17:50 -0700
-categories: [Podcast, Romania]
+categories: [Romanian, Podcast, Romania]
 tags: [geopolitica, romania]
 author: titus_capilnean
 ---

@@ -3,7 +3,7 @@ title: "Skol Bosses"
 date: 2009-04-08 10:18:00 +0000
 aliases:
   - "/2009/04/skol-bosses/"
-categories: ["Publicitate"]
+categories: ["Romanian", "Publicitate"]
 tags: ["analiza", "bere", "distractiv", "inedit"]
 author: titus_capilnean
 ---

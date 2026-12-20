@@ -4,7 +4,7 @@ date: 2009-09-18 06:39:59 +0000
 lastmod: 2026-11-02 22:29:08 -0800
 aliases:
   - "/2009/09/webstock/"
-categories: ["Social Media"]
+categories: ["Romanian", "Social Media"]
 tags: ["2009", "bucuresti", "caracteristici", "live-blog", "social-media", "statistica", "utilizatori", "webstock"]
 author: titus_capilnean
 ---

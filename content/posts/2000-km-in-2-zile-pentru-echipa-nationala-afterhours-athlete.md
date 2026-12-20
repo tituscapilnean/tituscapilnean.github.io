@@ -3,7 +3,7 @@ title: "2000 km in 2 zile pentru Echipa Nationala AfterHours Athlete"
 date: 2011-05-16 11:42:16 +0000
 aliases:
   - "/2011/05/2000-km-in-2-zile-pentru-echipa-nationala-afterhours-athlete/"
-categories: ["Evenimente"]
+categories: ["Romanian", "Evenimente"]
 tags: ["campanie", "concurs", "puma", "social"]
 author: titus_capilnean
 ---
