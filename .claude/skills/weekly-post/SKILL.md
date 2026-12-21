@@ -21,7 +21,7 @@ Required inputs:
 Optional inputs (use defaults if not specified):
 4. **Angle or theme preference** - default: find the throughline from top-performing posts.
 5. **What to exclude** - default: nothing excluded.
-6. **Civic tie-in** - default: no mention.
+6. **Company tie-in** - default: no mention of an employer.
 7. **Title preference** - default: propose 3 options after analysis.
 
 Do NOT ask for inputs the user already provided. Only ask for missing required inputs.
