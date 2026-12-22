@@ -1,5 +1,5 @@
 ---
-title: "Your AI Instructions Need a Cleanup"
+title: "My AI Instructions Needed a Cleanup, and Yours Do Too"
 date: 2026-12-21 12:00:00 +0000
 categories: [English, AI]
 tags: [ai, agents, prompting, "2026"]
@@ -17,8 +17,6 @@ It was time for a cleanup.
 The audit proposed 17 edits, and 10 of them were about stale facts or instructions that contradicted each other.
 
 One brief was for tax loss harvesting in crypto, and it was still asking for work I had already finished. After the cleanup it went from about 1,400 words to 700. Another file described a workflow as steps 0 to 9 and left out step 10, which happens to be the one where the agent shows you the drafts.
-
-I took 13 of the edits. The other 4 were for one project, and I left that one as it was.
 
 ## How it got messy
 
